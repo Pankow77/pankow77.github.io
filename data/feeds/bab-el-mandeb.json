@@ -1,8 +1,31 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-11-28T22:04:34.481Z",
+  "last_fetch": "2026-11-28T22:32:34.912Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_2ab544df02766c11",
+      "timestamp": 1795903857000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "claim",
+      "intensity": 2,
+      "text_summary": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites - The Jerusalem Post",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aSUliall5U25RcWxsUTJPeDBXUlJSdkdESjFOYzVrZDdadlJVbjdqaWI1RzZfLWsxVWdTVDZQZ2RUOHVmUHA5ZlhCbF8wS0xwbDUyTTFPR2gxNWRv?oc=5\" target=\"_blank\">Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Jerusalem Post</font>",
+      "tags": [
+        "missile"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aSUliall5U25RcWxsUTJPeDBXUlJSdkdESjFOYzVrZDdadlJVbjdqaWI1RzZfLWsxVWdTVDZQZ2RUOHVmUHA5ZlhCbF8wS0xwbDUyTTFPR2gxNWRv?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-11-28T22:32:33.591Z"
+    },
     {
       "id": "rss_387d8303dd32f4b2",
       "timestamp": 1795900876000,
@@ -10916,27 +10939,6 @@
         "geo"
       ],
       "article_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAycElYSUNIbWQ3dzFYQUNwRjJNY3RBUDd5NUN5T3pCQ1dYOEROZGljdUpQanZMTlNXR2NSWW1DRFJSTURCS3FPQ0dNRGFwYmphclJmTWJjTWkyNTZYWXptSGJtcw?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-22T15:27:11.618Z"
-    },
-    {
-      "id": "rss_5bea00ce7434137c",
-      "timestamp": 1792677549000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Three killed in Houthi attacks in Saudi Arabia - Al-Monitor",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQbWhrZ1ZmaTV0a1N5cFczME9DdGlDckVWTmlkdFpyZHBZVkhyUU04aDFnQlZmX0VvdGZoVFBLQUQwX2JEQWNNUExDOVVmRXg5YUIxS2NDS20xQlljQmlwc0MyLVJSTzhCeTZNZmxRNDRqbElUS0xxX2ZvTnR3SjdZRTNTR2hjeERYdjhobmFtOXlWTGs?oc=5\" target=\"_blank\">Three killed in Houthi attacks in Saudi Arabia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Al-Monitor</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbWhrZ1ZmaTV0a1N5cFczME9DdGlDckVWTmlkdFpyZHBZVkhyUU04aDFnQlZmX0VvdGZoVFBLQUQwX2JEQWNNUExDOVVmRXg5YUIxS2NDS20xQlljQmlwc0MyLVJSTzhCeTZNZmxRNDRqbElUS0xxX2ZvTnR3SjdZRTNTR2hjeERYdjhobmFtOXlWTGs?oc=5",
       "feed_id": "gn-redsea-houthi",
       "origin": "rss",
       "confidence": 0.3,
