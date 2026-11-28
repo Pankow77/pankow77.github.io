@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-11-28T21:04:29.442Z",
+  "last_fetch": "2026-11-28T21:32:41.408Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_387d8303dd32f4b2",
+      "timestamp": 1795900876000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "claim",
+      "intensity": 2,
+      "text_summary": "World news today, 28 Nov: Houthi attack claim on Riyadh - DNE Africa",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5TekVqMDVLZkdDLWRqc0dUOWMzY0gtcmR2RjFmc2V5V0tqd295NHRpdFZFTzVZc3hTMHdhZmNibG5JTVNMZWVlM2lZbDBqaVlQYTJveGZ5ZWJUT1p2aEFjZkRLTTlUbjlZVlRYcVRDdTIyeWxj?oc=5\" target=\"_blank\">World news today, 28 Nov: Houthi attack claim on Riyadh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DNE Africa</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5TekVqMDVLZkdDLWRqc0dUOWMzY0gtcmR2RjFmc2V5V0tqd295NHRpdFZFTzVZc3hTMHdhZmNibG5JTVNMZWVlM2lZbDBqaVlQYTJveGZ5ZWJUT1p2aEFjZkRLTTlUbjlZVlRYcVRDdTIyeWxj?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-11-28T21:32:40.065Z"
+    },
     {
       "id": "rss_b79f04ba5c6ed473",
       "timestamp": 1795874160000,
@@ -10921,29 +10942,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-10-22T15:27:11.618Z"
-    },
-    {
-      "id": "rss_0dd8aa9cd24ec281",
-      "timestamp": 1792675515000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "warning",
-      "intensity": 2,
-      "text_summary": "US must incorporate Houthi threat into its Iran strategy - Arab News",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOekdXWFNZSXBlVnBEX3F0NDY3RzFyWmhYdHpSZnEwVzZxdWxnS1pYR0dBdlNnTUlfZzNSRkxZVmhxWUZHZlVHQU43RzBUb2l0TVlvLWxXM09ZRUgzay03T3Bkc0ZuSVRrQnEzNlRBN3ZwX3pRV1JFRWVnU3VVRFZMY1FXcFBzWnBtdGpOLTlZLW85RWJaYlJpdDlVcEhwZw?oc=5\" target=\"_blank\">US must incorporate Houthi threat into its Iran strategy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Arab News</font>",
-      "tags": [
-        "iran-proxy"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOekdXWFNZSXBlVnBEX3F0NDY3RzFyWmhYdHpSZnEwVzZxdWxnS1pYR0dBdlNnTUlfZzNSRkxZVmhxWUZHZlVHQU43RzBUb2l0TVlvLWxXM09ZRUgzay03T3Bkc0ZuSVRrQnEzNlRBN3ZwX3pRV1JFRWVnU3VVRFZMY1FXcFBzWnBtdGpOLTlZLW85RWJaYlJpdDlVcEhwZw?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-22T15:27:11.619Z"
     }
   ]
 }
