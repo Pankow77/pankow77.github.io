@@ -1,8 +1,32 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-11-28T16:04:53.386Z",
+  "last_fetch": "2026-11-28T16:32:53.221Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_b79f04ba5c6ed473",
+      "timestamp": 1795874160000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Saudi-led coalition says it destroyed 3 Houthi ballistic missiles targeting southern Saudi Arabia - Middle East Monitor",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdEtpLTRkR24wcDlhdHBHMG5ZdVRFS0ROUEd0S1ZFTVhBRkhMdjZQbkVOZlVKcjJWVzRpREJfY3FCSGJwSHZ5ZFJZbmdyTklkR09qU3BzVnNoZFBXckdSMmZTQUhnenBTQVF6Q1BHVnVFUnBRTF96Uzg3dmVFOGtsV3ktelFhd0lQS1VyR0FxcWZBUDByYTkteDlIcG9Mc1VwajNZeFZLczJrY25rbm9tNjhvRndzc1JoTnJwVFZsNGJOWUZRNENMLVYydzMyUEFxdWhRc2FCbWjSAd4BQVVfeXFMTWRhN3NDVjNJWTRibVBiYlM3bDVvdnQ0LWk4NGFGRGNUNmZXNDR5c2VUTFp6bWxoYUplTWtSSEROaFVTZkYzcUZPOFRBS2hrUU8tT2FUdGt3ODV4YkZfNEFDOG9DR0JWSXFHbzhIbWlCcVdSb1",
+      "tags": [
+        "missile",
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdEtpLTRkR24wcDlhdHBHMG5ZdVRFS0ROUEd0S1ZFTVhBRkhMdjZQbkVOZlVKcjJWVzRpREJfY3FCSGJwSHZ5ZFJZbmdyTklkR09qU3BzVnNoZFBXckdSMmZTQUhnenBTQVF6Q1BHVnVFUnBRTF96Uzg3dmVFOGtsV3ktelFhd0lQS1VyR0FxcWZBUDByYTkteDlIcG9Mc1VwajNZeFZLczJrY25rbm9tNjhvRndzc1JoTnJwVFZsNGJOWUZRNENMLVYydzMyUEFxdWhRc2FCbWjSAd4BQVVfeXFMTWRhN3NDVjNJWTRibVBiYlM3bDVvdnQ0LWk4NGFGRGNUNmZXNDR5c2VUTFp6bWxoYUplTWtSSEROaFVTZkYzcUZPOFRBS2hrUU8tT2FUdGt3ODV4YkZfNEFDOG9DR0JWSXFHbzhIbWlCcVdSb1Q5bWdGajA4bWg5Zkt4QXJHRzVNRWFrQVVQcU84RHVHWFdVNy1MaXdVejlNUjV5bmNhQlJPemFpNGNzR2lhLVVGZXZKdHN4RTRiYUtISXk3TENGQS1oYXYydC1hNEVNblZJU25waU04Zmdn?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-11-28T16:32:51.781Z"
+    },
     {
       "id": "rss_4e7222bec96dc270",
       "timestamp": 1795859010000,
@@ -10918,27 +10942,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-10-22T15:27:11.618Z"
-    },
-    {
-      "id": "rss_009f560bdb5805f5",
-      "timestamp": 1792674840000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "China, Djibouti stress navigation freedom in Red Sea, urge restraint on force and unilateral sanctions amid Saudi-Houthi conflict - Global Times",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTUlNNdmZQX0R4cUQ1Qkg3X1d3VGM0WWZNaEZ1S2tBcm5TWEZ2UWZNRGMxMWZVSmkwX2dYQlFsVFlVemk2RE5majdQcHFHYWdJdVdETU1Vd0QwdTdHU1FiNWxB?oc=5\" target=\"_blank\">China, Djibouti stress navigation freedom in Red Sea, urge restraint on force and unilateral sanctions amid Saudi-Houthi conflict</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Global Times</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTUlNNdmZQX0R4cUQ1Qkg3X1d3VGM0WWZNaEZ1S2tBcm5TWEZ2UWZNRGMxMWZVSmkwX2dYQlFsVFlVemk2RE5majdQcHFHYWdJdVdETU1Vd0QwdTdHU1FiNWxB?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-22T15:27:11.619Z"
     }
   ]
 }
