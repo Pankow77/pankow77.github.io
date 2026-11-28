@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-11-28T16:32:53.221Z",
+  "last_fetch": "2026-11-28T17:04:07.768Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -26,6 +26,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-28T16:32:51.781Z"
+    },
+    {
+      "id": "rss_b57c43ad7644cba0",
+      "timestamp": 1795873495000,
+      "source": "OSINT",
+      "actor": "eunavfor",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Six armed pirates board merchant vessel in Gulf of Aden: EUNAVFOR - Roya News English",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQckxlOVBBRWhveFVIQVV4MEJickZ2Nzl2RlFrWVM5bnJxa1VId005bHUwMjN6TEpIWjUzRGtfT1lXZ2JLODVsTF95eDlrai12NjZScGlTRzgwYjAySjhxaERqRlg3cG9kZldNNVp6TGJmWFlZcVpiZjBsUGJnYmFhNU9LbUNNWWh1NHYyRVk1RGFVTV9JUTFjZlRWN0dEZGNnV0k0?oc=5\" target=\"_blank\">Six armed pirates board merchant vessel in Gulf of Aden: EUNAVFOR</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Roya News English</font>",
+      "tags": [
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQckxlOVBBRWhveFVIQVV4MEJickZ2Nzl2RlFrWVM5bnJxa1VId005bHUwMjN6TEpIWjUzRGtfT1lXZ2JLODVsTF95eDlrai12NjZScGlTRzgwYjAySjhxaERqRlg3cG9kZldNNVp6TGJmWFlZcVpiZjBsUGJnYmFhNU9LbUNNWWh1NHYyRVk1RGFVTV9JUTFjZlRWN0dEZGNnV0k0?oc=5",
+      "feed_id": "gn-eunavfor-aspides",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-11-28T17:04:07.340Z"
     },
     {
       "id": "rss_4e7222bec96dc270",
@@ -10921,27 +10944,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-10-22T15:27:11.619Z"
-    },
-    {
-      "id": "rss_a7401e42deb9190b",
-      "timestamp": 1792674949000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Aramco evacuates staff as Saudi Arabia braces for potential Houthi escalation: What to know - Al-Monitor",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWUVlMk53bElLVkw1U3dIZlpWX08zeVB3YTR4TGVZamI1N3dOc0JORjFEOFlhTlJFTFI2UEZWX0xPd2NZaTQtaFUxci1jamRISkxGYU1jelFlOWZnb0lfRFFQbV9za2hwTTVyR2tJMG1SZlRXaTdOSTdydEFOY2c0VlQwR2pBcnRoOGNlRDM4UGhXRVlsYUFNZTdzbnhlV1hlbkhZMEtGYk1SaEhNRzVVVmJTT1VNN1dOMHlQbmdVZV9oMXc?oc=5\" target=\"_blank\">Aramco evacuates staff as Saudi Arabia braces for potential Houthi escalation: What to know</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Al-Monitor</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWUVlMk53bElLVkw1U3dIZlpWX08zeVB3YTR4TGVZamI1N3dOc0JORjFEOFlhTlJFTFI2UEZWX0xPd2NZaTQtaFUxci1jamRISkxGYU1jelFlOWZnb0lfRFFQbV9za2hwTTVyR2tJMG1SZlRXaTdOSTdydEFOY2c0VlQwR2pBcnRoOGNlRDM4UGhXRVlsYUFNZTdzbnhlV1hlbkhZMEtGYk1SaEhNRzVVVmJTT1VNN1dOMHlQbmdVZV9oMXc?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-22T15:27:11.618Z"
     }
   ]
 }
