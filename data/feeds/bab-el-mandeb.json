@@ -1,8 +1,31 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-11-29T17:04:18.370Z",
+  "last_fetch": "2026-11-29T17:32:45.994Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_e896c5556c52e11c",
+      "timestamp": 1795972004000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "warning",
+      "intensity": 2,
+      "text_summary": "Saudi Coalition's Yemen Port Evacuation Warning Prompts Houthi Attack Threats - NDTV",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRUJaZnMydGs0MG1DTHhUQllfRWRlcTFHSDhBMkk5T1ZwQVREenYzelpuNEt3R0FrZGZnQTdPZjZFMm96V0lhbVVjSVJMWExpR0dmWmlZOXF6VUNOQlZCV0hvZjFEOXpxWnY0OTRwSEhGZ01XVU9vWHRiM19acnIxcG1HUnVOLVZEMnpuMkxjbkgzNkNIU3h3SUdtNkg3ZlhtU2RqOXRqYWJnUzVXaThBQkFrOUg2MDlW0gHAAUFVX3lxTFBmbHdHeldlSGdCdGcyYjR0bHVuLUdJV0NEbE9uT185YTZ4U2pwWXM4Mko1YUhMUHBjRUh2Vi1OZ29DVTVVMkdod1p3WXRXcnluaGw2YUVWYzRHcUFHWGp6Rm1xRy1ETXNEUUJGSXVGLXl0X0FVWVFKNDlzczNjQ0k1MjE3Unh2WnZNQVV3cGlxREE0d2",
+      "tags": [
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRUJaZnMydGs0MG1DTHhUQllfRWRlcTFHSDhBMkk5T1ZwQVREenYzelpuNEt3R0FrZGZnQTdPZjZFMm96V0lhbVVjSVJMWExpR0dmWmlZOXF6VUNOQlZCV0hvZjFEOXpxWnY0OTRwSEhGZ01XVU9vWHRiM19acnIxcG1HUnVOLVZEMnpuMkxjbkgzNkNIU3h3SUdtNkg3ZlhtU2RqOXRqYWJnUzVXaThBQkFrOUg2MDlW0gHAAUFVX3lxTFBmbHdHeldlSGdCdGcyYjR0bHVuLUdJV0NEbE9uT185YTZ4U2pwWXM4Mko1YUhMUHBjRUh2Vi1OZ29DVTVVMkdod1p3WXRXcnluaGw2YUVWYzRHcUFHWGp6Rm1xRy1ETXNEUUJGSXVGLXl0X0FVWVFKNDlzczNjQ0k1MjE3Unh2WnZNQVV3cGlxREE0d2lhdjh0eHZQRDBrd2FxSVU2Wm41N0JLN184R1J6VFFHX0F0dmNBeWFPNURZRQ?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-11-29T17:32:44.640Z"
+    },
     {
       "id": "rss_8bf584bc730de313",
       "timestamp": 1795948034000,
@@ -23,6 +46,27 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-29T13:32:38.181Z"
+    },
+    {
+      "id": "rss_360cdebeebc1e740",
+      "timestamp": 1795947255000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Houthis warn Saudi ports of retaliation after reported attack on Ras Isa - Business Standard",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMnBIZ0EtOTJTMmZVZUJZeW4wZ3lIaWwtTzV2c1RzTllyQ3VISjUzQndrTEgxUlJJcjlveFN4cC1YdG90emVuX29acFE5RE9jclhkYlV2a045MXp4WVVVTXhNTEtJZWVCRk9sek90S1J5cmdZcV9ITXQtS3BrcTFibnB5dHM5cGM4Y2lWWDBTZ3RTZWw2Z21TdFcxRkVlMnA5LUxjWExqeV92d0staHctSjVuMnVYZzdzWUhmbVVXQndQa003bnR0RkFQUzU4RnMyNmlB0gHYAUFVX3lxTE5ya3o4aS1GaGVEY29VVTN3M2NlQXVpVXZ4YkRwOVZLZmhVM3E5WV9TaVFoOWpvcXNzQ0ZRZVpwdmtMTUJrRWNidlo3ZXNJeEtHMHRKS1E3ZHhFYjVzS1pibVk2NlN4VVByMG5nTXFxWkFQSmlzMHAwdG",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMnBIZ0EtOTJTMmZVZUJZeW4wZ3lIaWwtTzV2c1RzTllyQ3VISjUzQndrTEgxUlJJcjlveFN4cC1YdG90emVuX29acFE5RE9jclhkYlV2a045MXp4WVVVTXhNTEtJZWVCRk9sek90S1J5cmdZcV9ITXQtS3BrcTFibnB5dHM5cGM4Y2lWWDBTZ3RTZWw2Z21TdFcxRkVlMnA5LUxjWExqeV92d0staHctSjVuMnVYZzdzWUhmbVVXQndQa003bnR0RkFQUzU4RnMyNmlB0gHYAUFVX3lxTE5ya3o4aS1GaGVEY29VVTN3M2NlQXVpVXZ4YkRwOVZLZmhVM3E5WV9TaVFoOWpvcXNzQ0ZRZVpwdmtMTUJrRWNidlo3ZXNJeEtHMHRKS1E3ZHhFYjVzS1pibVk2NlN4VVByMG5nTXFxWkFQSmlzMHAwdGlNNEtVM0h2ZW80WVdZVzhqQlF1cjlkdGdENHlrRGI5NzdfNXdkaVF1UDNONDc0VWhwcWE2TFRJOTMxTzRXRDVEbkRBN2o5SC1JRXFoU1BEM1JITmZ5TlppR1BpWmZ4aQ?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-11-29T17:32:44.641Z"
     },
     {
       "id": "rss_3b638ea18dfc004f",
@@ -155,6 +199,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-28T23:04:43.012Z"
+    },
+    {
+      "id": "rss_18c62bfaf62eef41",
+      "timestamp": 1795874803000,
+      "source": "OSINT",
+      "actor": "centcom",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls - CNBC",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOVno4ZGNJOTJnb0FqX0Y4b01iSTNibTNxS2ctVG5FRHRCLTBGQUlkbWVvNndwRGh1VTJnY3pRQmN5em9iSDZxbnlLY3BKWGlYM29HM09MZVRvbEx3alZEVkhIb0xYZ0lGYTh3M05ucG1TMEV6UUpJY2Q1NWNYSnBFeE5mX2RBTnFaSHJkR3V4QdIBlAFBVV95cUxQeEw4SDI0Y2JsUEUzTG9SakRtc0JJY3hxeUhDMGZLN2VCT2hod1kyTDhueUVibHMtZ3lHWHFfeXhfaS1ybEtDdDc3ZzJ0NTJaTF8xNUlkX1Z4V0tlejc5c2JvSEMyTXIwRTgzV1A2OGo0eHJLRnAwenp3N25RcDlPREs1cHVTVWJjb01mWFdfZmdxZmQ4?oc=5\" target=\"_blank\">U.S. denies Iran claims over US",
+      "tags": [
+        "iran-proxy"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVno4ZGNJOTJnb0FqX0Y4b01iSTNibTNxS2ctVG5FRHRCLTBGQUlkbWVvNndwRGh1VTJnY3pRQmN5em9iSDZxbnlLY3BKWGlYM29HM09MZVRvbEx3alZEVkhIb0xYZ0lGYTh3M05ucG1TMEV6UUpJY2Q1NWNYSnBFeE5mX2RBTnFaSHJkR3V4QdIBlAFBVV95cUxQeEw4SDI0Y2JsUEUzTG9SakRtc0JJY3hxeUhDMGZLN2VCT2hod1kyTDhueUVibHMtZ3lHWHFfeXhfaS1ybEtDdDc3ZzJ0NTJaTF8xNUlkX1Z4V0tlejc5c2JvSEMyTXIwRTgzV1A2OGo0eHJLRnAwenp3N25RcDlPREs1cHVTVWJjb01mWFdfZmdxZmQ4?oc=5",
+      "feed_id": "gn-centcom-yemen",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-11-29T17:32:44.981Z"
     },
     {
       "id": "rss_b79f04ba5c6ed473",
@@ -10879,72 +10946,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-10-24T06:48:54.412Z"
-    },
-    {
-      "id": "rss_5917d9839b12600c",
-      "timestamp": 1792787629000,
-      "source": "OSINT",
-      "actor": "other",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Ethiopian, U.N. and EU envoys warn of Red Sea escalation fallout on Horn of Africa - Sudan Tribune",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqMTBMUjdkc0R0bUMtQUVmVjdVTmVEbUp6ZHgzQ2ZUZnhsVlRheGUzQ3FZbXZlbHAzdUt5dXdTSGEtUDBnRldkUGFyM2gyVGFl?oc=5\" target=\"_blank\">Ethiopian, U.N. and EU envoys warn of Red Sea escalation fallout on Horn of Africa</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sudan Tribune</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqMTBMUjdkc0R0bUMtQUVmVjdVTmVEbUp6ZHgzQ2ZUZnhsVlRheGUzQ3FZbXZlbHAzdUt5dXdTSGEtUDBnRldkUGFyM2gyVGFl?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-23T23:17:42.321Z"
-    },
-    {
-      "id": "rss_ce4697a1d9573dff",
-      "timestamp": 1792760814000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Coalition air defenses down missiles bound for Riyadh, Khamis Mushait amid ongoing Houthi attacks - Arab News",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSmlfSUVJUXZKd0Y2WTQ0TEpaQnk1cFBlYzZ4dGZqYnBQMG9tcXY3RkRGOXdyQTZlUXEyRWFTQzNQV1BOWlhFX0dLRlQ1Z2N3c1docTMxa2Q0RHBZQlJtVE8tQmhZVVFUMXdJTFBXbVBrUklWdVBkTVloR2RTY3ZhcExtY1lWc0FfenVsQmxpNDJhajJ2a3ZFdmppUkJTbjhTaE5GVHNnSm1JeWVibmE5NTBBY3ZUUkJ6ejFSY1NXQXdFcENDN3RJWF9OblphSEJWa1hweUt2LVRqZw?oc=5\" target=\"_blank\">Coalition air defenses down missiles bound for Riyadh, Khamis Mushait amid ongoing Houthi attacks</a>&nbsp;&nbsp;<font color=\"#6f6f6f",
-      "tags": [
-        "missile",
-        "coalition"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSmlfSUVJUXZKd0Y2WTQ0TEpaQnk1cFBlYzZ4dGZqYnBQMG9tcXY3RkRGOXdyQTZlUXEyRWFTQzNQV1BOWlhFX0dLRlQ1Z2N3c1docTMxa2Q0RHBZQlJtVE8tQmhZVVFUMXdJTFBXbVBrUklWdVBkTVloR2RTY3ZhcExtY1lWc0FfenVsQmxpNDJhajJ2a3ZFdmppUkJTbjhTaE5GVHNnSm1JeWVibmE5NTBBY3ZUUkJ6ejFSY1NXQXdFcENDN3RJWF9OblphSEJWa1hweUt2LVRqZw?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-23T20:00:32.848Z"
-    },
-    {
-      "id": "rss_4d4ca3b0c4e6cdc9",
-      "timestamp": 1792749656000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Houthi Attack on Dammam Airport Kills Two and Injures Eight - Travel Radar",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQZmE0Tl9YMGxWYUZ1YjJqYkNDZGIwaW14Y3pkSWNOQW5oQjNLbzkzanJzbEl1cW5yTUtvQnViU2p5QUUxOG5remJLbEZBeTg4MEw0VkZYOEZMdmpMclpSOEFjYWNKUlFCRWVIVm1JMk94dkVIX0JrNlBHMlFHYThESnk1QU51WjBhQnhsdVZn?oc=5\" target=\"_blank\">Houthi Attack on Dammam Airport Kills Two and Injures Eight</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Travel Radar</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZmE0Tl9YMGxWYUZ1YjJqYkNDZGIwaW14Y3pkSWNOQW5oQjNLbzkzanJzbEl1cW5yTUtvQnViU2p5QUUxOG5remJLbEZBeTg4MEw0VkZYOEZMdmpMclpSOEFjYWNKUlFCRWVIVm1JMk94dkVIX0JrNlBHMlFHYThESnk1QU51WjBhQnhsdVZn?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-23T11:54:12.480Z"
     }
   ]
 }
