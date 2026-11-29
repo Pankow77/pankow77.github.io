@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-11-29T14:04:55.552Z",
+  "last_fetch": "2026-11-29T14:32:39.632Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -25,6 +25,27 @@
       "fetched_at": "2026-11-29T13:32:38.181Z"
     },
     {
+      "id": "rss_3b638ea18dfc004f",
+      "timestamp": 1795946220000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "warning",
+      "intensity": 3,
+      "text_summary": "Houthis threaten Saudi Red Sea ports as Ras Isa attack fuels new escalation - The Straits Times",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxOcktaaGFtbkdzTVBDd2RENUFQQVRMNFdGN2hGdDh5WUxKdnNROFFGTnlDODJ0MWJObkhrSTcxWUNFMzBuamhyVkp6SjlpM3lyVnFJU3V6R3U4aFJPVmRJR3dwUUZEUk1tM0lwa2pLbDZFdnUwdE4wSDdsdTR0ZmlULWk1QnZVNDRTb1JKcDdiTWh4a0kwWkRrU1FrYUo4Ry1kQk9IMUZMYm9YYXYyNjdQMFVnRlo0bHZwTm1JOFhweGVOOGE2akd3?oc=5\" target=\"_blank\">Houthis threaten Saudi Red Sea ports as Ras Isa attack fuels new escalation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Straits Times</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcktaaGFtbkdzTVBDd2RENUFQQVRMNFdGN2hGdDh5WUxKdnNROFFGTnlDODJ0MWJObkhrSTcxWUNFMzBuamhyVkp6SjlpM3lyVnFJU3V6R3U4aFJPVmRJR3dwUUZEUk1tM0lwa2pLbDZFdnUwdE4wSDdsdTR0ZmlULWk1QnZVNDRTb1JKcDdiTWh4a0kwWkRrU1FrYUo4Ry1kQk9IMUZMYm9YYXYyNjdQMFVnRlo0bHZwTm1JOFhweGVOOGE2akd3?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-11-29T14:32:38.458Z"
+    },
+    {
       "id": "rss_69d7a786bacde8c5",
       "timestamp": 1795938300000,
       "source": "OSINT",
@@ -44,6 +65,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-29T08:06:49.847Z"
+    },
+    {
+      "id": "rss_e657976be89bdbf3",
+      "timestamp": 1795930856000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "defensive",
+      "intensity": 2,
+      "text_summary": "Saudi Arabia intercepts missiles as Houthi attacks escalate - Gulf Business",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQUzY5dEJLYU9ka1A5WXBlay0xWFd3bGZwSnU5MVE4amZNSEd2QUU0b3ZIZ0FYZWoyaVl2YXBrVG5yQjZISm03ajJZWWtBeXgtejZZWVpseEY1eUc5c3hzaUNGYlpQVGd6RW5WSXNlbjM5WjVVd1FWbHItSTMtNENJRnozQ1kyUUhiOHZXMlhvR3VWOHR2cE9mV1hRdE0weGFGR2Q4elh3?oc=5\" target=\"_blank\">Saudi Arabia intercepts missiles as Houthi attacks escalate</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gulf Business</font>",
+      "tags": [
+        "missile"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUzY5dEJLYU9ka1A5WXBlay0xWFd3bGZwSnU5MVE4amZNSEd2QUU0b3ZIZ0FYZWoyaVl2YXBrVG5yQjZISm03ajJZWWtBeXgtejZZWVpseEY1eUc5c3hzaUNGYlpQVGd6RW5WSXNlbjM5WjVVd1FWbHItSTMtNENJRnozQ1kyUUhiOHZXMlhvR3VWOHR2cE9mV1hRdE0weGFGR2Q4elh3?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-11-29T14:32:38.459Z"
     },
     {
       "id": "rss_2ab544df02766c11",
@@ -1225,6 +1269,27 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-25T15:15:03.856Z"
+    },
+    {
+      "id": "rss_8ae2d1f7462be872",
+      "timestamp": 1795580311000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Statement on the Houthi attack on Riyadh Financial District Tower - Ministry of External Affairs",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPOS1URmlNUHVDUkFDZkVzQVdGTDUxd1hJWllMTEhVRjM0aWo4WnV2bUdsNXJjNXBSMW02SnNBU3pXTUNTYUFJZFRibFZkSGZIS2FWaXZsazVWUHF6M1h6d0FvWkEzemc1azJqY1lFcUZUcnNHeXRqRjRYYW1LMFVkaTgteEExQUtIeUY3MXNkTThEN1hkWl92OW5CY0NxRnNfM2NYNjdEN2dvWjNHSGhuYzJkdGVZY0FCU0E?oc=5\" target=\"_blank\">Statement on the Houthi attack on Riyadh Financial District Tower</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Ministry of External Affairs</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOS1URmlNUHVDUkFDZkVzQVdGTDUxd1hJWllMTEhVRjM0aWo4WnV2bUdsNXJjNXBSMW02SnNBU3pXTUNTYUFJZFRibFZkSGZIS2FWaXZsazVWUHF6M1h6d0FvWkEzemc1azJqY1lFcUZUcnNHeXRqRjRYYW1LMFVkaTgteEExQUtIeUY3MXNkTThEN1hkWl92OW5CY0NxRnNfM2NYNjdEN2dvWjNHSGhuYzJkdGVZY0FCU0E?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-11-29T14:32:38.459Z"
     },
     {
       "id": "rss_cbd979fb1af8d322",
@@ -10882,72 +10947,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-10-23T06:14:07.238Z"
-    },
-    {
-      "id": "rss_bc1d801b0e482a64",
-      "timestamp": 1792724206000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Coalition air defenses down missile bound for Riyadh amid ongoing Houthi attacks - Arab News",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPWUwzR1QwQUJIdzZ2U1QwLWxIcDNnUFFEMldlemhSV0VpT0ZuVDctaVE4TEtrMWJZd2RId0ZRd2FiNHloa2VxUnlJQmxvcUJscmZ2NEdVN0tLRmhOUFpDazljSkxyUDBvRWlZTWw0RlZKMVlBa0dTTE4tRkpnZ3MwYzVIeU4zVEtUdml1OVJJVnhYSXQ0Q19IajlwRmdDaEZJRElsdE9sdEpINkJPTjFHUGhIMnJ0NVZ5SnlhZWxpcVJBOFdT?oc=5\" target=\"_blank\">Coalition air defenses down missile bound for Riyadh amid ongoing Houthi attacks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Arab News</font>",
-      "tags": [
-        "missile",
-        "coalition"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWUwzR1QwQUJIdzZ2U1QwLWxIcDNnUFFEMldlemhSV0VpT0ZuVDctaVE4TEtrMWJZd2RId0ZRd2FiNHloa2VxUnlJQmxvcUJscmZ2NEdVN0tLRmhOUFpDazljSkxyUDBvRWlZTWw0RlZKMVlBa0dTTE4tRkpnZ3MwYzVIeU4zVEtUdml1OVJJVnhYSXQ0Q19IajlwRmdDaEZJRElsdE9sdEpINkJPTjFHUGhIMnJ0NVZ5SnlhZWxpcVJBOFdT?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-23T06:14:07.239Z"
-    },
-    {
-      "id": "rss_e678678ee46a799d",
-      "timestamp": 1792698512000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Middle East latest: UAE condemns Houthi attack on Saudi Arabia’s Dammam airport - The National",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ2R1cnowWHhzQXdZcXRMWGVEZU83YmJaLUE3bHk1b1hleDhCNmpwcVJDbEg0Zll0LWpjTkhwdE1qc3hUdTJYSjdmMFlMaml2eTBPeHVwWll2bVFsVDJ5REx0RHk3YllpeXZuVVc5enVhS2ZyazlYQ0xGQl9WV0NMM1l0eHM0QQ?oc=5\" target=\"_blank\">Middle East latest: UAE condemns Houthi attack on Saudi Arabia’s Dammam airport</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The National</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ2R1cnowWHhzQXdZcXRMWGVEZU83YmJaLUE3bHk1b1hleDhCNmpwcVJDbEg0Zll0LWpjTkhwdE1qc3hUdTJYSjdmMFlMaml2eTBPeHVwWll2bVFsVDJ5REx0RHk3YllpeXZuVVc5enVhS2ZyazlYQ0xGQl9WV0NMM1l0eHM0QQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-23T01:09:20.134Z"
-    },
-    {
-      "id": "rss_aff86b05a86051a2",
-      "timestamp": 1792695650000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Houthi attack on Saudi Arabia’s airport kills two people - Channel 4",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPQkFWVzlqZDFhMzZmM25Ld3JlZkZDcW9qZmVhZmhuekNUQ0g2cW4tMXluQ1U1QUFJek40c1U2UEdTVnFhTEdycHpEZDBCblBmNmNiM281ZlJxU2xjdVlmbE1EZE8wSWJlX2IxUnFtWEQ5OFFocjRYUG1YNW1kSEE5QUU3cE1QRDdYelZwaFN3?oc=5\" target=\"_blank\">Houthi attack on Saudi Arabia’s airport kills two people</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Channel 4</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQkFWVzlqZDFhMzZmM25Ld3JlZkZDcW9qZmVhZmhuekNUQ0g2cW4tMXluQ1U1QUFJek40c1U2UEdTVnFhTEdycHpEZDBCblBmNmNiM281ZlJxU2xjdVlmbE1EZE8wSWJlX2IxUnFtWEQ5OFFocjRYUG1YNW1kSEE5QUU3cE1QRDdYelZwaFN3?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-22T19:21:02.379Z"
     }
   ]
 }
