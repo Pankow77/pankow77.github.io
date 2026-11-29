@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-11-29T19:32:44.030Z",
+  "last_fetch": "2026-11-29T20:04:59.722Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -407,6 +407,27 @@
       "confidence": 0.48,
       "source_weight": 0.8,
       "fetched_at": "2026-11-28T02:04:43.672Z"
+    },
+    {
+      "id": "rss_ce9908b36b858c1d",
+      "timestamp": 1795794960000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Signs of strain appear on Saudi economy after Houthi attacks - The Telegraph",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQS0RMMW5wQ1ZmNmlmQXdPN3FOeER4SkptMzF0cE5wODVxa094T2E1UDRTd1dhOXRIVGxKRlNoWlJVQVlDVXZUY2RNNjBXdTRmbV9sazRJeXM3Q2pta1Y0Yi1JMVI0WTVGUllESUFUYjd6YmN4RDBkYnVZMThNcW1reGR4dVFYX1JJazJ0NWZIV0lfbTlWU1pMZXlWNTNhcDlYbEE?oc=5\" target=\"_blank\">Signs of strain appear on Saudi economy after Houthi attacks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Telegraph</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS0RMMW5wQ1ZmNmlmQXdPN3FOeER4SkptMzF0cE5wODVxa094T2E1UDRTd1dhOXRIVGxKRlNoWlJVQVlDVXZUY2RNNjBXdTRmbV9sazRJeXM3Q2pta1Y0Yi1JMVI0WTVGUllESUFUYjd6YmN4RDBkYnVZMThNcW1reGR4dVFYX1JJazJ0NWZIV0lfbTlWU1pMZXlWNTNhcDlYbEE?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-11-29T20:04:58.552Z"
     },
     {
       "id": "rss_be7a30253d625a3a",
@@ -10923,27 +10944,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-10-24T11:48:34.721Z"
-    },
-    {
-      "id": "rss_bc717bcb16cbfeb8",
-      "timestamp": 1792817317000,
-      "source": "OSINT",
-      "actor": "other",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Middle East latest: Trump warns of 'another little Epic Fury' amid fears of renewed conflict - The National",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNTngtWlZKb2lHN2huS0pfMUtPZi1SYm0tOHRhMVpRV3ZpbW5ydGZfUVJ2SGtLTGZTR2ZQS1RpZEtzeDhQcUYwOVdyUGZoc1dlQVpUbTdJbGp1UTU4aFplZkJFX0pGMm1JSmVaOVpTN3BVbHZURkpUXzN1b3IyQ05TZ1VkYlp5dlJYTE9aRGZETQ?oc=5\" target=\"_blank\">Middle East latest: Trump warns of 'another little Epic Fury' amid fears of renewed conflict</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The National</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTngtWlZKb2lHN2huS0pfMUtPZi1SYm0tOHRhMVpRV3ZpbW5ydGZfUVJ2SGtLTGZTR2ZQS1RpZEtzeDhQcUYwOVdyUGZoc1dlQVpUbTdJbGp1UTU4aFplZkJFX0pGMm1JSmVaOVpTN3BVbHZURkpUXzN1b3IyQ05TZ1VkYlp5dlJYTE9aRGZETQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-24T06:48:54.411Z"
     }
   ]
 }
