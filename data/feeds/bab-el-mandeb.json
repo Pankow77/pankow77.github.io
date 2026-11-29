@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-11-29T15:32:38.110Z",
+  "last_fetch": "2026-11-29T16:05:19.751Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -691,6 +691,27 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-26T17:29:11.456Z"
+    },
+    {
+      "id": "rss_fb52881d1659ca05",
+      "timestamp": 1795706341000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Houthi attack on Saudi Arabia’s Jazan refinery kills Nepali worker - Arab News",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPZHNlaGdWa2Q5Y3JRbDhZV2RGRWdrVjZua21YYlJpQm0wRDF2V3ZEUXE4VXg4T2h3Tzl6bnZtUWNpenhENnp6TFVGVUVBNnV0UjJKTEx0LTJKR2JUS1BuNmdfQ0FJTlZrS203VmdHRlBkRWE3UHhYaE03T3QzUjg3LVRSSm5VTnR6NXNia2tVRVFWNkZCQnRKeVZOY1FpNnFlQ1FLaEo0cndYRnkxQm9oZQ?oc=5\" target=\"_blank\">Houthi attack on Saudi Arabia’s Jazan refinery kills Nepali worker</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Arab News</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZHNlaGdWa2Q5Y3JRbDhZV2RGRWdrVjZua21YYlJpQm0wRDF2V3ZEUXE4VXg4T2h3Tzl6bnZtUWNpenhENnp6TFVGVUVBNnV0UjJKTEx0LTJKR2JUS1BuNmdfQ0FJTlZrS203VmdHRlBkRWE3UHhYaE03T3QzUjg3LVRSSm5VTnR6NXNia2tVRVFWNkZCQnRKeVZOY1FpNnFlQ1FLaEo0cndYRnkxQm9oZQ?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-11-29T16:05:18.677Z"
     },
     {
       "id": "rss_15cafef229e43ecf",
@@ -10919,29 +10940,6 @@
         "geo"
       ],
       "article_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdnYyY3JmMS0tQURoRFVUVXZJWGNaZXdjM1RCZ21GS3lhUWxpZDlISDJEblJjZ25XNkdrWFhkZzJZZHZzWFg4dzFtMFRxTlItN05TdE56WTYyMjR0SVR1TVd1WHVtTU1BaGYwX1MtUC1PYkV3bkZxXzB6SHZUaXhkMGNLdGVwcVJTSlN0SDBBYWhpdnk0NUwwd29yMnktWXQ1OFphYVREM2NhUmIxMnNSMjBZZk9mU3NkQ2dRSHBzbDNpNDZtVXc?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-23T06:14:07.238Z"
-    },
-    {
-      "id": "rss_a6c82fcc35103211",
-      "timestamp": 1792728595000,
-      "source": "OSINT",
-      "actor": "other",
-      "action_type": "defensive",
-      "intensity": 2,
-      "text_summary": "Middle East latest: Saudi-led coalition intercepts wave of overnight attacks - The National",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNbGlZSGtHQXg4UjIzanpId3ViZ1RxS25adzVXLUM0cU9KdUwzSDJsOTduTENaN201SjVFd09IZGJUTmpRMDcwYWJZc1BBTGpXWDRuNTBSbWhZWWU3LUxOdkc4QlNTeXhmVUdEcTB6czBvQ3NwMkFMelZTbEY2NHFLRi1LRkU0RTk2WGRhblhjY0VQQQ?oc=5\" target=\"_blank\">Middle East latest: Saudi-led coalition intercepts wave of overnight attacks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The National</font>",
-      "tags": [
-        "coalition"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbGlZSGtHQXg4UjIzanpId3ViZ1RxS25adzVXLUM0cU9KdUwzSDJsOTduTENaN201SjVFd09IZGJUTmpRMDcwYWJZc1BBTGpXWDRuNTBSbWhZWWU3LUxOdkc4QlNTeXhmVUdEcTB6czBvQ3NwMkFMelZTbEY2NHFLRi1LRkU0RTk2WGRhblhjY0VQQQ?oc=5",
       "feed_id": "gn-redsea-houthi",
       "origin": "rss",
       "confidence": 0.3,
