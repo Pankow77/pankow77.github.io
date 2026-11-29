@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-11-29T07:32:38.543Z",
+  "last_fetch": "2026-11-29T08:06:51.057Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_69d7a786bacde8c5",
+      "timestamp": 1795938300000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Pakistan says it will send troops to Saudi Arabia to bolster defenses following Houthi attacks - NBC News",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb21Sek1NaW5mSGJTb3RTVVZ2OUU1dFUya1pCcG05RmtRMzNzUUotMHZXTzBYV0NwcHlkaWRUQlEyeThWNE9QNUh0Y2w1T0NlTHNCMXZvQjNpSEM3b2J5cTlBRjlIWGZBSjVtcHlfNXJleWZMTXItejUybjl0YVRFRDhDVzZTNkZKZHlDOGRESjZuVXlNWGdFTkFkMHg3SzdJRl9QdVBfUkNsa2lzY0I4UjFueElBenlkZkM0?oc=5\" target=\"_blank\">Pakistan says it will send troops to Saudi Arabia to bolster defenses following Houthi attacks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NBC News</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb21Sek1NaW5mSGJTb3RTVVZ2OUU1dFUya1pCcG05RmtRMzNzUUotMHZXTzBYV0NwcHlkaWRUQlEyeThWNE9QNUh0Y2w1T0NlTHNCMXZvQjNpSEM3b2J5cTlBRjlIWGZBSjVtcHlfNXJleWZMTXItejUybjl0YVRFRDhDVzZTNkZKZHlDOGRESjZuVXlNWGdFTkFkMHg3SzdJRl9QdVBfUkNsa2lzY0I4UjFueElBenlkZkM0?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-11-29T08:06:49.847Z"
+    },
     {
       "id": "rss_2ab544df02766c11",
       "timestamp": 1795903857000,
@@ -10925,27 +10946,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-10-22T19:21:02.377Z"
-    },
-    {
-      "id": "rss_62b7f355acc81b4a",
-      "timestamp": 1792678393000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "U.S. orders some diplomats to leave Saudi Arabia amid Houthi attacks - The Washington Post",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQOGZ2VEpSaUZoaWQwZHVVek1fYUJpT25DU2RIaU5mWWFVTkJZa3p1bTRXZHE1SlRTb2pMS3pOZEVKQU10MkpSeHNfY0h1Ul9PdGYxdFNvTzBWQWVidnJfTTJYUC12NjM3S01namtXWmVjcll5elY5ODVIVXlKejNKbWZ1d2xPS0YxOG9EcUdFb0hxYlBhWHBRSkJkWkhTU2pqT3ZPdFNyT3dYMTBsRm83d2Rn?oc=5\" target=\"_blank\">U.S. orders some diplomats to leave Saudi Arabia amid Houthi attacks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Washington Post</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOGZ2VEpSaUZoaWQwZHVVek1fYUJpT25DU2RIaU5mWWFVTkJZa3p1bTRXZHE1SlRTb2pMS3pOZEVKQU10MkpSeHNfY0h1Ul9PdGYxdFNvTzBWQWVidnJfTTJYUC12NjM3S01namtXWmVjcll5elY5ODVIVXlKejNKbWZ1d2xPS0YxOG9EcUdFb0hxYlBhWHBRSkJkWkhTU2pqT3ZPdFNyT3dYMTBsRm83d2Rn?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-22T15:27:11.618Z"
     }
   ]
 }
