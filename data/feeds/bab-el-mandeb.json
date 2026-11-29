@@ -1,8 +1,31 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-11-29T17:32:45.994Z",
+  "last_fetch": "2026-11-29T18:05:49.419Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_78a329a53ba7a83d",
+      "timestamp": 1795974115000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Houthis Threaten Jeddah and All Saudi Red Sea Ports as Coalition Strikes Yemen - https://houseofsaud.com/",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE5rcGxkUE5RV3Z4RUpzU0xTdHh6enFydzRFLXB6MFlMaTlYbXFrZ1NfTFlqMXFUN3U4Wm1lWGhsbDQwNElKOWtPbTRXODBNV05yUnhPRnNIN2tpN2ZkeEVaaG12bE9oNVZ6RVE1QmxRX2tXaWpTMFpORGEwSQ?oc=5\" target=\"_blank\">Houthis Threaten Jeddah and All Saudi Red Sea Ports as Coalition Strikes Yemen</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://houseofsaud.com/</font>",
+      "tags": [
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5rcGxkUE5RV3Z4RUpzU0xTdHh6enFydzRFLXB6MFlMaTlYbXFrZ1NfTFlqMXFUN3U4Wm1lWGhsbDQwNElKOWtPbTRXODBNV05yUnhPRnNIN2tpN2ZkeEVaaG12bE9oNVZ6RVE1QmxRX2tXaWpTMFpORGEwSQ?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-11-29T18:05:48.114Z"
+    },
     {
       "id": "rss_e896c5556c52e11c",
       "timestamp": 1795972004000,
@@ -10921,31 +10944,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-10-24T06:48:54.411Z"
-    },
-    {
-      "id": "rss_37a321625a62bbd5",
-      "timestamp": 1792807201000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 2,
-      "text_summary": "Coalition forces down missile and drone as Houthis keep up strikes on Saudi Arabia - Arab News",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNTURBeEgzbzVmaEx3ZGNUbkI1Qi04NmMxVFpMd05Dc2dIM01hd3hxTFQ4QkRaOXEyUHRmcEtBRVE4ZmhYMlo2QUF4RGthMVdKZ0RQQXBNc1hWbjRNd2tPcVVXdE1nTU1JYThXelBTaTVwS3ZfZnc3RVVfODdfNEJXMFhRcWIxYnRzcUtBaUFQbXZ2bVNqWkhmQUtLTk5Sb21ZWjNLb19lTk5xSGNYZFNsT3RXSHFOR2dlWlRlTzJTUmZBTVZaM1JZ?oc=5\" target=\"_blank\">Coalition forces down missile and drone as Houthis keep up strikes on Saudi Arabia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Arab News</font>",
-      "tags": [
-        "missile",
-        "drone",
-        "coalition"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTURBeEgzbzVmaEx3ZGNUbkI1Qi04NmMxVFpMd05Dc2dIM01hd3hxTFQ4QkRaOXEyUHRmcEtBRVE4ZmhYMlo2QUF4RGthMVdKZ0RQQXBNc1hWbjRNd2tPcVVXdE1nTU1JYThXelBTaTVwS3ZfZnc3RVVfODdfNEJXMFhRcWIxYnRzcUtBaUFQbXZ2bVNqWkhmQUtLTk5Sb21ZWjNLb19lTk5xSGNYZFNsT3RXSHFOR2dlWlRlTzJTUmZBTVZaM1JZ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-24T06:48:54.412Z"
     }
   ]
 }
