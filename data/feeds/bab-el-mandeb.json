@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-11-29T16:05:19.751Z",
+  "last_fetch": "2026-11-29T16:32:48.978Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -493,6 +493,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-29T13:32:39.657Z"
+    },
+    {
+      "id": "rss_b905ca07d9770700",
+      "timestamp": 1795766400000,
+      "source": "OSINT",
+      "actor": "other",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "EU reinforces Red Sea naval mission with strategic Djibouti deal | Hellenic shipping news - Shipping Telegraph",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPMm1oMm9vbkM3cU52cjlwb1BTWktoMS11SW1XWlJaZThLZ0ZKSXVxTnNDRmpoUkVTNjIzX3dyclNJdFJiQ3VzYkNVaWZla203aHN3ZzFuMmVvM2g2Y0RFMkRQR3FteGcxSDNXUmQxWHJIR3FXNEdyMnAzaUthTDZtVHZRV05LRkoxMGlyeUNneWNaV0N0TmlUWW83YjF6Sm1vRUw4bHlhWkh6NXNpeUkySjByVzQ3VV9aSnc?oc=5\" target=\"_blank\">EU reinforces Red Sea naval mission with strategic Djibouti deal | Hellenic shipping news</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Shipping Telegraph</font>",
+      "tags": [
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMm1oMm9vbkM3cU52cjlwb1BTWktoMS11SW1XWlJaZThLZ0ZKSXVxTnNDRmpoUkVTNjIzX3dyclNJdFJiQ3VzYkNVaWZla203aHN3ZzFuMmVvM2g2Y0RFMkRQR3FteGcxSDNXUmQxWHJIR3FXNEdyMnAzaUthTDZtVHZRV05LRkoxMGlyeUNneWNaV0N0TmlUWW83YjF6Sm1vRUw4bHlhWkh6NXNpeUkySjByVzQ3VV9aSnc?oc=5",
+      "feed_id": "gn-eunavfor-aspides",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-11-29T16:32:48.557Z"
     },
     {
       "id": "rss_ecd6f7f81f985dbd",
@@ -10922,29 +10945,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-10-23T11:54:12.480Z"
-    },
-    {
-      "id": "rss_d875e5c0e413a91e",
-      "timestamp": 1792735875000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "claim",
-      "intensity": 2,
-      "text_summary": "Saudi-led coalition denies Houthi claims Riyadh threatened to attack tribal and civilian gatherings - The National",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOdnYyY3JmMS0tQURoRFVUVXZJWGNaZXdjM1RCZ21GS3lhUWxpZDlISDJEblJjZ25XNkdrWFhkZzJZZHZzWFg4dzFtMFRxTlItN05TdE56WTYyMjR0SVR1TVd1WHVtTU1BaGYwX1MtUC1PYkV3bkZxXzB6SHZUaXhkMGNLdGVwcVJTSlN0SDBBYWhpdnk0NUwwd29yMnktWXQ1OFphYVREM2NhUmIxMnNSMjBZZk9mU3NkQ2dRSHBzbDNpNDZtVXc?oc=5\" target=\"_blank\">Saudi-led coalition denies Houthi claims Riyadh threatened to attack tribal and civilian gatherings</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The National</font>",
-      "tags": [
-        "coalition"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdnYyY3JmMS0tQURoRFVUVXZJWGNaZXdjM1RCZ21GS3lhUWxpZDlISDJEblJjZ25XNkdrWFhkZzJZZHZzWFg4dzFtMFRxTlItN05TdE56WTYyMjR0SVR1TVd1WHVtTU1BaGYwX1MtUC1PYkV3bkZxXzB6SHZUaXhkMGNLdGVwcVJTSlN0SDBBYWhpdnk0NUwwd29yMnktWXQ1OFphYVREM2NhUmIxMnNSMjBZZk9mU3NkQ2dRSHBzbDNpNDZtVXc?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-23T06:14:07.238Z"
     }
   ]
 }
