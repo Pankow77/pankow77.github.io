@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-11-29T23:04:58.368Z",
+  "last_fetch": "2026-11-29T23:32:44.217Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -90,6 +90,27 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-29T17:32:44.641Z"
+    },
+    {
+      "id": "rss_9e5b250c0f0268fe",
+      "timestamp": 1795946351000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Yemen’s Houthis say they attacked Saudi Arabia’s Jeddah port - Internazionale",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbXg3T2tHYXRIVmxyZnUtTWdtazZpZlZ1UkxZblR4bVpuc0VyQ25xdjVmRlR3U2dnei1QX255R3UxTnVUYkZiZUtvcE1KMjVWS05IRm1CMEszV3Mxc25Mc0FPeXAtQ0lQZ09zVEtMSmlXRG9CRl96bmF6NnVXazZsVXUwdlRKNmFEY3NYZTdxUVd1a3FjSmlxMTNoMDRRUGRFZUZJdzFCdVJQQl9HdGZHT1M2VFh3bXAyQk1uSUZMQ0dLbkhTck9jbVRsZnJGeDk4YV9MSjVPbkdYRzBMTUE?oc=5\" target=\"_blank\">Yemen’s Houthis say they attacked Saudi Arabia’s Jeddah port</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Internazionale</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbXg3T2tHYXRIVmxyZnUtTWdtazZpZlZ1UkxZblR4bVpuc0VyQ25xdjVmRlR3U2dnei1QX255R3UxTnVUYkZiZUtvcE1KMjVWS05IRm1CMEszV3Mxc25Mc0FPeXAtQ0lQZ09zVEtMSmlXRG9CRl96bmF6NnVXazZsVXUwdlRKNmFEY3NYZTdxUVd1a3FjSmlxMTNoMDRRUGRFZUZJdzFCdVJQQl9HdGZHT1M2VFh3bXAyQk1uSUZMQ0dLbkhTck9jbVRsZnJGeDk4YV9MSjVPbkdYRzBMTUE?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-11-29T23:32:43.040Z"
     },
     {
       "id": "rss_3b638ea18dfc004f",
@@ -10923,27 +10944,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-10-25T02:56:13.509Z"
-    },
-    {
-      "id": "rss_6342436e5000f3ca",
-      "timestamp": 1792825453000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Drinking water supplies dwindle in Yemeni city besieged by Houthi rebels - NPR",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOeWJ2bGllV1N5MGZKTC1hWXRQUmV5U0xTNll5Q1hTVG1sczNVNjZwNDVuX2NmS2swOFJfOUx0bkpVSGJKWENCZ3AwS2czZ2pXZ3lUOVZXelBMaXZRaUZkX1loWjRndjQ3dXcydFRLdVc3cFQ3ZkRVS2szTTc5S0xtU01CT1hQS0lFX1IxbUNNQk81dzFCbk5wTzhwcHptX0RPejd3eENNdGRLZEM5QmtMMmlUWU9nZw?oc=5\" target=\"_blank\">Drinking water supplies dwindle in Yemeni city besieged by Houthi rebels</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NPR</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeWJ2bGllV1N5MGZKTC1hWXRQUmV5U0xTNll5Q1hTVG1sczNVNjZwNDVuX2NmS2swOFJfOUx0bkpVSGJKWENCZ3AwS2czZ2pXZ3lUOVZXelBMaXZRaUZkX1loWjRndjQ3dXcydFRLdVc3cFQ3ZkRVS2szTTc5S0xtU01CT1hQS0lFX1IxbUNNQk81dzFCbk5wTzhwcHptX0RPejd3eENNdGRLZEM5QmtMMmlUWU9nZw?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-24T11:48:34.721Z"
     }
   ]
 }
