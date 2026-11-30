@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-11-30T04:36:15.216Z",
+  "last_fetch": "2026-11-30T05:06:50.032Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -44,6 +44,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-30T04:06:56.125Z"
+    },
+    {
+      "id": "rss_d065efb90d174dec",
+      "timestamp": 1795976488000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "defensive",
+      "intensity": 2,
+      "text_summary": "Middle East latest: Saudi Arabia intercepts Houthi missiles and vows military response - The National",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRjB5ckV3WjEtNzZmVktDOFN5eVFXQTBfYkpOaXBiU2FoXzQ2NThza0NXRWZaSUx0UFM5SnprUHNteW52RVRGQnBieWhHLWxRTmNoWnVlbW9hZUVKZ2wyTXNGWk9YTGZFOE1Uc2RlakkyelVvS01aaEMxZGZCSV94Z2ozSGg1THhUUndsdklqdktRbzRzODRTZ0p4QkV4MEdYUFZiMnBXZDljdw?oc=5\" target=\"_blank\">Middle East latest: Saudi Arabia intercepts Houthi missiles and vows military response</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The National</font>",
+      "tags": [
+        "missile"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRjB5ckV3WjEtNzZmVktDOFN5eVFXQTBfYkpOaXBiU2FoXzQ2NThza0NXRWZaSUx0UFM5SnprUHNteW52RVRGQnBieWhHLWxRTmNoWnVlbW9hZUVKZ2wyTXNGWk9YTGZFOE1Uc2RlakkyelVvS01aaEMxZGZCSV94Z2ozSGg1THhUUndsdklqdktRbzRzODRTZ0p4QkV4MEdYUFZiMnBXZDljdw?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-11-30T05:06:48.507Z"
     },
     {
       "id": "rss_78a329a53ba7a83d",
@@ -10921,29 +10944,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-10-24T21:01:55.002Z"
-    },
-    {
-      "id": "rss_022678d380520447",
-      "timestamp": 1792859199000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Houthi militia launches multiple missile attacks on Yemen's Aden - TRT World",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uMEJsU0ZGUWRVcHFhSjZ4UElJX2FZY25sNDRaV2JmTmhteFB6YkJhd1NXU3hKSFBkT084d0k2WkVSZlRxZTEwNWZCQm5mVXY5WnhVUjk1TE0?oc=5\" target=\"_blank\">Houthi militia launches multiple missile attacks on Yemen's Aden</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TRT World</font>",
-      "tags": [
-        "missile"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uMEJsU0ZGUWRVcHFhSjZ4UElJX2FZY25sNDRaV2JmTmhteFB6YkJhd1NXU3hKSFBkT084d0k2WkVSZlRxZTEwNWZCQm5mVXY5WnhVUjk1TE0?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-25T02:56:13.510Z"
     }
   ]
 }
