@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-11-30T11:05:18.214Z",
+  "last_fetch": "2026-11-30T11:32:52.187Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -201,6 +201,30 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-29T17:32:44.640Z"
+    },
+    {
+      "id": "rss_aac2236b552e1b7a",
+      "timestamp": 1795959393000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports - CNBC",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQeE9ETXhlQk53OWQ4ZUw1MmN1V3A4TGdraDBQZHlPcEZlQVFVcm05dFhfZFJ2eTZTWnJTa3plcGRBYkdTSm52WDRWVko3NDNLVEI5SFZ0ZElCeS1iLWpWRkNWeVNRckhtTDRDZlBtMnM3UmNibmNNSzhvSkJ6dHR1eFRyd3LSAYoBQVVfeXFMT0ZRdW5hU0dRdHJsWHNaN1FkOWY2UnY5akR6dW1mWFlYaUllNGF6VVNLdzIwaXhrRE1KZXBFNWJCUUdfWTZfQ3NXbmtaVFloMm8zeDdval9GY2ZIM3JqMDM3M0F4S3dsZ1h2WWJfVzMwdGo0NWdmT1R4NXltTTZYdGp4U216TEtqSW13?oc=5\" target=\"_blank\">Saudi-led coalition strikes Houthi targets as the Iran-back",
+      "tags": [
+        "iran-proxy",
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeE9ETXhlQk53OWQ4ZUw1MmN1V3A4TGdraDBQZHlPcEZlQVFVcm05dFhfZFJ2eTZTWnJTa3plcGRBYkdTSm52WDRWVko3NDNLVEI5SFZ0ZElCeS1iLWpWRkNWeVNRckhtTDRDZlBtMnM3UmNibmNNSzhvSkJ6dHR1eFRyd3LSAYoBQVVfeXFMT0ZRdW5hU0dRdHJsWHNaN1FkOWY2UnY5akR6dW1mWFlYaUllNGF6VVNLdzIwaXhrRE1KZXBFNWJCUUdfWTZfQ3NXbmtaVFloMm8zeDdval9GY2ZIM3JqMDM3M0F4S3dsZ1h2WWJfVzMwdGo0NWdmT1R4NXltTTZYdGp4U216TEtqSW13?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-11-30T11:32:50.757Z"
     },
     {
       "id": "rss_8bf584bc730de313",
@@ -10925,27 +10949,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-10-25T08:06:27.421Z"
-    },
-    {
-      "id": "rss_2f9506cd95ad64c6",
-      "timestamp": 1792881827000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "The Making of the Houthis: Saudi Policy, UN diplomacy, and Red Sea Geography - Manara Magazine",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5fMVJvNW42T2VnLW13RzVUSFlxTGQ4SDEySXR0anFQYll6Q0RGMlRYQjktb2dwTUk1Q2x4NU5pNmUyczJPcWE1OUphUkFKXzVTRlpNUUNwTDdFRnZfeHJIOERuSzFIS29yWHlXZEtrZFlRbzhsQnc?oc=5\" target=\"_blank\">The Making of the Houthis: Saudi Policy, UN diplomacy, and Red Sea Geography</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Manara Magazine</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fMVJvNW42T2VnLW13RzVUSFlxTGQ4SDEySXR0anFQYll6Q0RGMlRYQjktb2dwTUk1Q2x4NU5pNmUyczJPcWE1OUphUkFKXzVTRlpNUUNwTDdFRnZfeHJIOERuSzFIS29yWHlXZEtrZFlRbzhsQnc?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-25T13:16:46.835Z"
     }
   ]
 }
