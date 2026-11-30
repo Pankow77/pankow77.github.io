@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-11-30T11:32:52.187Z",
+  "last_fetch": "2026-11-30T12:37:14.444Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -113,6 +113,29 @@
       "fetched_at": "2026-11-30T04:06:56.125Z"
     },
     {
+      "id": "rss_086ac1d418899b50",
+      "timestamp": 1796005800000,
+      "source": "OSINT",
+      "actor": "iran",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "SpaceX denies report that Iran used Starlink in attacks against U.S. - CBS News",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0lGZ2x0YXZLeTRTdE1zN09yX3E5enVIX0ZnUmhUVDVfMlVNeVpqUmlxN3ZLZFM1X2hfZGl0MVZmV1ZQZTFoUkpFNDVMM3E5bVhpZTRWdWZ5SVQtTEx6UFBGRWRkNjM0b0hvbnRpNzJscmVLMG95Mk1vUGt0YW1DQmxxbTZzUEVVOFJWdTVGNThiLU9G?oc=5\" target=\"_blank\">SpaceX denies report that Iran used Starlink in attacks against U.S.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CBS News</font>",
+      "tags": [
+        "iran-proxy"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0lGZ2x0YXZLeTRTdE1zN09yX3E5enVIX0ZnUmhUVDVfMlVNeVpqUmlxN3ZLZFM1X2hfZGl0MVZmV1ZQZTFoUkpFNDVMM3E5bVhpZTRWdWZ5SVQtTEx6UFBGRWRkNjM0b0hvbnRpNzJscmVLMG95Mk1vUGt0YW1DQmxxbTZzUEVVOFJWdTVGNThiLU9G?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-11-30T12:37:13.067Z"
+    },
+    {
       "id": "rss_c44a913ddd5d78c5",
       "timestamp": 1795987549000,
       "source": "OSINT",
@@ -201,6 +224,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-29T17:32:44.640Z"
+    },
+    {
+      "id": "rss_a94db339adb5916d",
+      "timestamp": 1795960334000,
+      "source": "Al Jazeera",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "‘War can end tomorrow’: Saudi-led coalition urges Houthis to join UN plan - Al Jazeera",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNa0VKSzJGQThhMHI4b0VpYUJtNk0tTzIyd2JEV1U5NlBoNGhhWC1XY285ZzF0M0JmT3lQSXNEc01WN296ODAtbEZmbTVaWlNYazlFckhsVGlseWN3cXRrbjBOQzBuQXpTOWEyVk5TZHhOak1IOGpTTWs3eHF6bTRIVmdWZGpaanlOQU92N1hiTlNNeG1zRDdLSjZ5QjJvSjBoYWQ5WWFyRXFJazFyZUV6ZkJR0gG3AUFVX3lxTE9OQ2hCQWdyU2RTRUsycHgySFBMRi1BMHBSaUNfOTNaWVhCM2dFbjAtV2pZakpreTVYckNkWlRNRnBfV3JuOEczd1V5dHJrOHFPcXdzd24wRWh6QWJOTm9YcHZDXzlSVHBycXBiRDhFUUlPaHpNM1hpdXRaWGtfSUxxSDQ4Y3dBWjJNYTYtWW44R3pScDdiaXAtTD",
+      "tags": [
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa0VKSzJGQThhMHI4b0VpYUJtNk0tTzIyd2JEV1U5NlBoNGhhWC1XY285ZzF0M0JmT3lQSXNEc01WN296ODAtbEZmbTVaWlNYazlFckhsVGlseWN3cXRrbjBOQzBuQXpTOWEyVk5TZHhOak1IOGpTTWs3eHF6bTRIVmdWZGpaanlOQU92N1hiTlNNeG1zRDdLSjZ5QjJvSjBoYWQ5WWFyRXFJazFyZUV6ZkJR0gG3AUFVX3lxTE9OQ2hCQWdyU2RTRUsycHgySFBMRi1BMHBSaUNfOTNaWVhCM2dFbjAtV2pZakpreTVYckNkWlRNRnBfV3JuOEczd1V5dHJrOHFPcXdzd24wRWh6QWJOTm9YcHZDXzlSVHBycXBiRDhFUUlPaHpNM1hpdXRaWGtfSUxxSDQ4Y3dBWjJNYTYtWW44R3pScDdiaXAtTDRZQVJORFM0eVNuU0ZaRnZPWE9CRVJXNDNOUm5yZw?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.48,
+      "source_weight": 0.8,
+      "fetched_at": "2026-11-30T12:37:13.068Z"
     },
     {
       "id": "rss_aac2236b552e1b7a",
@@ -10907,48 +10953,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-10-25T02:56:13.509Z"
-    },
-    {
-      "id": "rss_f8cc388e982b977d",
-      "timestamp": 1792886160000,
-      "source": "Reuters",
-      "actor": "houthi",
-      "action_type": "warning",
-      "intensity": 2,
-      "text_summary": "Saudi says Riyadh airport partly reopens despite renewed Houthi threats - Reuters",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNT0JBTVByRUdVWnYzNWpyRUlfbGRFR2RnQzZpbTgzR05tX1AzU2VkVC10RUswYWthSGtJa2FZamVSa2E2ckdSeG5FN3VGTFU5SVJfbjY4NEZjR2tQSWJfZmxtbTJvUU5YSEpKWHRQQWpHMGRfR29xeFhkR1BwcHA5NlA3MnJmRnloYzF6Q0tBZG92ZDgzWmRubVNpNi1CajBmdXdNZmNTYnkzLWFnMldvaQ?oc=5\" target=\"_blank\">Saudi says Riyadh airport partly reopens despite renewed Houthi threats</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNT0JBTVByRUdVWnYzNWpyRUlfbGRFR2RnQzZpbTgzR05tX1AzU2VkVC10RUswYWthSGtJa2FZamVSa2E2ckdSeG5FN3VGTFU5SVJfbjY4NEZjR2tQSWJfZmxtbTJvUU5YSEpKWHRQQWpHMGRfR29xeFhkR1BwcHA5NlA3MnJmRnloYzF6Q0tBZG92ZDgzWmRubVNpNi1CajBmdXdNZmNTYnkzLWFnMldvaQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.51,
-      "source_weight": 0.85,
-      "fetched_at": "2026-10-25T17:09:01.375Z"
-    },
-    {
-      "id": "rss_e658b5e299bd0a5b",
-      "timestamp": 1792884874000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 2,
-      "text_summary": "Yemen's Houthis launch new attacks on Saudi Arabia after accusing the kingdom of strikes that killed 17 - Le Monde.fr",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiiAJBVV95cUxOc1FJSllUcDRqd3g1dzd3cVhyOVZLdzFEMGNqemRNY1c1cVhZemlyd1MxRFM5TlhKZVUwME5TbEIzSklmUHVuMnZhUkdELTM3OGIzaDV1V3ZKUVp1NDllbXlPcmEtRjczdFFNX0RJUEpzODBaQnZPc194MU9sYVEtSTU3VzNYRldMejV1VXRNMlF6VXZ2Y0hRRU9lV2R1NWZ5R3VIVDNfam1uck8tb3FJYmJibXl2WFdYNk04VFBraXRUQjFVR0xZQ182Q0RTdHNxQnN0YjVrTUwwdlBOMjRUUElNVGZsMUppYXNtbmxXZzJGS1dqdWdyQXlEekgxLXduUHo4VXFjd1o?oc=5\" target=\"_blank\">Yemen's Houthis launch new attacks on Saudi Arabia after accusing the ki",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOc1FJSllUcDRqd3g1dzd3cVhyOVZLdzFEMGNqemRNY1c1cVhZemlyd1MxRFM5TlhKZVUwME5TbEIzSklmUHVuMnZhUkdELTM3OGIzaDV1V3ZKUVp1NDllbXlPcmEtRjczdFFNX0RJUEpzODBaQnZPc194MU9sYVEtSTU3VzNYRldMejV1VXRNMlF6VXZ2Y0hRRU9lV2R1NWZ5R3VIVDNfam1uck8tb3FJYmJibXl2WFdYNk04VFBraXRUQjFVR0xZQ182Q0RTdHNxQnN0YjVrTUwwdlBOMjRUUElNVGZsMUppYXNtbmxXZzJGS1dqdWdyQXlEekgxLXduUHo4VXFjd1o?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-25T08:06:27.421Z"
     }
   ]
 }
