@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-11-30T20:05:21.002Z",
+  "last_fetch": "2026-11-30T20:32:45.547Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -26,6 +26,30 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-30T20:05:19.513Z"
+    },
+    {
+      "id": "rss_fed101840de76d30",
+      "timestamp": 1796068620000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Saudi-led coalition reports fire at gas plant after Houthi drone attack | Daily Sabah - Daily Sabah",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ3RpM3FiRi03QjJPa3VtY1lRNEV6ZE5XS2xlcV9UdU8xenZWOFdqQ1M4Y1JRTWNMRFB6V3BETXZSMTdxZ2J5aDdwQ2xjNjZYZG5vaXpuc1NNZlRVSE84cjN1UUhQRGtvaW9mdnZiOURISXRoMGdmemdqdURQZmVsRmhUZngzTjk1RGJSTHVuTmtiUzFld3JHbEhFNy1HVmh2ekg0RlpjUERlS18yQ0Z1NVo2VdIBuAFBVV95cUxOb1JiQzd4UG4weEVSNDNIUm92REpXb2g1dmw4dHZoUEJRRGt6dkdTc29JTC1uSUhUUXlmWVY3b1ZSUGlLWjBCNUhTLVQyVy1rM21WYm5uams3VDY3Z1ZsS3NqT2Z2bWQxS0FGNGhfYUxLNlpuV2NYVlhOb1JETXFGTEdXX3U3LVgzc29UNkxRVWVmSlh5aEVoaE",
+      "tags": [
+        "drone",
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ3RpM3FiRi03QjJPa3VtY1lRNEV6ZE5XS2xlcV9UdU8xenZWOFdqQ1M4Y1JRTWNMRFB6V3BETXZSMTdxZ2J5aDdwQ2xjNjZYZG5vaXpuc1NNZlRVSE84cjN1UUhQRGtvaW9mdnZiOURISXRoMGdmemdqdURQZmVsRmhUZngzTjk1RGJSTHVuTmtiUzFld3JHbEhFNy1HVmh2ekg0RlpjUERlS18yQ0Z1NVo2VdIBuAFBVV95cUxOb1JiQzd4UG4weEVSNDNIUm92REpXb2g1dmw4dHZoUEJRRGt6dkdTc29JTC1uSUhUUXlmWVY3b1ZSUGlLWjBCNUhTLVQyVy1rM21WYm5uams3VDY3Z1ZsS3NqT2Z2bWQxS0FGNGhfYUxLNlpuV2NYVlhOb1JETXFGTEdXX3U3LVgzc29UNkxRVWVmSlh5aEVoaEVMWWU0WVdldm1jUjFhSXJyNk9fSXdFRlRrWmlKY3V2?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-11-30T20:32:44.042Z"
     },
     {
       "id": "rss_136568e0551808e5",
@@ -10937,27 +10961,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-10-25T13:16:46.835Z"
-    },
-    {
-      "id": "rss_4dd75bb8ce613374",
-      "timestamp": 1792913525000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Saudi Arabia reopens airport as attacks by Houthi rebels persist, and other Mideast news - Yahoo! Finance Canada",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPUHRMbkloTllQRUpPTE5tY2FldUx1bzYxX0ZOVlpqQWhfUDdTeG0xNllIMzlfUkZSak5RVEQtNGN5S1p6cWwxNG15RjlSNXFrVzFxTDFjc25iVDFXZHNVbXlYQnotTHFjWVZlSEc3clF0VUhrcEpNekxnZzB3cUgwZFhIYUpLZlNydWtMc3Vn?oc=5\" target=\"_blank\">Saudi Arabia reopens airport as attacks by Houthi rebels persist, and other Mideast news</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo! Finance Canada</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUHRMbkloTllQRUpPTE5tY2FldUx1bzYxX0ZOVlpqQWhfUDdTeG0xNllIMzlfUkZSak5RVEQtNGN5S1p6cWwxNG15RjlSNXFrVzFxTDFjc25iVDFXZHNVbXlYQnotTHFjWVZlSEc3clF0VUhrcEpNekxnZzB3cUgwZFhIYUpLZlNydWtMc3Vn?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-25T08:06:27.422Z"
     }
   ]
 }
