@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-11-30T13:05:59.986Z",
+  "last_fetch": "2026-11-30T13:32:51.945Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_79c15b7e386c39f4",
+      "timestamp": 1796037564000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "claim",
+      "intensity": 2,
+      "text_summary": "Middle East latest: Houthis claim attacks on Saudi gas facilities and military sites - The National",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQdDhaOTRWVlRQN0tJTzFMRDhfMndkSzg1d1hYSkJtVE1kNXEycjR4SDZsTW5EUmVQMXA3R0duQ0lDQ0M4ZnAzOUQzSVpGaWQxSUo3c1ZvekJ3WGsyNVJPVDBMa2VRLVk1Q2VtQ1pVdEltdGp0SjVlckgwREtpUDhYajdRY3lPWndhaDlvOW1CbGlPWGR0YzRwMElIVQ?oc=5\" target=\"_blank\">Middle East latest: Houthis claim attacks on Saudi gas facilities and military sites</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The National</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdDhaOTRWVlRQN0tJTzFMRDhfMndkSzg1d1hYSkJtVE1kNXEycjR4SDZsTW5EUmVQMXA3R0duQ0lDQ0M4ZnAzOUQzSVpGaWQxSUo3c1ZvekJ3WGsyNVJPVDBMa2VRLVk1Q2VtQ1pVdEltdGp0SjVlckgwREtpUDhYajdRY3lPWndhaDlvOW1CbGlPWGR0YzRwMElIVQ?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-11-30T13:32:50.589Z"
+    },
     {
       "id": "rss_87cd61b9e17dceb7",
       "timestamp": 1796031959000,
@@ -10932,27 +10953,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-10-25T02:56:13.508Z"
-    },
-    {
-      "id": "rss_5e75cfbc441430d9",
-      "timestamp": 1792891163000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "warning",
-      "intensity": 2,
-      "text_summary": "Riyadh airport to resume flights despite renewed Houthi threats - Israel National News",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UREtMWE9FXzlOVGJTRFlLR3UyQ2d0ZVZlbDZQdkpRRDFPV1hxR0lVbGJ6N2tKOXVwMXBrYXNKMVdQWkh3SGhMVUVNUHhOa0R2YnRzek5NQVFMZw?oc=5\" target=\"_blank\">Riyadh airport to resume flights despite renewed Houthi threats</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Israel National News</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UREtMWE9FXzlOVGJTRFlLR3UyQ2d0ZVZlbDZQdkpRRDFPV1hxR0lVbGJ6N2tKOXVwMXBrYXNKMVdQWkh3SGhMVUVNUHhOa0R2YnRzek5NQVFMZw?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-25T02:56:13.509Z"
     }
   ]
 }
