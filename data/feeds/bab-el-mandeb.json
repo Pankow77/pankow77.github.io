@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-11-30T18:35:09.439Z",
+  "last_fetch": "2026-11-30T19:04:45.604Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -199,6 +199,27 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-30T04:06:56.125Z"
+    },
+    {
+      "id": "rss_16268e42488b1215",
+      "timestamp": 1795981522000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "warning",
+      "intensity": 2,
+      "text_summary": "Houthis Threaten to Attack Saudi Red Sea Ports if Hodeidah Is Attacked - Data Portuaria",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQWtYdzNEUENrVzlSNldlSnZGV3IwRElFTTYtbC1Heko4TlJTWWh6RnNYa3l1Uk1RUHgtUWlqYzNNY1Z0VGY5b1I0WHZQTlFySWYtbWZkYW5wdndJdGtxN0dQTjQ2c2xzLWZlRUxscTVCMHgyX2pKaEdhNndhNUhEal9OMHhVQzhENy1ROEF1b1RTeXRLeU44U25KX1Vhc0txdVUwUTR6MkFFMFdtWHhFYUpvbTVmd1RO?oc=5\" target=\"_blank\">Houthis Threaten to Attack Saudi Red Sea Ports if Hodeidah Is Attacked</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Data Portuaria</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQWtYdzNEUENrVzlSNldlSnZGV3IwRElFTTYtbC1Heko4TlJTWWh6RnNYa3l1Uk1RUHgtUWlqYzNNY1Z0VGY5b1I0WHZQTlFySWYtbWZkYW5wdndJdGtxN0dQTjQ2c2xzLWZlRUxscTVCMHgyX2pKaEdhNndhNUhEal9OMHhVQzhENy1ROEF1b1RTeXRLeU44U25KX1Vhc0txdVUwUTR6MkFFMFdtWHhFYUpvbTVmd1RO?oc=5",
+      "feed_id": "gn-shipping-redsea",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-11-30T19:04:45.600Z"
     },
     {
       "id": "rss_d065efb90d174dec",
@@ -10934,27 +10955,6 @@
       "confidence": 0.48,
       "source_weight": 0.8,
       "fetched_at": "2026-10-25T08:06:27.421Z"
-    },
-    {
-      "id": "rss_f4831d5bf0d692ea",
-      "timestamp": 1792898453000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Riyadh airport resumes flights following Houthi attacks - France 24",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOb0swMVJVTlNQcVRNa2x5VjhkS3hsUXN2ZE0xUXBWTklieldtT05lOHFmYWRyMFVpY3RwN0p1Sl92VExkMXhKR3k3c2h5MjBGUUtja1YwTkhBcjVvQzUzUDhnSE9xbG5halh5M09tcHFlQmExMmU4VThISWZ4bEJEUkZtODktZ21TNjBucE1aeEp5cUttRjVOcXROWVA5ZnJmNExRUg?oc=5\" target=\"_blank\">Riyadh airport resumes flights following Houthi attacks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">France 24</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOb0swMVJVTlNQcVRNa2x5VjhkS3hsUXN2ZE0xUXBWTklieldtT05lOHFmYWRyMFVpY3RwN0p1Sl92VExkMXhKR3k3c2h5MjBGUUtja1YwTkhBcjVvQzUzUDhnSE9xbG5halh5M09tcHFlQmExMmU4VThISWZ4bEJEUkZtODktZ21TNjBucE1aeEp5cUttRjVOcXROWVA5ZnJmNExRUg?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-25T13:16:46.835Z"
     }
   ]
 }
