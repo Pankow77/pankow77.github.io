@@ -1,8 +1,32 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-11-30T19:32:44.200Z",
+  "last_fetch": "2026-11-30T20:05:21.002Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_eb09a4c714a222f4",
+      "timestamp": 1796068914000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Saudi-led coalition says attempted Houthi drone attack sparked fire at gas facility in Khamis Mushait - Anadolu Ajansı",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWTNucTZYU2ZQNnpiQTFXX1M4QlNOMVNkOWFaX0ZDdHFHVzN3d0RpVkNzemxkeTdULURWZXFPMmFyVnV3Rnp2eDYyMFFaRTMyeko2WWVERENtaHBUek15U2RMZVZMRjFVY2JPbUF5clQtRmJuTE96a05WN1hqSTdPTXZoV2l1TmhqTFU1MHItOXBfUUFZZDZQdmRFNThJVUNZR015VnlCS1VPM3M1bHE1Q0Q0elpEcnM4NjhLd19JLXBTZ2NZN3ctU0dXRHJLVGRQMzNLWkJMRnF0Mm1WWEZj?oc=5\" target=\"_blank\">Saudi-led coalition says attempted Houthi drone attack sparked fire at gas facility in Khamis Mushait</a>&nbsp;&nbsp;<font colo",
+      "tags": [
+        "drone",
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWTNucTZYU2ZQNnpiQTFXX1M4QlNOMVNkOWFaX0ZDdHFHVzN3d0RpVkNzemxkeTdULURWZXFPMmFyVnV3Rnp2eDYyMFFaRTMyeko2WWVERENtaHBUek15U2RMZVZMRjFVY2JPbUF5clQtRmJuTE96a05WN1hqSTdPTXZoV2l1TmhqTFU1MHItOXBfUUFZZDZQdmRFNThJVUNZR015VnlCS1VPM3M1bHE1Q0Q0elpEcnM4NjhLd19JLXBTZ2NZN3ctU0dXRHJLVGRQMzNLWkJMRnF0Mm1WWEZj?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-11-30T20:05:19.513Z"
+    },
     {
       "id": "rss_136568e0551808e5",
       "timestamp": 1796040046000,
@@ -10934,27 +10958,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-10-25T08:06:27.422Z"
-    },
-    {
-      "id": "rss_f3f99daedc7c2c44",
-      "timestamp": 1792910025000,
-      "source": "Al Jazeera",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Houthis launch attacks on Saudi Arabia and Yemen’s Aden - Al Jazeera",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNejJVeno4cmRWUWhlWHZNR2NoWF8xZ19jNnVXTS12b01LRFhpbFdpMUZCTXdJSVk3WFFhSy11dHZlekhOaUxxZTNOR1VObXdtZkQtRVpRZGhQbElmV2dJbzNWSzJpTHlrV0drQ0EtZ2hXVXJmTUZZUklOQlV4NmdoMHV4OUp5MGtXVzdTb19WZzVWTVFaNzNma1J1cWTSAaIBQVVfeXFMTTVxZm9xZlhCcDJhb0p2cV9GeHl2eWFHM28xak5sT2J3cFBiNW5hdk1WamVxdXBiQzd2UmIxcnd0VTNNU3U2MUNZVW1xTmIwMGRsTndWZnZENlR4WlpvZXJUQ2N2LU9LMWRpSURFX091Wkxfd2xFMFM0Yl9uV0xNQTg1cEpZUjE3TG13c1lKU2NIVlFmT2J6b2I4QzNLTDBMVEtR?oc=5\" target=\"_bl",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNejJVeno4cmRWUWhlWHZNR2NoWF8xZ19jNnVXTS12b01LRFhpbFdpMUZCTXdJSVk3WFFhSy11dHZlekhOaUxxZTNOR1VObXdtZkQtRVpRZGhQbElmV2dJbzNWSzJpTHlrV0drQ0EtZ2hXVXJmTUZZUklOQlV4NmdoMHV4OUp5MGtXVzdTb19WZzVWTVFaNzNma1J1cWTSAaIBQVVfeXFMTTVxZm9xZlhCcDJhb0p2cV9GeHl2eWFHM28xak5sT2J3cFBiNW5hdk1WamVxdXBiQzd2UmIxcnd0VTNNU3U2MUNZVW1xTmIwMGRsTndWZnZENlR4WlpvZXJUQ2N2LU9LMWRpSURFX091Wkxfd2xFMFM0Yl9uV0xNQTg1cEpZUjE3TG13c1lKU2NIVlFmT2J6b2I4QzNLTDBMVEtR?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.48,
-      "source_weight": 0.8,
-      "fetched_at": "2026-10-25T08:06:27.421Z"
     }
   ]
 }
