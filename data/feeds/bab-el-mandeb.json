@@ -1,8 +1,32 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-01T02:09:47.506Z",
+  "last_fetch": "2026-12-01T02:41:12.036Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_ccb91828cd856411",
+      "timestamp": 1796090896000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Houthi drone targets Saudi gas plant as coalition strikes Yemen - Gulf News",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNYTlyTVJhNjlGVnQtcVM5em9oNjJHbVk4MHh6cHY3THRiMVZCTFEweVJfWEdyQjM4NFlvdnVBaTU1SF9ZSXMyaG1IUEdNdE1KZEoycXYtZjItUG1kcWQ5SWx3U0RVcXZub0ROVmVPSDlHb0YxQ0ZsVGt6SVlDMmNONlJNSVYxc0g2MkxOSFM0V3ZIcFJjTHFyMFRRX3NvVXNZMFpxQ2ZzSzNfM1plc2lPOEkyRdIByAFBVV95cUxORkFxR3A2SnFBaW9Ic0VxcUtlSDMzM09kbzc2ZDRUUmlQNjFyQU4wRDRPLVFtUUJtQkpNRVg2aGxZUEJISUVBczF5N0JreVFOZmdoNTc4VDdGSWNrM2ZkVy1hd19IWVZHUlNPb3NSMFUyQllzUS13Yk1qTHFoWWtZWjg1M2lrMWRuQmZyUXpIMXBqeGxaSW1SVH",
+      "tags": [
+        "drone",
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYTlyTVJhNjlGVnQtcVM5em9oNjJHbVk4MHh6cHY3THRiMVZCTFEweVJfWEdyQjM4NFlvdnVBaTU1SF9ZSXMyaG1IUEdNdE1KZEoycXYtZjItUG1kcWQ5SWx3U0RVcXZub0ROVmVPSDlHb0YxQ0ZsVGt6SVlDMmNONlJNSVYxc0g2MkxOSFM0V3ZIcFJjTHFyMFRRX3NvVXNZMFpxQ2ZzSzNfM1plc2lPOEkyRdIByAFBVV95cUxORkFxR3A2SnFBaW9Ic0VxcUtlSDMzM09kbzc2ZDRUUmlQNjFyQU4wRDRPLVFtUUJtQkpNRVg2aGxZUEJISUVBczF5N0JreVFOZmdoNTc4VDdGSWNrM2ZkVy1hd19IWVZHUlNPb3NSMFUyQllzUS13Yk1qTHFoWWtZWjg1M2lrMWRuQmZyUXpIMXBqeGxaSW1SVHhqcWV1SVUwdFNvM0xMTlVqVnJGdy1rZUM5TXpNQ3ppMjRCMHFjWkxfZFlLN0FJNg?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-01T02:41:10.667Z"
+    },
     {
       "id": "rss_dbd93e485e314a6c",
       "timestamp": 1796088161000,
@@ -10942,27 +10966,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-10-25T13:16:46.836Z"
-    },
-    {
-      "id": "rss_45e049796e3a3c7b",
-      "timestamp": 1792923060000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Houthi attacks rock Riyadh when Saudi Arabia reopens airport | Daily Sabah - Daily Sabah",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPX2EwQzFPN2EtNE1xNTZHckhCNGZJOEM1eVNidi05eFdjdkY5bXdwX2ZzWTRRMlRRY0NBcDJlRmFsVWdfcWJGajVUcjhkZnpPLXg2SWpPdkwwRFNNazRfM2hoQzhLMm1SVTRxenB5MVRzQnR6TXFvRV9qNHFoTmZWMWs2UTZVYXh0Njd1T1J2cGdiVWFidE92SWtfQTB0RDF5SHZkONIBqgFBVV95cUxQM3dObmprNEpYcmxtdmhUeFdqY2ZvV19iZDg4UTVQMWdWV3BQOWlnVEdpQmhtcEtsUWZZSU0xaVBKUVpyRkU5dDAzTTVkM0x5RFFIdWlrOVZlNTk4YTVfT1BhZUk0bFpleElMVnBmY2pMNV9VYWloUDlFLWNaYmt0X2JDZWlaYmxrLWtUS204Sk9NSDFMZFVlVm5NNVJlR3VVQkhRZWhnX2",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX2EwQzFPN2EtNE1xNTZHckhCNGZJOEM1eVNidi05eFdjdkY5bXdwX2ZzWTRRMlRRY0NBcDJlRmFsVWdfcWJGajVUcjhkZnpPLXg2SWpPdkwwRFNNazRfM2hoQzhLMm1SVTRxenB5MVRzQnR6TXFvRV9qNHFoTmZWMWs2UTZVYXh0Njd1T1J2cGdiVWFidE92SWtfQTB0RDF5SHZkONIBqgFBVV95cUxQM3dObmprNEpYcmxtdmhUeFdqY2ZvV19iZDg4UTVQMWdWV3BQOWlnVEdpQmhtcEtsUWZZSU0xaVBKUVpyRkU5dDAzTTVkM0x5RFFIdWlrOVZlNTk4YTVfT1BhZUk0bFpleElMVnBmY2pMNV9VYWloUDlFLWNaYmt0X2JDZWlaYmxrLWtUS204Sk9NSDFMZFVlVm5NNVJlR3VVQkhRZWhnX21Jdw?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-25T17:09:01.375Z"
     }
   ]
 }
