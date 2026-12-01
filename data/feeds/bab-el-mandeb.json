@@ -1,8 +1,31 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-01T01:04:35.463Z",
+  "last_fetch": "2026-12-01T01:43:54.470Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_dbd93e485e314a6c",
+      "timestamp": 1796088161000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Houthi Drone Attack Sparks Fire At Saudi Gas Station In Khamis Mushait - Eurasia Review",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPWG9TTDl3dk16V2kyUWdZRWxDQVVFaEl1cUtUR0Z3YTgwNzJKNGJwc1U0S3NvdlVNSWQ2bk5JSEVmeXdRMXVmN3pUbUtCc19tZGxhUUtrSHFQUXViUGR0bXNpMnNSWHZ2NWFWdjNfWE0ybzFPcUlMbXVpbnItcE9FUVJkckkxOG5yUy1kTEE4c25XMzREODNqeGotVVY3MEtlaDRoNFh5Nk9jU2N0cEFz?oc=5\" target=\"_blank\">Houthi Drone Attack Sparks Fire At Saudi Gas Station In Khamis Mushait</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Eurasia Review</font>",
+      "tags": [
+        "drone"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWG9TTDl3dk16V2kyUWdZRWxDQVVFaEl1cUtUR0Z3YTgwNzJKNGJwc1U0S3NvdlVNSWQ2bk5JSEVmeXdRMXVmN3pUbUtCc19tZGxhUUtrSHFQUXViUGR0bXNpMnNSWHZ2NWFWdjNfWE0ybzFPcUlMbXVpbnItcE9FUVJkckkxOG5yUy1kTEE4c25XMzREODNqeGotVVY3MEtlaDRoNFh5Nk9jU2N0cEFz?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-01T01:43:53.244Z"
+    },
     {
       "id": "rss_eb09a4c714a222f4",
       "timestamp": 1796068914000,
@@ -10940,27 +10963,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-10-25T17:09:01.375Z"
-    },
-    {
-      "id": "rss_7862b741f10677bf",
-      "timestamp": 1792916042000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "warning",
-      "intensity": 2,
-      "text_summary": "Houthis threaten Riyadh airport as Saudi oil sites come under attack - The Arab Weekly",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNUW9BZGhCNzBjTGpMcWhnS0xMcFB2Y0xhZEQzSk5kcm81MkxXeGo5cGxkT0pzN2l3OGlWQ1FHTDJSdTZ0d1ZfbGhQUWo4T3ltRFhOLU5zWmpJT3ZRQWRSdTFQeVNnbnBQSmZELXdCUXk3ZW1lMlZOVXBSa0RiRDh3NzduU2RRR003TDNDTVpXSXBGY0U3QWc?oc=5\" target=\"_blank\">Houthis threaten Riyadh airport as Saudi oil sites come under attack</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Arab Weekly</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUW9BZGhCNzBjTGpMcWhnS0xMcFB2Y0xhZEQzSk5kcm81MkxXeGo5cGxkT0pzN2l3OGlWQ1FHTDJSdTZ0d1ZfbGhQUWo4T3ltRFhOLU5zWmpJT3ZRQWRSdTFQeVNnbnBQSmZELXdCUXk3ZW1lMlZOVXBSa0RiRDh3NzduU2RRR003TDNDTVpXSXBGY0U3QWc?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-25T13:16:46.835Z"
     }
   ]
 }
