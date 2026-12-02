@@ -1,8 +1,94 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-01T20:19:17.866Z",
+  "last_fetch": "2026-12-02T16:17:44.095Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_dd661e4ffdc117fc",
+      "timestamp": 1796212487000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Houthi drone attack attempt sparks fire in Saudi Arabia - A News",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQVnhIZnFtV3pHWVRXekVPZ2cwaV9VeWZVR2tWUHhzR1ZPRk4wd0Z0YmpvRzlnX3hfMFFEUk0tTUNjLU1kTVJKVjBGMGswTDExSmZORTdIRWh6MUFVbnFoSUtzbmZOQTJ3QlJObUxmOXlTc2VsbmFMQk5GMXc5dXlENGdIVXJUWUxUV01ZMnVmSGRlNkc3dmNWYm5XaVgyMzA?oc=5\" target=\"_blank\">Houthi drone attack attempt sparks fire in Saudi Arabia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">A News</font>",
+      "tags": [
+        "drone"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVnhIZnFtV3pHWVRXekVPZ2cwaV9VeWZVR2tWUHhzR1ZPRk4wd0Z0YmpvRzlnX3hfMFFEUk0tTUNjLU1kTVJKVjBGMGswTDExSmZORTdIRWh6MUFVbnFoSUtzbmZOQTJ3QlJObUxmOXlTc2VsbmFMQk5GMXc5dXlENGdIVXJUWUxUV01ZMnVmSGRlNkc3dmNWYm5XaVgyMzA?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-02T16:17:42.675Z"
+    },
+    {
+      "id": "rss_3a19d2828b2fae5d",
+      "timestamp": 1796181903000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "AI video exaggerates damage from Houthi attack on Saudi skyscraper - AFP Fact Check",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KOTM0dUVUaEV4NUszSjFLalpOcG95TjBHVXlFRWJHalV5MzZTT0EwbXpCR0dKQzdTMXRId3h3S1dyeXVIY2RTUHY3QV81TkZQbTJoVEV3Nk4?oc=5\" target=\"_blank\">AI video exaggerates damage from Houthi attack on Saudi skyscraper</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AFP Fact Check</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KOTM0dUVUaEV4NUszSjFLalpOcG95TjBHVXlFRWJHalV5MzZTT0EwbXpCR0dKQzdTMXRId3h3S1dyeXVIY2RTUHY3QV81TkZQbTJoVEV3Nk4?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-02T16:17:42.674Z"
+    },
+    {
+      "id": "rss_9fd6ba7bdd29b3b3",
+      "timestamp": 1796178600000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Houthi strike on Saudi Arabia reportedly kills 60 Yemeni soldiers - The Guardian",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUEdoMjRHSVVfalJ5UUNlQjkzaE41Y0ZxemcyLWk1R3J3OGVMakpUQV9rYVpvTU5BSF9kUENXLVgweVNsMXYtLVNEbk9rdHh1U2JtbHJ0MlpXZDY4Y0NsTVN3SmYxYmdNZmFVekNnYTZlODVaS29RRDFabnhTMEFuLW1LU0dvaUR6RUIwUXRBQVdQM2lLYjM2N0ExZHVsbXJacEphRWs3bDg?oc=5\" target=\"_blank\">Houthi strike on Saudi Arabia reportedly kills 60 Yemeni soldiers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Guardian</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUEdoMjRHSVVfalJ5UUNlQjkzaE41Y0ZxemcyLWk1R3J3OGVMakpUQV9rYVpvTU5BSF9kUENXLVgweVNsMXYtLVNEbk9rdHh1U2JtbHJ0MlpXZDY4Y0NsTVN3SmYxYmdNZmFVekNnYTZlODVaS29RRDFabnhTMEFuLW1LU0dvaUR6RUIwUXRBQVdQM2lLYjM2N0ExZHVsbXJacEphRWs3bDg?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-02T16:17:42.674Z"
+    },
+    {
+      "id": "rss_64a5b59363e1226d",
+      "timestamp": 1796166270000,
+      "source": "Al Jazeera",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Yemeni government forces attack Houthi-held territory as battles spread - Al Jazeera",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFl2cjJCOWhzVVgyc211NlgzaW0tOEpkTUtIdEdpeXRXMEdjZ0Y2d1VDYmZtcnpZWGRKTnc3QVQwSGlHZzBUdEFwSVExODlsMGJQTHVOV2JfelBQejE1S1g0YzJCcDV3V0hzYjNHbHUxazdQajZCVGRyLTRzQzlaSHFJczE5R1hCbUhmNlkxYkx2ZFVrS1JFVVZEYW5MYW8yMVlYSHNoZHlwbmpsYzlDLVhB0gG3AUFVX3lxTE9tNlk5bFZNYmswYjZlS2NRa1RJVXljZlVQdEl1cmdTZENveExoaUZSci1oVllqNXYzLW53Rl82aExsNTJFaXVFS3dWZUsweUhySmpTcjFWVDRoOG83MmYyNEl0cE83VzFEd0ZtNnZrNlBmYTctYVhJZWxBVnJtVFFUaXEtNFR4YXl2clI4NFVwWEpCMnhLYVQwNj",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFl2cjJCOWhzVVgyc211NlgzaW0tOEpkTUtIdEdpeXRXMEdjZ0Y2d1VDYmZtcnpZWGRKTnc3QVQwSGlHZzBUdEFwSVExODlsMGJQTHVOV2JfelBQejE1S1g0YzJCcDV3V0hzYjNHbHUxazdQajZCVGRyLTRzQzlaSHFJczE5R1hCbUhmNlkxYkx2ZFVrS1JFVVZEYW5MYW8yMVlYSHNoZHlwbmpsYzlDLVhB0gG3AUFVX3lxTE9tNlk5bFZNYmswYjZlS2NRa1RJVXljZlVQdEl1cmdTZENveExoaUZSci1oVllqNXYzLW53Rl82aExsNTJFaXVFS3dWZUsweUhySmpTcjFWVDRoOG83MmYyNEl0cE83VzFEd0ZtNnZrNlBmYTctYVhJZWxBVnJtVFFUaXEtNFR4YXl2clI4NFVwWEpCMnhLYVQwNjIwOVlmdVBSWW1PbTYtUXR2czdOankzYlFuQVRHOA?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.48,
+      "source_weight": 0.8,
+      "fetched_at": "2026-12-02T16:17:42.674Z"
+    },
     {
       "id": "rss_dfd258607ca978f0",
       "timestamp": 1796146310000,
@@ -10869,99 +10955,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-10-26T18:46:18.307Z"
-    },
-    {
-      "id": "rss_bbe2ab42f966d237",
-      "timestamp": 1792997532000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Saudi-led coalition destroys Houthi missile-storage tunnels in Yemen operation - chinadailyhk",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kTWhwOWp2eDViWUpTdm95ekRuS1BuamVoRnFHMzE0bm1ESUJ3blVXaVlpMnJoQUE4YlZGdFliOHNJYzVQdl93czFVS09Ra09XMGtJU0t3ZGs?oc=5\" target=\"_blank\">Saudi-led coalition destroys Houthi missile-storage tunnels in Yemen operation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">chinadailyhk</font>",
-      "tags": [
-        "missile",
-        "coalition"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kTWhwOWp2eDViWUpTdm95ekRuS1BuamVoRnFHMzE0bm1ESUJ3blVXaVlpMnJoQUE4YlZGdFliOHNJYzVQdl93czFVS09Ra09XMGtJU0t3ZGs?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-26T12:08:38.198Z"
-    },
-    {
-      "id": "rss_4861f8161c8e2ac9",
-      "timestamp": 1792993759000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 2,
-      "text_summary": "Saudi-led coalition hits Houthi missile sites after Riyadh targeted again - South China Morning Post",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxNdlZiVGRvdnJQYmZmMkltNlowc0VxMHdYcnk4cnpINlM5dk4yYjc2eDI3OGxJbXRNVW9meFpERWd1UHBsV1hxYjlJRUR0cFAtNUFBaEZGdHZ1UE9YV3lIOE5OdkhhLTBlYnhtYnNwTWN4MXdETlExM0hfeVYtdms5ODlpNXR4R1ZPNHNYVzdGc3Z6NDRCNVIxczFKWDJRaEo0Y0V1d2Rycm5GanhISDN0Wkg0WlVPay1ROHVLd3FwMnBQdFdMQjMtNS10NThQWXfSAc8BQVVfeXFMT2lHVFZlYzloNzluS0tqdElQVlZUWkdrM3E2bFRLdEcyQmxOaWxpNWFSenc2T3JZRU5ES3F0UHgzSEtCUjUzeUZrV09HZEtramxDUjFXVEF4N050ZEtJYjRyaGxIZU1CbDNvUmpEWUoxM2UzVFdacmxhbVZOWj",
-      "tags": [
-        "missile",
-        "coalition"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdlZiVGRvdnJQYmZmMkltNlowc0VxMHdYcnk4cnpINlM5dk4yYjc2eDI3OGxJbXRNVW9meFpERWd1UHBsV1hxYjlJRUR0cFAtNUFBaEZGdHZ1UE9YV3lIOE5OdkhhLTBlYnhtYnNwTWN4MXdETlExM0hfeVYtdms5ODlpNXR4R1ZPNHNYVzdGc3Z6NDRCNVIxczFKWDJRaEo0Y0V1d2Rycm5GanhISDN0Wkg0WlVPay1ROHVLd3FwMnBQdFdMQjMtNS10NThQWXfSAc8BQVVfeXFMT2lHVFZlYzloNzluS0tqdElQVlZUWkdrM3E2bFRLdEcyQmxOaWxpNWFSenc2T3JZRU5ES3F0UHgzSEtCUjUzeUZrV09HZEtramxDUjFXVEF4N050ZEtJYjRyaGxIZU1CbDNvUmpEWUoxM2UzVFdacmxhbVZOWjdnb3E1NjBxZ0k0RjlJUUVaVERMQlJEOHNXU3NYdjdhVjBIYWFuMXlJQXliaVhJMHFyV1p1QW1iSHNwSEwxNkdaSUoyS2E4dDR5T24wX3JDU1FV?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-26T12:08:38.198Z"
-    },
-    {
-      "id": "rss_b105869b4bc09f12",
-      "timestamp": 1792990350000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 3,
-      "text_summary": "Coalition destroys Houthi missile launchers in Sanaa after foiled attack on Riyadh - Arab News",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxOLUJNY1NkTzhac1p0elZFdHBxdFZ0NDg2emlIb3luejBEQ0szYUZyV1Bid0NnaHBpd0lVT29NdnVjS25rU1RSbUZkb002V0MxS0xmbU84UEE0VmxMRm44blozTFptS0hNOFFLbTdoQ2JVY0d4R0dVQ090S213VElIeG9JSmVncXIxQnphaUpiX1BCWVVmeW95RTBiaWp3WXAxY283cDIzY05xZWFnVkZFN2ZUZTctMVJmYXBKS2w4cmJyM3pwa09j?oc=5\" target=\"_blank\">Coalition destroys Houthi missile launchers in Sanaa after foiled attack on Riyadh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Arab News</font>",
-      "tags": [
-        "missile",
-        "coalition"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLUJNY1NkTzhac1p0elZFdHBxdFZ0NDg2emlIb3luejBEQ0szYUZyV1Bid0NnaHBpd0lVT29NdnVjS25rU1RSbUZkb002V0MxS0xmbU84UEE0VmxMRm44blozTFptS0hNOFFLbTdoQ2JVY0d4R0dVQ090S213VElIeG9JSmVncXIxQnphaUpiX1BCWVVmeW95RTBiaWp3WXAxY283cDIzY05xZWFnVkZFN2ZUZTctMVJmYXBKS2w4cmJyM3pwa09j?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-26T05:42:51.479Z"
-    },
-    {
-      "id": "rss_148632c4deba7c9a",
-      "timestamp": 1792986480000,
-      "source": "Reuters",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Houthis say they attacked Saudi oil pumping stations, Riyadh airport as fighting intensifies - Reuters",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxORlYwOVl3Z1hlOFdacWVmeXZVNnVhejFlWDVOR0toczJ2MWNjT1FMRWZjVU0xd1hGaGtzNU9VcGdYSnR1Z2NVQjFfRVpKallEcEVuTzNweldmeEdYOE05UXFOejl1ekR1ZjlxUlhHT1NLa3J0cmZYWUxhSEs2eXNGb2xNNUJycVNWci1ZVzZUOXBSNGc0bzRJNWVTTnVlWHhXRlBrLWRTOV9HbmlJTmVfZk95N0FIQnBLQTlTa3N3eFBaVDJMWGptVU1VN3A?oc=5\" target=\"_blank\">Houthis say they attacked Saudi oil pumping stations, Riyadh airport as fighting intensifies</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORlYwOVl3Z1hlOFdacWVmeXZVNnVhejFlWDVOR0toczJ2MWNjT1FMRWZjVU0xd1hGaGtzNU9VcGdYSnR1Z2NVQjFfRVpKallEcEVuTzNweldmeEdYOE05UXFOejl1ekR1ZjlxUlhHT1NLa3J0cmZYWUxhSEs2eXNGb2xNNUJycVNWci1ZVzZUOXBSNGc0bzRJNWVTTnVlWHhXRlBrLWRTOV9HbmlJTmVfZk95N0FIQnBLQTlTa3N3eFBaVDJMWGptVU1VN3A?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.51,
-      "source_weight": 0.85,
-      "fetched_at": "2026-10-26T12:08:38.197Z"
     }
   ]
 }
