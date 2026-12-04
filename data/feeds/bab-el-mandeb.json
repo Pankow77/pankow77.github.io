@@ -1,8 +1,73 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-04T09:45:55.104Z",
+  "last_fetch": "2026-12-04T18:38:42.274Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_516a27ea03af3036",
+      "timestamp": 1796387719000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "warning",
+      "intensity": 2,
+      "text_summary": "Red Sea transits hit post-crisis highs as container lines return despite Houthi port threat - Lloyd's List",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNOFBvcTB2dkRBVm01SkhZUEFrMmVOMUV3blo5TWdCd0llTFZVbVVrc2VxT3pxRG5SY0ExVU5sRDVfQ2h5TFZfbDhHRXlEbEItSHJURU16aGJydWlLemY3LTBZRFZPZldNT1dvbmRCSEZ0VnRTYTh4UDBlai1iT1F0MEQyWFBPWXRMZmE4dld4bnQ4RmpSSFg0NTRHR2tpd2xQQUxuZ3htR3RKVTNWQTF5Q0hMWGgtTmNmUHQ3Vmp5ZHBzMVZBVXFv?oc=5\" target=\"_blank\">Red Sea transits hit post-crisis highs as container lines return despite Houthi port threat</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Lloyd's List</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOFBvcTB2dkRBVm01SkhZUEFrMmVOMUV3blo5TWdCd0llTFZVbVVrc2VxT3pxRG5SY0ExVU5sRDVfQ2h5TFZfbDhHRXlEbEItSHJURU16aGJydWlLemY3LTBZRFZPZldNT1dvbmRCSEZ0VnRTYTh4UDBlai1iT1F0MEQyWFBPWXRMZmE4dld4bnQ4RmpSSFg0NTRHR2tpd2xQQUxuZ3htR3RKVTNWQTF5Q0hMWGgtTmNmUHQ3Vmp5ZHBzMVZBVXFv?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-04T18:38:41.111Z"
+    },
+    {
+      "id": "rss_4605d306046d0029",
+      "timestamp": 1796385600000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Syria denies reports of officers killed in Houthi attack, reaffirms military cooperation with Saudi Arabia - Middle East Monitor",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNC04Zy1pYU5Ga0ZrLVhmcVplR2czMlM4UDJOeFZNQ3lSaGtINm56ZG4zSERIem9sMS1SN0JDRktjVEpoU2FyT3dzU2NWd0MwVUoyckNJa00zSmhKLVVUR3E1OXNrdENkNXhsZ284UkNBRDJIVmJ3WnlsaGt0R1hEXzU0RTNSU2JYa09uRkp4M0tjY0xDUC11Y2RSdmNPTDFocnlMb0lQelhnRTFiZGw0eExHX01kUEt6YjJLUTNEc2REX1FKT3FxQWI5a1JCams0bTN2NzV3cER1X0x0ekM3QUREVdIB6AFBVV95cUxNdEtZUnAzR2QyUE1wVzk1Wnpma2lRQTdmYXJUNldhSlUzVkJld1ROTk45ckFISnZhcmFrVi05ZS1XLWFLMEY1OFVEblR1dXBmMWF3YS1DUVlrek5fT3RwT0ZmVGdvcmdDOU",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNC04Zy1pYU5Ga0ZrLVhmcVplR2czMlM4UDJOeFZNQ3lSaGtINm56ZG4zSERIem9sMS1SN0JDRktjVEpoU2FyT3dzU2NWd0MwVUoyckNJa00zSmhKLVVUR3E1OXNrdENkNXhsZ284UkNBRDJIVmJ3WnlsaGt0R1hEXzU0RTNSU2JYa09uRkp4M0tjY0xDUC11Y2RSdmNPTDFocnlMb0lQelhnRTFiZGw0eExHX01kUEt6YjJLUTNEc2REX1FKT3FxQWI5a1JCams0bTN2NzV3cER1X0x0ekM3QUREVdIB6AFBVV95cUxNdEtZUnAzR2QyUE1wVzk1Wnpma2lRQTdmYXJUNldhSlUzVkJld1ROTk45ckFISnZhcmFrVi05ZS1XLWFLMEY1OFVEblR1dXBmMWF3YS1DUVlrek5fT3RwT0ZmVGdvcmdDOURpUk43ME5BNmNxbndHNV8zam12aUFhcHZVQmxaOUNlZEVnMGpKam5MZmxvTm1GYVNjVTdBN3UwU0lnOEZENWVVZTdLd1JEVjNsekk3cGladm8zUHk0anl2bHZRdDRkYlFfNTZvVXFzTzZlOVVac05JQURfWUIzMlZoeVRDUzVz?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-04T18:38:41.110Z"
+    },
+    {
+      "id": "rss_7b838cb342bf4728",
+      "timestamp": 1796384820000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Saudi Civil Defense says four injured by debris from downed Houthi missile - Al Arabiya English",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaWRGSFVNUXVDdlFQT0NHMGt3R0RwOHVfMklYcWlVYVozOXVWb0VDOFdhcHIzNHNpVmhNNGpfMnBqNUV5SjVwOEgtTkxIVHdPaDhDQUdDc2tvX3Q1aG9URjB6V0poeVNvNFFBakh4TjIyNWtDUHUwNk5DRUFtaDZrSk9JYy1OZXJfX19WMkdJYU85MU54NEJWNmxyMEN0bGF4MHFLZ0c1RXdhWjk3OFZCN1lQblB3eXlhTTNkWHV0bHp3cU9FVFNnakxqZGRLM2hh0gHWAUFVX3lxTFBSSXlsOWJfNzZPNlFHNW54OG1EZlNMTWRsWlI5d29sZEU5LUtwdElFeVplcTdiU1R1bjh3V2Jra2pwdll2aWo3SmZOYXlpQWlZS0NnM042aUNldWJ0Vmp6MEtwRlNfbzZKWUhYeC1tYUk2Q3lqQ2hlZDQyVH",
+      "tags": [
+        "missile"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaWRGSFVNUXVDdlFQT0NHMGt3R0RwOHVfMklYcWlVYVozOXVWb0VDOFdhcHIzNHNpVmhNNGpfMnBqNUV5SjVwOEgtTkxIVHdPaDhDQUdDc2tvX3Q1aG9URjB6V0poeVNvNFFBakh4TjIyNWtDUHUwNk5DRUFtaDZrSk9JYy1OZXJfX19WMkdJYU85MU54NEJWNmxyMEN0bGF4MHFLZ0c1RXdhWjk3OFZCN1lQblB3eXlhTTNkWHV0bHp3cU9FVFNnakxqZGRLM2hh0gHWAUFVX3lxTFBSSXlsOWJfNzZPNlFHNW54OG1EZlNMTWRsWlI5d29sZEU5LUtwdElFeVplcTdiU1R1bjh3V2Jra2pwdll2aWo3SmZOYXlpQWlZS0NnM042aUNldWJ0Vmp6MEtwRlNfbzZKWUhYeC1tYUk2Q3lqQ2hlZDQyVHMxNkI3ZE5NX3dTZTlUWlY3NG5qamdQSzNTaWk5dUNKWHFyOENiT3hXbUZFcG1wV2s3Z21MNnFCNWoyVWlTWkNjRkNDS3IxbzRzaGdGVE9kSzBIZ1VYU3FvdkE?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-04T18:38:41.112Z"
+    },
     {
       "id": "rss_ac84f5e214b19a74",
       "timestamp": 1796344380000,
@@ -23,6 +88,30 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-04T09:45:53.844Z"
+    },
+    {
+      "id": "rss_78a37e6af49d66f8",
+      "timestamp": 1796343420000,
+      "source": "OSINT",
+      "actor": "iran",
+      "action_type": "claim",
+      "intensity": 2,
+      "text_summary": "Iran claims more tankers hitting sea mines in Strait of Hormuz despite U.S. military protection - CBS News",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ1F3bWItdktsQ1d1NzROeVBUSmZyZE90TG5nR2pqV0cyU1dsS0NEUGhlamwwVDk4MVdKRmNHc1Q4UXZjcllIUzl3QjEzTVN2QXNfNUt3aWEtUzNkOE0xUklwSjBUSkZ6dTlRT3RuM0VaanJNTW5ISG8waVdSMzh2dFVMRXBvbXRqTm1ERFRDRUNfTUstNzlDS1hacHMxTkkySGxtWTFLYkc?oc=5\" target=\"_blank\">Iran claims more tankers hitting sea mines in Strait of Hormuz despite U.S. military protection</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CBS News</font>",
+      "tags": [
+        "iran-proxy",
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ1F3bWItdktsQ1d1NzROeVBUSmZyZE90TG5nR2pqV0cyU1dsS0NEUGhlamwwVDk4MVdKRmNHc1Q4UXZjcllIUzl3QjEzTVN2QXNfNUt3aWEtUzNkOE0xUklwSjBUSkZ6dTlRT3RuM0VaanJNTW5ISG8waVdSMzh2dFVMRXBvbXRqTm1ERFRDRUNfTUstNzlDS1hacHMxTkkySGxtWTFLYkc?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-04T18:38:41.111Z"
     },
     {
       "id": "rss_e848b039a3843e3c",
@@ -289,6 +378,29 @@
       "fetched_at": "2026-12-03T18:20:25.440Z"
     },
     {
+      "id": "rss_5eb663e026060b16",
+      "timestamp": 1796280384000,
+      "source": "OSINT",
+      "actor": "other",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "India condemns attack on Indian-flagged vessel in Red Sea; all 14 crew members, including 13 Indians, rescued - DD News",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPcFhBdjdWUzktUlF5VjBCVU9md3RWLXlXUGZESG9fMjlydUZTNUtnMnU2cEowZzRKTUoyTlRpMnpFN2ZQQWFqVEU3ZVpMUkJLUXZmcERCSTBJUUpBNzhrVFhkLTRvOTR4TzFkTmNoRGd1MnZFX0ZwQUpyZDRZeFVIT0pVeUVWZXp0dm5abEpuTHFJMnp6SEFqU1ZjUHBYNWNkWUhjNjYyZEU1MVNJRmVieXRUWVJmUy04VkROT0o1M0dORWVMck1KYmRaSGs?oc=5\" target=\"_blank\">India condemns attack on Indian-flagged vessel in Red Sea; all 14 crew members, including 13 Indians, rescued</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DD Ne",
+      "tags": [
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcFhBdjdWUzktUlF5VjBCVU9md3RWLXlXUGZESG9fMjlydUZTNUtnMnU2cEowZzRKTUoyTlRpMnpFN2ZQQWFqVEU3ZVpMUkJLUXZmcERCSTBJUUpBNzhrVFhkLTRvOTR4TzFkTmNoRGd1MnZFX0ZwQUpyZDRZeFVIT0pVeUVWZXp0dm5abEpuTHFJMnp6SEFqU1ZjUHBYNWNkWUhjNjYyZEU1MVNJRmVieXRUWVJmUy04VkROT0o1M0dORWVMck1KYmRaSGs?oc=5",
+      "feed_id": "gn-shipping-redsea",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-04T18:38:42.268Z"
+    },
+    {
       "id": "rss_50324b37a8ce7eab",
       "timestamp": 1796273015000,
       "source": "Al Jazeera",
@@ -356,6 +468,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-03T18:20:23.823Z"
+    },
+    {
+      "id": "rss_3aa4f0f3a0ada46d",
+      "timestamp": 1796259058000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Red Sea Shipping Slows After Houthi Attacks on Saudi Oil Sites - Politics Today",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQQVk0OGxLWkdxSHh5WU53SEYyc0dUNExNYUk3RW53OGVBY1FvM3dXU3ZSd3NqMktRQjJ1WENyQVlJNEZJTU03QjZnZmQ4cVNLZWdFY3k5cFlzb1pyYkFFcnRmT0c0RmdwWjBKRVE2RmtKTW1DMldPeTlsVnJEVmY2bjlhVzV2Tzd5ZjcwLUd6TWo1Rjl6eldnUQ?oc=5\" target=\"_blank\">Red Sea Shipping Slows After Houthi Attacks on Saudi Oil Sites</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Politics Today</font>",
+      "tags": [
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQVk0OGxLWkdxSHh5WU53SEYyc0dUNExNYUk3RW53OGVBY1FvM3dXU3ZSd3NqMktRQjJ1WENyQVlJNEZJTU03QjZnZmQ4cVNLZWdFY3k5cFlzb1pyYkFFcnRmT0c0RmdwWjBKRVE2RmtKTW1DMldPeTlsVnJEVmY2bjlhVzV2Tzd5ZjcwLUd6TWo1Rjl6eldnUQ?oc=5",
+      "feed_id": "gn-shipping-redsea",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-04T18:38:42.269Z"
     },
     {
       "id": "rss_2d88bc6e2045350a",
@@ -10812,140 +10947,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-10-27T22:48:58.750Z"
-    },
-    {
-      "id": "rss_0490579234e66921",
-      "timestamp": 1793119973000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "claim",
-      "intensity": 2,
-      "text_summary": "Middle East latest: Saudi Arabia reports missile interception damage in Riyadh as Houthis claim more attacks - The National",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQdmN6SzJtQ0JYM2gwc3RFSmQ5V3lFTFVfbk04VEdnUXJDcVRZTE90aDVfSUhvVzFUOExCT0FNd2h5MFFjMlltY3dwd2JUc3ZtM1R6RXRXdldlMUZBSnZrR1pteE4yeGd2Vi1saWwySzh3MTJFQWpsNGFNQ1NQWFRPMmtkMkE4Uko4LUZaZTdUMWFQOWFqRXhSZ0k1ZWVPcmhpc1FXZ0FaYVBxRWFuTkNydzF3?oc=5\" target=\"_blank\">Middle East latest: Saudi Arabia reports missile interception damage in Riyadh as Houthis claim more attacks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The National</font>",
-      "tags": [
-        "missile"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdmN6SzJtQ0JYM2gwc3RFSmQ5V3lFTFVfbk04VEdnUXJDcVRZTE90aDVfSUhvVzFUOExCT0FNd2h5MFFjMlltY3dwd2JUc3ZtM1R6RXRXdldlMUZBSnZrR1pteE4yeGd2Vi1saWwySzh3MTJFQWpsNGFNQ1NQWFRPMmtkMkE4Uko4LUZaZTdUMWFQOWFqRXhSZ0k1ZWVPcmhpc1FXZ0FaYVBxRWFuTkNydzF3?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-27T18:51:00.363Z"
-    },
-    {
-      "id": "rss_73cacef8b0d56661",
-      "timestamp": 1793116861000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Explosions heard over Riyadh as Saudi authorities say Houthi missiles downed, and other Mideast news - Boston Herald",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxObHhCLVo4TE92cXB6MkdJWk5PejB2dnVWM2JoWVhhWW9TbjFXbmlocjhtZUZqUHZsVEtGc0ROeDg3eDlNV19hVnhFalM3T0RkZlJVZUthd1NoNFFEVWZjSWpiM2NiZlhCRlE1ZHFuOF9JZEkzeEwzbFRlMFBYZUFvRWJoZjZXc3M?oc=5\" target=\"_blank\">Explosions heard over Riyadh as Saudi authorities say Houthi missiles downed, and other Mideast news</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Boston Herald</font>",
-      "tags": [
-        "missile"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObHhCLVo4TE92cXB6MkdJWk5PejB2dnVWM2JoWVhhWW9TbjFXbmlocjhtZUZqUHZsVEtGc0ROeDg3eDlNV19hVnhFalM3T0RkZlJVZUthd1NoNFFEVWZjSWpiM2NiZlhCRlE1ZHFuOF9JZEkzeEwzbFRlMFBYZUFvRWJoZjZXc3M?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-27T18:51:00.363Z"
-    },
-    {
-      "id": "rss_be5246ed89e96fb1",
-      "timestamp": 1793111046000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "defensive",
-      "intensity": 2,
-      "text_summary": "Houthi Ballistic Missile Intercepted Near Belgian Minehunter in Bab el-Mandeb - Naval News",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPamstRDlXZXJUUzNzdTJmUTdkcmtGd3NhT3N4bmNORWRBQ2NJSmU1REJ2SzV6WTRhWUEyZXppMnZYVjVmQ3YyTGxzM19PWFE5Q1FOYnlrZjlCd1RpbkxVTWNSU2VvMnoxVUZNSnFKRXlHdlNqdmE0NUs4bFROell5bFE5cFFuQUM0VXRSVTVyOXVZY0Z5RkE4bzB2WFdhQmMwdU5TRHBUM1F0ZlVab0lfVWFoMnZyQkxNekFFTzRYTFk?oc=5\" target=\"_blank\">Houthi Ballistic Missile Intercepted Near Belgian Minehunter in Bab el-Mandeb</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Naval News</font>",
-      "tags": [
-        "missile"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPamstRDlXZXJUUzNzdTJmUTdkcmtGd3NhT3N4bmNORWRBQ2NJSmU1REJ2SzV6WTRhWUEyZXppMnZYVjVmQ3YyTGxzM19PWFE5Q1FOYnlrZjlCd1RpbkxVTWNSU2VvMnoxVUZNSnFKRXlHdlNqdmE0NUs4bFROell5bFE5cFFuQUM0VXRSVTVyOXVZY0Z5RkE4bzB2WFdhQmMwdU5TRHBUM1F0ZlVab0lfVWFoMnZyQkxNekFFTzRYTFk?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-27T18:51:00.363Z"
-    },
-    {
-      "id": "rss_02360c43d0848bc1",
-      "timestamp": 1793110989000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 2,
-      "text_summary": "\"Direct Hit\": Houthis Claim Targeted Saudi Ministry With Ballistic Missile - NDTV",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNeUZSVU1wakItSGU4ZkphY0ZRWWo5Q2c1d0dXdU5IeWVVR25jNlZZb3JoTWt2NS1hUHZlajh2ZmFIRW9EQ1JwcGtKbF93ZEFUelhLVWFZNzNGZXEtV0RGU3RqaUpmWlhRUlFGcEpWZG5hc1gzaVB2VWd1Zlo5eVZnQkFIVnBYbVFscmJ1cTJaRHJEYy11Z0JEbUtwZm9MV0JEMko2WV9NTFJFaHdwSzMtLWRB0gG6AUFVX3lxTE5yZkk2RVVWS2JpbXh5NHZLT3RZTE5ONk9fVV9vMHNDLThibjlVdkZJaU1sc09DakxNbk9ZdWgxZW5aWGJ0ZTdsVHFGbzY3R1pBbHlrdDlTM2stUmh5dGxGcm1NNTVhVW1vVVd5Rm5pRHMzVzMxd2dNbDh3TkRXcHVXNXpGZDkzT1Q4YUxjdGlEb1RSNnBia1RibH",
-      "tags": [
-        "missile"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeUZSVU1wakItSGU4ZkphY0ZRWWo5Q2c1d0dXdU5IeWVVR25jNlZZb3JoTWt2NS1hUHZlajh2ZmFIRW9EQ1JwcGtKbF93ZEFUelhLVWFZNzNGZXEtV0RGU3RqaUpmWlhRUlFGcEpWZG5hc1gzaVB2VWd1Zlo5eVZnQkFIVnBYbVFscmJ1cTJaRHJEYy11Z0JEbUtwZm9MV0JEMko2WV9NTFJFaHdwSzMtLWRB0gG6AUFVX3lxTE5yZkk2RVVWS2JpbXh5NHZLT3RZTE5ONk9fVV9vMHNDLThibjlVdkZJaU1sc09DakxNbk9ZdWgxZW5aWGJ0ZTdsVHFGbzY3R1pBbHlrdDlTM2stUmh5dGxGcm1NNTVhVW1vVVd5Rm5pRHMzVzMxd2dNbDh3TkRXcHVXNXpGZDkzT1Q4YUxjdGlEb1RSNnBia1RibHIyRDk2Y0FxZ28wM0pBUGxoLV83ellzOUZKVkhHOW84QQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-28T08:12:17.932Z"
-    },
-    {
-      "id": "rss_ff7195f6e5dc6fd2",
-      "timestamp": 1793109103000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "claim",
-      "intensity": 3,
-      "text_summary": "Yemen's Houthis claim attack on Saudi oil refinery, blasts shake Riyadh - The New Arab",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPWXJiak4wNXlWNExKQ08tcXdrLVcxd1FSWXNLaFFBZFhPdDBmdElrNkJDdnk2bUdNX3JhSHp1QU0ySHp6WGdkRkRCZWFuWFdnekVTU3VLSTlzN01GMlNjTmFZWEFveGx3TUhQaTRfX1RuSXRadU4zbGZiQ1ZSeUw3LUgxdzdmYzZ2LTl1UWNjUGRmQQ?oc=5\" target=\"_blank\">Yemen's Houthis claim attack on Saudi oil refinery, blasts shake Riyadh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New Arab</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWXJiak4wNXlWNExKQ08tcXdrLVcxd1FSWXNLaFFBZFhPdDBmdElrNkJDdnk2bUdNX3JhSHp1QU0ySHp6WGdkRkRCZWFuWFdnekVTU3VLSTlzN01GMlNjTmFZWEFveGx3TUhQaTRfX1RuSXRadU4zbGZiQ1ZSeUw3LUgxdzdmYzZ2LTl1UWNjUGRmQQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-27T18:51:00.363Z"
-    },
-    {
-      "id": "rss_40594e6d57f7b52f",
-      "timestamp": 1793100611000,
-      "source": "Reuters",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Yemen's Houthis say they launched an attack on Saudi Ras Tanura oil refinery - Reuters",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMU9tRHdmbzQ2ZHlsQzBDVmpqUEhlTk9meXgzN1VMOWlUMnlKOU1ibFRMQ1VQNDNjTkloUG9lb054S2JXZ2YwMS1MMXM4b1pwczl2clNyTHM5RGZVdnd6bzJXTVl4bW4yZ0pGTEV2aEV4dlR2cDNkc0lvNjVMN2ZScklvRDE3S1VyS0FoaC02Z3BqTHJPeTJrekxhM0dONmN0VzdXTmE5QjNfM0pIZ1Q2SHMtSkZzbFNqSThaN2RybDFBdw?oc=5\" target=\"_blank\">Yemen's Houthis say they launched an attack on Saudi Ras Tanura oil refinery</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMU9tRHdmbzQ2ZHlsQzBDVmpqUEhlTk9meXgzN1VMOWlUMnlKOU1ibFRMQ1VQNDNjTkloUG9lb054S2JXZ2YwMS1MMXM4b1pwczl2clNyTHM5RGZVdnd6bzJXTVl4bW4yZ0pGTEV2aEV4dlR2cDNkc0lvNjVMN2ZScklvRDE3S1VyS0FoaC02Z3BqTHJPeTJrekxhM0dONmN0VzdXTmE5QjNfM0pIZ1Q2SHMtSkZzbFNqSThaN2RybDFBdw?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.51,
-      "source_weight": 0.85,
-      "fetched_at": "2026-10-27T13:27:35.955Z"
     }
   ]
 }
