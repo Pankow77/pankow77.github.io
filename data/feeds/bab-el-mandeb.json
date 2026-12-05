@@ -1,8 +1,53 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-05T01:29:37.530Z",
+  "last_fetch": "2026-12-05T09:42:24.152Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_53585e8e310a8d1f",
+      "timestamp": 1796462535000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Houthis strike Saudi port pier, cause limited damage, no casualties - Deccan Herald",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNeVRYUEdzQVJ6N1hzU3laQ1ptS3pJV2s3NzVsSTgyNy1DbjNHLTF5TlE3Vk9WOTVHLVZCbDJQWnB6ZURvRHlxNnZwMzZ3RnVnTDhvam1XSzhTMnByREgtVDJQaWticW03dW44MDFkTU16VktaNUFVbk1RbER6TmZ6aE5tNUJDWFNVZGZEOFF2TGo0QWVybmw2MDE4MWU4Y1pNd2YwekR0NU9ISHdhWHo2TzNn?oc=5\" target=\"_blank\">Houthis strike Saudi port pier, cause limited damage, no casualties</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Deccan Herald</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeVRYUEdzQVJ6N1hzU3laQ1ptS3pJV2s3NzVsSTgyNy1DbjNHLTF5TlE3Vk9WOTVHLVZCbDJQWnB6ZURvRHlxNnZwMzZ3RnVnTDhvam1XSzhTMnByREgtVDJQaWticW03dW44MDFkTU16VktaNUFVbk1RbER6TmZ6aE5tNUJDWFNVZGZEOFF2TGo0QWVybmw2MDE4MWU4Y1pNd2YwekR0NU9ISHdhWHo2TzNn?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-05T09:42:22.716Z"
+    },
+    {
+      "id": "rss_cf8943cc892ea95d",
+      "timestamp": 1796462474000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Coalition: Houthis attack Farasan port with ballistic missile - Arab News",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQUYwdGthQzAtNHVGN1kxbGgydUZYZHN2cGh3cmpZM2xNUWFrZm1Xd0N3QVdBclVvY09EaU1jMzNrNDBXZ0lzc3ZFbVdOWUowRjN2UVlXYlIyaWx1NzRpQmczcDJzOWtSeF81SzhyRjVDSWtOR1gxTTZLSlU3YzRud2JhRjYteUtxT3c5MHRqNXZzRGxsd2xzWTFUOG85VElxRmtIeGszbDFrUQ?oc=5\" target=\"_blank\">Coalition: Houthis attack Farasan port with ballistic missile</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Arab News</font>",
+      "tags": [
+        "missile",
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQUYwdGthQzAtNHVGN1kxbGgydUZYZHN2cGh3cmpZM2xNUWFrZm1Xd0N3QVdBclVvY09EaU1jMzNrNDBXZ0lzc3ZFbVdOWUowRjN2UVlXYlIyaWx1NzRpQmczcDJzOWtSeF81SzhyRjVDSWtOR1gxTTZLSlU3YzRud2JhRjYteUtxT3c5MHRqNXZzRGxsd2xzWTFUOG85VElxRmtIeGszbDFrUQ?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-05T09:42:22.716Z"
+    },
     {
       "id": "rss_b1b01d3474fe8e30",
       "timestamp": 1796432762000,
@@ -10905,50 +10950,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-10-28T08:12:17.931Z"
-    },
-    {
-      "id": "rss_853ca3cd8efa9530",
-      "timestamp": 1793151838000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Oil prices rise as Houthi attack on Saudi refinery stokes supply disruption fears - Investing.com",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPcmt4cjAwb25Xd1FfZXNhX0FVdHNRQTBXZUJROUlaNl94RklwUGZIc0xTMXRKUFFDY25uMTNESUJ3a0RBZW5Dd3J1aGtZSmhQWWNnZjF6Wk9tVGVXWjIxYzdCbmhWUTA4WndBLXRUSTlXX0pOak0xTVgxRXFUai01dV9Jd0FDc3Rocm45R294SzBIbFVWZnpreXlIeXpBT2ZTb3BJc3BSTGROejJTRWxEZXFQWF9XSE1ZSW5xS2FrSTZmSWNBV09XaExHM2o?oc=5\" target=\"_blank\">Oil prices rise as Houthi attack on Saudi refinery stokes supply disruption fears</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Investing.com</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcmt4cjAwb25Xd1FfZXNhX0FVdHNRQTBXZUJROUlaNl94RklwUGZIc0xTMXRKUFFDY25uMTNESUJ3a0RBZW5Dd3J1aGtZSmhQWWNnZjF6Wk9tVGVXWjIxYzdCbmhWUTA4WndBLXRUSTlXX0pOak0xTVgxRXFUai01dV9Jd0FDc3Rocm45R294SzBIbFVWZnpreXlIeXpBT2ZTb3BJc3BSTGROejJTRWxEZXFQWF9XSE1ZSW5xS2FrSTZmSWNBV09XaExHM2o?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-29T00:10:20.757Z"
-    },
-    {
-      "id": "rss_8995224473eac00d",
-      "timestamp": 1793149200000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "defensive",
-      "intensity": 2,
-      "text_summary": "Saudi Arabia says air defenses intercept Houthi missiles over capital, and other Mideast news - AP News",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPUnNFYkswVTNNR0trQlNVMmxTVFk4THIxWUpJcFZJbUsyN2ZHdzFqNXM0U2pBWU9uRzg2SkJhQkYxYjlySHRfS2cxMy1xRTRBRnB3LWhMTjk5VmxiM09mRk9JRlBTY0p1UlFhMFRYNlR1VmxGdUFCbXFnbU85THg3ZVVHUHdodEVKZmxnakVwT1ZJdw?oc=5\" target=\"_blank\">Saudi Arabia says air defenses intercept Houthi missiles over capital, and other Mideast news</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AP News</font>",
-      "tags": [
-        "missile"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUnNFYkswVTNNR0trQlNVMmxTVFk4THIxWUpJcFZJbUsyN2ZHdzFqNXM0U2pBWU9uRzg2SkJhQkYxYjlySHRfS2cxMy1xRTRBRnB3LWhMTjk5VmxiM09mRk9JRlBTY0p1UlFhMFRYNlR1VmxGdUFCbXFnbU85THg3ZVVHUHdodEVKZmxnakVwT1ZJdw?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-28T15:17:19.464Z"
     }
   ]
 }
