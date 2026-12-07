@@ -1,8 +1,97 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-07T05:54:38.967Z",
+  "last_fetch": "2026-12-07T18:17:03.895Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_514ba590bbec782e",
+      "timestamp": 1796659408000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "HMS Prince of Wales Sailed Through Houthi Drone Attack - The Maritime Executive",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOTDNhSHRCdzh6Z3FJRk0tS24tdjhDVmdhSm1EV0IxWjB4WnhjRTlIbzVEbWtmOXdlOWVtZ0ctNmFKVTVlYkhXZzFnMG1JYWtSMldqOF94NU8wS3dnNC14SklTTjllQzU3elhqZ01idmlkdExGUzlnakZTZ2dvOWZZdHlfTzNSZmtwSjY4MDQ0N0x4RzgwV1lTag?oc=5\" target=\"_blank\">HMS Prince of Wales Sailed Through Houthi Drone Attack</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Maritime Executive</font>",
+      "tags": [
+        "drone"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTDNhSHRCdzh6Z3FJRk0tS24tdjhDVmdhSm1EV0IxWjB4WnhjRTlIbzVEbWtmOXdlOWVtZ0ctNmFKVTVlYkhXZzFnMG1JYWtSMldqOF94NU8wS3dnNC14SklTTjllQzU3elhqZ01idmlkdExGUzlnakZTZ2dvOWZZdHlfTzNSZmtwSjY4MDQ0N0x4RzgwV1lTag?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-07T18:17:02.443Z"
+    },
+    {
+      "id": "rss_8d8d5ad858b30019",
+      "timestamp": 1796658997000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Yemen Urges UN Action Over Houthi Attack That Killed Four Displaced Children - Yemen Online",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE94S1VqVzU4b2VPM2IyekJxeFI4US1Oa2hUM0dDekFiTUsyODhtemh3MXF5NHdPUG5zeVo5Q3lWb2dyMmNveXhQc1BFTDlDeWR3aEl4ZG5HcWw?oc=5\" target=\"_blank\">Yemen Urges UN Action Over Houthi Attack That Killed Four Displaced Children</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yemen Online</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94S1VqVzU4b2VPM2IyekJxeFI4US1Oa2hUM0dDekFiTUsyODhtemh3MXF5NHdPUG5zeVo5Q3lWb2dyMmNveXhQc1BFTDlDeWR3aEl4ZG5HcWw?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-07T18:17:02.443Z"
+    },
+    {
+      "id": "rss_2f3ef97ea3a54c7f",
+      "timestamp": 1796654077000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "defensive",
+      "intensity": 2,
+      "text_summary": "Saudi-led coalition says it intercepted Houthi drone headed toward western Saudi Arabia - Anadolu Ajansı",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxOZ0ZJUk1FdVBPdmQxbURTZHV6Y2NJbjJFUElpNnNwbzgzcXF6djN5WVkwVG9pa1F1cmxtWnlhU0dHZ0JoUjhGS2JKb0pLUHdWSzVTVjd6S21iM3VHYjFDbnpfck9Zem4xRWhQeTFiWm9DTDRsNkdwOG8zMmR2RVBBb0VtYVBOdEw3MXBld1dER0lvVjdGZjRzMzNtd2FDRDNfMjcxMk90dTNtNGdEaWZGR2pUTTIybG1GTFhjSUN4SUdFeVJFLUJj?oc=5\" target=\"_blank\">Saudi-led coalition says it intercepted Houthi drone headed toward western Saudi Arabia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anadolu Ajansı</font>",
+      "tags": [
+        "drone",
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZ0ZJUk1FdVBPdmQxbURTZHV6Y2NJbjJFUElpNnNwbzgzcXF6djN5WVkwVG9pa1F1cmxtWnlhU0dHZ0JoUjhGS2JKb0pLUHdWSzVTVjd6S21iM3VHYjFDbnpfck9Zem4xRWhQeTFiWm9DTDRsNkdwOG8zMmR2RVBBb0VtYVBOdEw3MXBld1dER0lvVjdGZjRzMzNtd2FDRDNfMjcxMk90dTNtNGdEaWZGR2pUTTIybG1GTFhjSUN4SUdFeVJFLUJj?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-07T18:17:02.443Z"
+    },
+    {
+      "id": "rss_d0ab10de4ec6f7f2",
+      "timestamp": 1796653575000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Countering Houthi Illicit Networks: Bab el-Mandeb Risk - Kpler",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFB6eXQ4TEZyS082d3dad3BoWm0tbUFOYkhpelZ3b3Y2dDZWVzNyc0p3cDV0Y0lUd1JkRU9OOEk2c2tpYnctODF3eE5iNnRTdTBlSjNNVG5fcnUwNjRoalVmS1o2Y0ZBSEc5aE1rbTNB?oc=5\" target=\"_blank\">Countering Houthi Illicit Networks: Bab el-Mandeb Risk</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kpler</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6eXQ4TEZyS082d3dad3BoWm0tbUFOYkhpelZ3b3Y2dDZWVzNyc0p3cDV0Y0lUd1JkRU9OOEk2c2tpYnctODF3eE5iNnRTdTBlSjNNVG5fcnUwNjRoalVmS1o2Y0ZBSEc5aE1rbTNB?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-07T18:17:02.443Z"
+    },
     {
       "id": "rss_851b52a2216ebf11",
       "timestamp": 1796616715000,
@@ -793,6 +882,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-05T18:34:57.316Z"
+    },
+    {
+      "id": "rss_5a5ae7369cdec0f7",
+      "timestamp": 1796480303000,
+      "source": "Al Jazeera",
+      "actor": "houthi",
+      "action_type": "warning",
+      "intensity": 2,
+      "text_summary": "How are ships getting through Bab al-Mandeb despite Houthi threat? - Al Jazeera",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUzRmTXFuTlVWVmh6aUxma2V5OFB3b2hadWIwUTh2ZjJTQVpHR2dxQkV6LXNBcktiRWlHLW1ZV1Npb2NKTTlndnI5Nm43VmhmcU1pUnVLcFVOWm51LWZTUlpneGhnSmhOZVdmUXNjM25jR19CV0x5TnkybUVfQlZQS0k4OEViMDdMNTBvc2djRFJoY0lwM2ZEMHlmS25YSy0ySnNGQUswT09hQdIBrwFBVV95cUxOMXczT3NlUFpjV3hVdzFwZ1NXalBabnJjejlueUhCUG85aEVPQ3FBMDgwMUszM0UybGYtRXZYeDRvM045N1RGVS10SGRrU1JjT2g3bUk2YTluNGxTb1VvcC1UbU1FZG5FeXA3WG5FUmFuS1VnYUdWb0JzdGRWejhmY25QY1NPdlBXN2tDbWp0WS1FTF93eFZIeU8xdnFWejBkZ2",
+      "tags": [
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUzRmTXFuTlVWVmh6aUxma2V5OFB3b2hadWIwUTh2ZjJTQVpHR2dxQkV6LXNBcktiRWlHLW1ZV1Npb2NKTTlndnI5Nm43VmhmcU1pUnVLcFVOWm51LWZTUlpneGhnSmhOZVdmUXNjM25jR19CV0x5TnkybUVfQlZQS0k4OEViMDdMNTBvc2djRFJoY0lwM2ZEMHlmS25YSy0ySnNGQUswT09hQdIBrwFBVV95cUxOMXczT3NlUFpjV3hVdzFwZ1NXalBabnJjejlueUhCUG85aEVPQ3FBMDgwMUszM0UybGYtRXZYeDRvM045N1RGVS10SGRrU1JjT2g3bUk2YTluNGxTb1VvcC1UbU1FZG5FeXA3WG5FUmFuS1VnYUdWb0JzdGRWejhmY25QY1NPdlBXN2tDbWp0WS1FTF93eFZIeU8xdnFWejBkZ2U0NWlkNnc3TmtnSXM4?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.48,
+      "source_weight": 0.8,
+      "fetched_at": "2026-12-07T18:17:02.444Z"
     },
     {
       "id": "rss_e9ae6d2b0e6ea3ff",
@@ -10838,113 +10950,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-01T21:18:28.438Z"
-    },
-    {
-      "id": "rss_b706cfb2b00681a5",
-      "timestamp": 1793524275000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "warning",
-      "intensity": 2,
-      "text_summary": "Riyadh steps up precautions amid Houthi attacks, fears of wider war - The Arab Weekly",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPYUZMNnEyOWJjMXNyN2pfMHdFb0pRQ1RTOU1FWkxCVU9LM2hmZ1ZIT09yZm43X2U1bnlKeGtfcndQTHVuOWNQVnpQWHZXUlhkZy1ubFRtc3pJeUhHX1lWUjUzX0w5MGdySDJzVm1FamJadURwMHRaRENVSjAzeDNkMGJuRjVHeVAxUnRXcDhURQ?oc=5\" target=\"_blank\">Riyadh steps up precautions amid Houthi attacks, fears of wider war</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Arab Weekly</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYUZMNnEyOWJjMXNyN2pfMHdFb0pRQ1RTOU1FWkxCVU9LM2hmZ1ZIT09yZm43X2U1bnlKeGtfcndQTHVuOWNQVnpQWHZXUlhkZy1ubFRtc3pJeUhHX1lWUjUzX0w5MGdySDJzVm1FamJadURwMHRaRENVSjAzeDNkMGJuRjVHeVAxUnRXcDhURQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-01T11:08:52.754Z"
-    },
-    {
-      "id": "rss_2a4ba76015e6d29f",
-      "timestamp": 1793521492000,
-      "source": "OSINT",
-      "actor": "other",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Middle East latest: Qatar LNG carrier Al Mayeda hit by unidentified objects while transiting the Gulf - The National",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxOR1YtZVpYb1lJeUVSMXFnakU1dlI2bW5DZlExMnZGTk5CTUNJV3JhX2d1T1U0SnJxbS1Gb0J4NzBQRmpNUDB0cHFsdTRzWm43NjBWNURaWFVyY1VvVDhlRUU1eThHNVdrTEhyYUI4cU5WemNCTmV4Z01pdkdqaXl6cmZOTDhwbUxjVkxBR1k2T2U?oc=5\" target=\"_blank\">Middle East latest: Qatar LNG carrier Al Mayeda hit by unidentified objects while transiting the Gulf</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The National</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR1YtZVpYb1lJeUVSMXFnakU1dlI2bW5DZlExMnZGTk5CTUNJV3JhX2d1T1U0SnJxbS1Gb0J4NzBQRmpNUDB0cHFsdTRzWm43NjBWNURaWFVyY1VvVDhlRUU1eThHNVdrTEhyYUI4cU5WemNCTmV4Z01pdkdqaXl6cmZOTDhwbUxjVkxBR1k2T2U?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-01T11:08:52.754Z"
-    },
-    {
-      "id": "rss_eee5e4316a762158",
-      "timestamp": 1793464620000,
-      "source": "OSINT",
-      "actor": "other",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Quad ministers call for navigational freedom in Hormuz, Red Sea, Bab el-Mandeb Strait amid West Asia conflict - ANI News",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxOblo1MkxhcDc1aUhyYmVYRE54OFJsRGtRZGVFN1JKbWRnem1hdE1mZzIxS3hRMkZtWnhVOVJDb1FualAxYzltS21meHgxYmQ0SnI2TVBCV19EMlBjM3ZOa3JFbjNqTzVfNE1XR05NOWp3QkpRb3VvU3pBSmtVSW03MDI0bXhoT1JEYlN4OVd0MzRtVTlucWtEVzkzazZVX3JUUFRkLU1Yald4SWtxT294QzR3UFRwYWh3TlAySWJWVG5rNGFWQkxJcHMtSW9TMU44Mmlway1CZ3NfTGQ0NFZ4VkcwblNFUzVwR3lrVUFtdw?oc=5\" target=\"_blank\">Quad ministers call for navigational freedom in Hormuz, Red Sea, Bab el-Mandeb Strait amid West Asia conf",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOblo1MkxhcDc1aUhyYmVYRE54OFJsRGtRZGVFN1JKbWRnem1hdE1mZzIxS3hRMkZtWnhVOVJDb1FualAxYzltS21meHgxYmQ0SnI2TVBCV19EMlBjM3ZOa3JFbjNqTzVfNE1XR05NOWp3QkpRb3VvU3pBSmtVSW03MDI0bXhoT1JEYlN4OVd0MzRtVTlucWtEVzkzazZVX3JUUFRkLU1Yald4SWtxT294QzR3UFRwYWh3TlAySWJWVG5rNGFWQkxJcHMtSW9TMU44Mmlway1CZ3NfTGQ0NFZ4VkcwblNFUzVwR3lrVUFtdw?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-31T17:50:38.757Z"
-    },
-    {
-      "id": "rss_5ec9a2242638c14f",
-      "timestamp": 1793437646000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Houthis continue attacks on Saudi Arabia, US removes non emergency personnel - The Arab Weekly",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPUHZBOXRUZk9ybkM5VzdjeUJwZE84SjNXMjgzRE9GRThIZ1BzQXNtS3VYWjRrYnloTExZRWdmOWRsamVVeUNmc0VkZ29xekYwQ0xPVjZkNXFzZ2pvSWJHN0pQVXY2RGdYOUVyZkprNmtaZzgyUEVVR2VMVUU4MW10cFYyMHN4WnpBendzdGEzQlo4MHpETmk3anhCX1ZuT2M?oc=5\" target=\"_blank\">Houthis continue attacks on Saudi Arabia, US removes non emergency personnel</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Arab Weekly</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUHZBOXRUZk9ybkM5VzdjeUJwZE84SjNXMjgzRE9GRThIZ1BzQXNtS3VYWjRrYnloTExZRWdmOWRsamVVeUNmc0VkZ29xekYwQ0xPVjZkNXFzZ2pvSWJHN0pQVXY2RGdYOUVyZkprNmtaZzgyUEVVR2VMVUU4MW10cFYyMHN4WnpBendzdGEzQlo4MHpETmk3anhCX1ZuT2M?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-31T17:50:38.757Z"
-    },
-    {
-      "id": "rss_4000db8c25e19a01",
-      "timestamp": 1793433591000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Saudi Arabia condemns Houthi attacks, calls for security in Hormuz and Bab el-Mandeb - Iran International",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKTS1oYkdPbVotSklUYW02ZkxlcUNrNUlYVmhncV9Pb0hhZERFOTg3UHYtOVpPeldPaHRRSG1wNnpjd3lpTHVaQ2V0MWc3WGEzSXc?oc=5\" target=\"_blank\">Saudi Arabia condemns Houthi attacks, calls for security in Hormuz and Bab el-Mandeb</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Iran International</font>",
-      "tags": [
-        "iran-proxy"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKTS1oYkdPbVotSklUYW02ZkxlcUNrNUlYVmhncV9Pb0hhZERFOTg3UHYtOVpPeldPaHRRSG1wNnpjd3lpTHVaQ2V0MWc3WGEzSXc?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-31T13:15:22.621Z"
     }
   ]
 }
