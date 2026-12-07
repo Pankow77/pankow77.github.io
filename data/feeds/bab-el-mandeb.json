@@ -1,8 +1,180 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-06T23:30:50.182Z",
+  "last_fetch": "2026-12-07T05:54:38.967Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_851b52a2216ebf11",
+      "timestamp": 1796616715000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Houthi militants strike Riyadh's Al Faisaliah Tower - upi",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOZnBiZ0c1SUxtTUtkbzdoSUZ6N2VaNkVNeEx3RVJKRHJHTC1ueUJnR1RYU0VBZUFMUEJ0QXBrUFpIYXNPS3Y0Rnh6SjFhVDZmTWMyRXl6b3pWMWZ2cjB3OEFPU2FhSjZ6TUJBSVZEOVZhak1XM0ZlSjZEa3N5eHlORFJnR2x5MUJHYURhTFg4N0VFbXVtcnRKMWhsREZxNEl4RjAycnJGUGRSd0pOcUZpT9IBtgFBVV95cUxNTVJKRXl0M0lvWHU5TFVXU3doRHNLbzZySUtPdTBLZWRveUdSZW5mX0xwNndJOG01d2dfcDJPWXVDQnEyRURLaVdHaTlIQmlLdGlONEd6cWhYaDNLUl95dXpBUzgxMXRIZWk3RW83ODhaenJ0N2RlQVZiS0RLU0EyMy1xbU5fZmlRUGlDdUpqNGxSSFhwZ0tEZlRKWT",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZnBiZ0c1SUxtTUtkbzdoSUZ6N2VaNkVNeEx3RVJKRHJHTC1ueUJnR1RYU0VBZUFMUEJ0QXBrUFpIYXNPS3Y0Rnh6SjFhVDZmTWMyRXl6b3pWMWZ2cjB3OEFPU2FhSjZ6TUJBSVZEOVZhak1XM0ZlSjZEa3N5eHlORFJnR2x5MUJHYURhTFg4N0VFbXVtcnRKMWhsREZxNEl4RjAycnJGUGRSd0pOcUZpT9IBtgFBVV95cUxNTVJKRXl0M0lvWHU5TFVXU3doRHNLbzZySUtPdTBLZWRveUdSZW5mX0xwNndJOG01d2dfcDJPWXVDQnEyRURLaVdHaTlIQmlLdGlONEd6cWhYaDNLUl95dXpBUzgxMXRIZWk3RW83ODhaenJ0N2RlQVZiS0RLU0EyMy1xbU5fZmlRUGlDdUpqNGxSSFhwZ0tEZlRKWTJNMjJrQ1pqa20wNjJpcGFjMlpPWkdTeGdVUQ?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-07T05:54:37.485Z"
+    },
+    {
+      "id": "rss_ad63df09dddb529d",
+      "timestamp": 1796613407000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Saudi Arabia Announces Houthi Attack on Power Plant on Farasan Island - Yemen Online",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE9hbUV0THFOcGI4azR6Q0h0RU40a1BIVWgwTHhTUnB4UnYxOWJoUjNRZ2JoVjg1OE12RmFNMUhJNWpmYWFxcXc3RW1hc3ZyMDJO?oc=5\" target=\"_blank\">Saudi Arabia Announces Houthi Attack on Power Plant on Farasan Island</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yemen Online</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9hbUV0THFOcGI4azR6Q0h0RU40a1BIVWgwTHhTUnB4UnYxOWJoUjNRZ2JoVjg1OE12RmFNMUhJNWpmYWFxcXc3RW1hc3ZyMDJO?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-07T05:54:37.485Z"
+    },
+    {
+      "id": "rss_4a60a5e70d35bae1",
+      "timestamp": 1796611256000,
+      "source": "Al Jazeera",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Houthi drone strikes iconic Riyadh tower - Al Jazeera",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWxDTzZ2V0FTbUVXbktHTUZsRmpKc1BPcHVDMHVGdGNmZUs0aXNzSzJVdGlJeUJaQjBqZVVIYllBMkFfbWNpTzdvWEsxMEtPVy1kdlEzOFo2YWlzM2duTmxEZDYyRGpIWmktSjBKMUw4WGgyTU5tZ05aQ2xKMUlNYXN4MTMzSlNU0gGOAUFVX3lxTFA0emkxV3JOM0J5QzhFUTV3TmhaLXAtNnJsMEQ5LUprUlhHM3JFa2haWUxUZVhwbDBjUk4xYnBXMFhLZWhFeXFlNWU4RlhvVHNpMk1sY2p5VllFN0Iyd2ZWci1GZ1UyVWVjakNqRWUyMDhkdzBrSE5GclJkcjc2M0NGTUplVV9RQzdlVUJwVXc?oc=5\" target=\"_blank\">Houthi drone strikes iconic Riyadh tower</a>&nbs",
+      "tags": [
+        "drone"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWxDTzZ2V0FTbUVXbktHTUZsRmpKc1BPcHVDMHVGdGNmZUs0aXNzSzJVdGlJeUJaQjBqZVVIYllBMkFfbWNpTzdvWEsxMEtPVy1kdlEzOFo2YWlzM2duTmxEZDYyRGpIWmktSjBKMUw4WGgyTU5tZ05aQ2xKMUlNYXN4MTMzSlNU0gGOAUFVX3lxTFA0emkxV3JOM0J5QzhFUTV3TmhaLXAtNnJsMEQ5LUprUlhHM3JFa2haWUxUZVhwbDBjUk4xYnBXMFhLZWhFeXFlNWU4RlhvVHNpMk1sY2p5VllFN0Iyd2ZWci1GZ1UyVWVjakNqRWUyMDhkdzBrSE5GclJkcjc2M0NGTUplVV9RQzdlVUJwVXc?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.48,
+      "source_weight": 0.8,
+      "fetched_at": "2026-12-07T05:54:37.484Z"
+    },
+    {
+      "id": "rss_13628134318357e4",
+      "timestamp": 1796609040000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island - The Guardian",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNZUNSaXpGLUw5RnNoWmhUWmZQQmNIRDlzR0M2ZHVnQTB2cUJZb2NHLVlBcHd3MGlMcEJLZS1rV1N0RVJ3XzRXUHdicXBqTFp1QVdyQl9XY3gxV1JDTnkwbzdvVWlIQTNEdmoyQmMxZEpqTjVJcFlEWl9zOGdqcHBwZ00yN3ZXekN3S2NEY1JrME1EclhWNFc5djQtTW5FeUs0NEVONlRtOXJNMXJqb0FCa2U2YXVfaEhINFU5LWVEOTZKSGxHV1lTMjVKMmI?oc=5\" target=\"_blank\">Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Guardian</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZUNSaXpGLUw5RnNoWmhUWmZQQmNIRDlzR0M2ZHVnQTB2cUJZb2NHLVlBcHd3MGlMcEJLZS1rV1N0RVJ3XzRXUHdicXBqTFp1QVdyQl9XY3gxV1JDTnkwbzdvVWlIQTNEdmoyQmMxZEpqTjVJcFlEWl9zOGdqcHBwZ00yN3ZXekN3S2NEY1JrME1EclhWNFc5djQtTW5FeUs0NEVONlRtOXJNMXJqb0FCa2U2YXVfaEhINFU5LWVEOTZKSGxHV1lTMjVKMmI?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-07T05:54:37.485Z"
+    },
+    {
+      "id": "rss_6c32fdfdf4b04dbc",
+      "timestamp": 1796606764000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Houthi attack on Al Faisaliah skyscraper in Riyadh: what we know - Around Prague",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM2NqU01oNDRzdDZrS3RtMG1uVl9JOG1HUTRKblZTSmNIb3JtRGdIOHgtbHR2SnJkYkJPM2dQMjVuVnZxU05JalpfVnhUd2JGT0ktVkxKNHpfUWFYc0YyRHpXOW9wXzgyTjZMd1BoTDk0TG9Tby1YMHRhNk9WRHU5LW9mVmhtMW1oRVVESzJiTUxqOVlIOVJtZklMUnE3dVBDLUZpZ1d5ZXRJQQ?oc=5\" target=\"_blank\">Houthi attack on Al Faisaliah skyscraper in Riyadh: what we know</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Around Prague</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM2NqU01oNDRzdDZrS3RtMG1uVl9JOG1HUTRKblZTSmNIb3JtRGdIOHgtbHR2SnJkYkJPM2dQMjVuVnZxU05JalpfVnhUd2JGT0ktVkxKNHpfUWFYc0YyRHpXOW9wXzgyTjZMd1BoTDk0TG9Tby1YMHRhNk9WRHU5LW9mVmhtMW1oRVVESzJiTUxqOVlIOVJtZklMUnE3dVBDLUZpZ1d5ZXRJQQ?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-07T05:54:37.486Z"
+    },
+    {
+      "id": "rss_2948da56c13cdd50",
+      "timestamp": 1796605989000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Houthis strike landmark Saudi skyscraper and power plant as conflict escalates - South China Morning Post",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQ3VOSDdHbmEwbXZGSmdFd1paNXU2Z1ctTlNKUG5jdzZqQjRVS3RaUHQ2QjZDSzZEQTNGb2d5ZmgwMjROZkZKYmswMWJkRFIwSlZvR1BRRWd3Y1pxb1NNRnRwd1EtMDhtMEQwOExoTnFNOUtCekVaTG94eFdwVzF5czFfMkVIZjYyMHVZaDFndWtsQWhkZjlpRTRQN3VjZXAyNk41YVlIOUVvTkY5Q0dyaEZ0RFlpLW9IU3lyMEZxRXRmR3RELWh2ajdRNGxpWTRsczVv0gHTAUFVX3lxTE44bFdRcGk0QUhwbW5CeHNMYjVhM0tSYll6VGZCbURHZ2JZY0w0dEhzVVBfZVc0bEEtNFc1Y3dVb1JVUllYSFpBZ2x3cVgzTi1qYkdMY3RyT0I1UzJEQkt2SWxscjVySEt0aDVVTnlZRjNJeS1RTHJMTE",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQ3VOSDdHbmEwbXZGSmdFd1paNXU2Z1ctTlNKUG5jdzZqQjRVS3RaUHQ2QjZDSzZEQTNGb2d5ZmgwMjROZkZKYmswMWJkRFIwSlZvR1BRRWd3Y1pxb1NNRnRwd1EtMDhtMEQwOExoTnFNOUtCekVaTG94eFdwVzF5czFfMkVIZjYyMHVZaDFndWtsQWhkZjlpRTRQN3VjZXAyNk41YVlIOUVvTkY5Q0dyaEZ0RFlpLW9IU3lyMEZxRXRmR3RELWh2ajdRNGxpWTRsczVv0gHTAUFVX3lxTE44bFdRcGk0QUhwbW5CeHNMYjVhM0tSYll6VGZCbURHZ2JZY0w0dEhzVVBfZVc0bEEtNFc1Y3dVb1JVUllYSFpBZ2x3cVgzTi1qYkdMY3RyT0I1UzJEQkt2SWxscjVySEt0aDVVTnlZRjNJeS1RTHJMTEw2RDY5NnM1ajBITEY1X1R2OUttbG5KSXNFSDN6VTZxZGxXSmVLX0E1QTVGR20wbHh3bnZqa1BIX0ZHZVo1aEs5YWZ2UUlHMF9UQW1Ma0dLYzUtMlQ0Zk40VVk?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-07T05:54:37.486Z"
+    },
+    {
+      "id": "rss_fb6ba42b9d95569c",
+      "timestamp": 1796601258000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Houthis Hit Saudi Farasan Island Port And Attack Its Power Plant Twice - https://houseofsaud.com/",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uV0lNaklmYk9xQ3JwaHROdG0teVd4X1JKdFZyN2doZG84WXZZM05KdGtGejczRk04ODBaeVdJUnB6bGpDTFpmRHhpckhnakV6OFZpdGhnVHFVamw3STVwaw?oc=5\" target=\"_blank\">Houthis Hit Saudi Farasan Island Port And Attack Its Power Plant Twice</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://houseofsaud.com/</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uV0lNaklmYk9xQ3JwaHROdG0teVd4X1JKdFZyN2doZG84WXZZM05KdGtGejczRk04ODBaeVdJUnB6bGpDTFpmRHhpckhnakV6OFZpdGhnVHFVamw3STVwaw?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-07T05:54:37.486Z"
+    },
+    {
+      "id": "rss_222f88de61509145",
+      "timestamp": 1796599182000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Houthi Drone Strikes Riyadh’s Al-Faisaliah Tower, Saudi Civil Defense Reports No Injuries: 20 outlets compared - NewsCord",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRFlPV1VoQV9WZWxsbUpNMGI2V3poUWxWWlo3S0lQVHpoeldkSnRyeE1HWFFmVUkwVjY5cGo2VHZpOV95eUhLVUVjcHQ1QXg2VGJpaWxZdXNIbmhPOWJQaFdqNHJKMHl3TEdYUkk5QUVrMGRVeDM0X3E0WncyMWl3XzcxckF2WWtFSkhXSnpLbTlPWjE0Tm9za1NfbnoxSHZvbjJRNEowNjBZV3RxN3VDSTZhUzNSRzdlNF9PYXdrNHVyVWphT3NiM0NaQXRFWnlIRlkwMzBCWWRLbG5saWtRM0hTOFNnYlFMQ1E?oc=5\" target=\"_blank\">Houthi Drone Strikes Riyadh’s Al-Faisaliah Tower, Saudi Civil Defense Reports No Injuries: 20 outlets compared</",
+      "tags": [
+        "drone"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRFlPV1VoQV9WZWxsbUpNMGI2V3poUWxWWlo3S0lQVHpoeldkSnRyeE1HWFFmVUkwVjY5cGo2VHZpOV95eUhLVUVjcHQ1QXg2VGJpaWxZdXNIbmhPOWJQaFdqNHJKMHl3TEdYUkk5QUVrMGRVeDM0X3E0WncyMWl3XzcxckF2WWtFSkhXSnpLbTlPWjE0Tm9za1NfbnoxSHZvbjJRNEowNjBZV3RxN3VDSTZhUzNSRzdlNF9PYXdrNHVyVWphT3NiM0NaQXRFWnlIRlkwMzBCWWRLbG5saWtRM0hTOFNnYlFMQ1E?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-07T05:54:37.486Z"
+    },
     {
       "id": "rss_e051287af4196507",
       "timestamp": 1796595728000,
@@ -25,6 +197,50 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-06T23:30:48.458Z"
+    },
+    {
+      "id": "rss_55caf373375bc19d",
+      "timestamp": 1796589360000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Houthis strike skyscraper in central Riyadh with drone after threatening attack - The Times of Israel",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNUlhDWWR6b2U2TmVwbE5jX3Bpc1VuejhTeXZZMUNYc2pJTUNYcFlOOXctVy1HSVo2dWlGcHFhZXZONWJ4RTU5czR3U3F5OEJBTXBVMTNqLTRwOUQ1MEdmQ0gzWmVJMWRoR1lSdDBsczdOX2JFX29YdDhqVUoyWGZJUTdCYTI3ajRzSm1aZFVIVVE5R1kxT2pBM1ZXZ2tDbGRIT3dtdk1vZTVZZlBTMU9F0gG0AUFVX3lxTE1wV3M2T1dTZGFFVnRxRWs3RGd6MFFMeUotXzU3ZVhVNGc2UzNiaGpTaGtuZWNFOGZCV2ZsbzJ1QXdZOFJuODJzQkdCalNzMV9ZU09TZDM3cW5JYWUyVWdwRUxmazdCNk44WmVWR2xYZnJLN3haSTVnWkdmSldfRlIxaDhLOWhiNml2WFY4VFZJZU14VjMxRFFTWHRYZ0",
+      "tags": [
+        "drone"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUlhDWWR6b2U2TmVwbE5jX3Bpc1VuejhTeXZZMUNYc2pJTUNYcFlOOXctVy1HSVo2dWlGcHFhZXZONWJ4RTU5czR3U3F5OEJBTXBVMTNqLTRwOUQ1MEdmQ0gzWmVJMWRoR1lSdDBsczdOX2JFX29YdDhqVUoyWGZJUTdCYTI3ajRzSm1aZFVIVVE5R1kxT2pBM1ZXZ2tDbGRIT3dtdk1vZTVZZlBTMU9F0gG0AUFVX3lxTE1wV3M2T1dTZGFFVnRxRWs3RGd6MFFMeUotXzU3ZVhVNGc2UzNiaGpTaGtuZWNFOGZCV2ZsbzJ1QXdZOFJuODJzQkdCalNzMV9ZU09TZDM3cW5JYWUyVWdwRUxmazdCNk44WmVWR2xYZnJLN3haSTVnWkdmSldfRlIxaDhLOWhiNml2WFY4VFZJZU14VjMxRFFTWHRYZ01GbF9JZklzaWd0dUhlbUV5NjAtZVJ1bg?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-07T05:54:37.485Z"
+    },
+    {
+      "id": "rss_1f58bbc7764a979c",
+      "timestamp": 1796589271000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh - The New York Times",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxORDNEN0tMV2RMb01kR0FWTE9sVUVxelVfRllxYkxhT01XVUxsckNRcVNsVkR0VGU3dFQtQUZvTWtZM3k3OVpwYXhpTUJHVER2Ty1LWXJnWE5BQkNUcGZBbW1nWUotZnpneFh3NHVyZ1R1MGUtRFdMNEdpdDJwMk1MWl9YU2IzUGNadDEw?oc=5\" target=\"_blank\">Yemen’s Houthis Hit Saudi Skyscraper in Riyadh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORDNEN0tMV2RMb01kR0FWTE9sVUVxelVfRllxYkxhT01XVUxsckNRcVNsVkR0VGU3dFQtQUZvTWtZM3k3OVpwYXhpTUJHVER2Ty1LWXJnWE5BQkNUcGZBbW1nWUotZnpneFh3NHVyZ1R1MGUtRFdMNEdpdDJwMk1MWl9YU2IzUGNadDEw?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-07T05:54:37.485Z"
     },
     {
       "id": "rss_9d00e35753f8da37",
@@ -10729,234 +10945,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-10-31T13:15:22.621Z"
-    },
-    {
-      "id": "rss_40d89140c9ca2a47",
-      "timestamp": 1793425642000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Houthi Attack Targets Aden Airport, Presidential Palace - ASHARQ AL-AWSAT English",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQSkJOQS1keVAybnk5WkMwU1hqRXJKam5hMmo1QlpDZ0JSVktLbG9fbjhUeFltVE42MW5teVlBNUJnSlBJMExtTERrRVMzM1hCVkVPRXpNeG5JNFdHQklJbGRmdHB5OHlDTGRzeDAxYmlralFUZ0JyV25QRjhBZ2ZCYzFlZEtjZUpjdXNNR2FZeDJzb3BzTTVKTy1XdkNqWEdScUE?oc=5\" target=\"_blank\">Houthi Attack Targets Aden Airport, Presidential Palace</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ASHARQ AL-AWSAT English</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSkJOQS1keVAybnk5WkMwU1hqRXJKam5hMmo1QlpDZ0JSVktLbG9fbjhUeFltVE42MW5teVlBNUJnSlBJMExtTERrRVMzM1hCVkVPRXpNeG5JNFdHQklJbGRmdHB5OHlDTGRzeDAxYmlralFUZ0JyV25QRjhBZ2ZCYzFlZEtjZUpjdXNNR2FZeDJzb3BzTTVKTy1XdkNqWEdScUE?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-31T06:34:00.188Z"
-    },
-    {
-      "id": "rss_5e31345dc32897b0",
-      "timestamp": 1793422800000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Houthi-Saudi conflict - Britannica",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtZjBjM2FwVjR4Z1ByMlZZUUNEeG5MUlVwaDY1YmlaWWhWdHlvaVlqdFdpRkQ0VGdSVTMyc0lKeUdFV19nOExLcE05dnlkSk1oMlg4d19uTk5qdnhlVklzdDZGVTY?oc=5\" target=\"_blank\">Houthi-Saudi conflict</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Britannica</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtZjBjM2FwVjR4Z1ByMlZZUUNEeG5MUlVwaDY1YmlaWWhWdHlvaVlqdFdpRkQ0VGdSVTMyc0lKeUdFV19nOExLcE05dnlkSk1oMlg4d19uTk5qdnhlVklzdDZGVTY?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-03T05:53:15.109Z"
-    },
-    {
-      "id": "rss_3805f8e6ebe82f09",
-      "timestamp": 1793422662000,
-      "source": "OSINT",
-      "actor": "other",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Middle East latest: Attacks on ships transiting Hormuz in October highest since start of war - The National",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQVzF0OTFEeDd6NkxQYjVkWnpCRmQ1cEtKaVJZNWdaaDFySGVQOHY4cklQUXhQSUMxNjRXRFpjcFZhTFBud0ZyQmp4SlM5OGxqY3YtNzRTdGczNXVDRnpKRWJrN1A1TnZaY0pEVEkxRUJCZWtaS1dYT3llWnZIZGswajFiWXZveGhnUFpFZg?oc=5\" target=\"_blank\">Middle East latest: Attacks on ships transiting Hormuz in October highest since start of war</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The National</font>",
-      "tags": [
-        "shipping"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVzF0OTFEeDd6NkxQYjVkWnpCRmQ1cEtKaVJZNWdaaDFySGVQOHY4cklQUXhQSUMxNjRXRFpjcFZhTFBud0ZyQmp4SlM5OGxqY3YtNzRTdGczNXVDRnpKRWJrN1A1TnZaY0pEVEkxRUJCZWtaS1dYT3llWnZIZGswajFiWXZveGhnUFpFZg?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-31T06:34:00.188Z"
-    },
-    {
-      "id": "rss_35597d81f0428d48",
-      "timestamp": 1793419803000,
-      "source": "OSINT",
-      "actor": "iran",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Middle East latest: Qatari mediators return to Tehran with latest proposal to end war - The National",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWnZLTm9HNUpSbUNocng0VDBfQkRsbjFKajRDRTJSLUJrLXpCYktWaE94MWc1TzVJQlY1OEpaTDRRa2tLWlI4bTAyV1dZeDgtaE5maDQyVnYwN2lxZ29UYUdUXzZrejZJY0lqczlsZGRjUC0wTGtwQWotR3A3eHMwaG1ydFdGMkhO?oc=5\" target=\"_blank\">Middle East latest: Qatari mediators return to Tehran with latest proposal to end war</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The National</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWnZLTm9HNUpSbUNocng0VDBfQkRsbjFKajRDRTJSLUJrLXpCYktWaE94MWc1TzVJQlY1OEpaTDRRa2tLWlI4bTAyV1dZeDgtaE5maDQyVnYwN2lxZ29UYUdUXzZrejZJY0lqczlsZGRjUC0wTGtwQWotR3A3eHMwaG1ydFdGMkhO?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-01T03:58:55.166Z"
-    },
-    {
-      "id": "rss_4162eeda88a758dd",
-      "timestamp": 1793414973000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Houthis fire missiles at Yemen's Presidential Palace: 15 days after 4 killed in earlier attack; Saudi Arabi... - Bhaskar English",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxQWGg2Smh5SF9NTVRMUVY5TmhmVm1FVTRabUR5Q2N6TktLR2tDOC1mNmhXcWRJbm1BN255WEU3aVN1Y2wwZ1MzQXVqTGVST1pJal9TOEVlNHNrNERjUlpUR3M4WlgwMmRvdTBfc0poRXk3c0NZdlB5Wnp1aDlLNmdaWVRJUDRnRi1VWVBPODNFd2hYRkk0aDhBd2E5R0lPMzBJZXZidTJoTUlSemVkUkI0ZzNMU3hhQlNRU2xYOGlhNVlJTGZsZER30gHMAUFVX3lxTE5VTnE2RElnZDhCMWw4SjYtTDN5dG1tWEx6MVBBRnpsWTNkV18tNEUxRE1fQUtVMnBwS2lJMlVNNjZMMmdwQk5YQjZuQWVENS1RV284dGc2R1RBbGZSUHJlSFpWTkZwWXBCSFUwcnRiSXBiY012aC05UmF0cnhYTUtaRnViWn",
-      "tags": [
-        "missile"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWGg2Smh5SF9NTVRMUVY5TmhmVm1FVTRabUR5Q2N6TktLR2tDOC1mNmhXcWRJbm1BN255WEU3aVN1Y2wwZ1MzQXVqTGVST1pJal9TOEVlNHNrNERjUlpUR3M4WlgwMmRvdTBfc0poRXk3c0NZdlB5Wnp1aDlLNmdaWVRJUDRnRi1VWVBPODNFd2hYRkk0aDhBd2E5R0lPMzBJZXZidTJoTUlSemVkUkI0ZzNMU3hhQlNRU2xYOGlhNVlJTGZsZER30gHMAUFVX3lxTE5VTnE2RElnZDhCMWw4SjYtTDN5dG1tWEx6MVBBRnpsWTNkV18tNEUxRE1fQUtVMnBwS2lJMlVNNjZMMmdwQk5YQjZuQWVENS1RV284dGc2R1RBbGZSUHJlSFpWTkZwWXBCSFUwcnRiSXBiY012aC05UmF0cnhYTUtaRnViWnFXZUF2WlNVQTNMQUtPcjVtbWNzTWlyS0RMRVNfZURlMjM4SUFiTGJmclhnWmpsaTdEQjRfQ08zM08xRE1Ic2NnRTRJaDJIQg?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-31T06:34:00.189Z"
-    },
-    {
-      "id": "rss_5b2ea9e15007812e",
-      "timestamp": 1793407974000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Coalition says it destroyed Houthi drone in Medina — Anadolu Agency - UA.NEWS",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPblRZa1d5NVMwZ3JXQTFQYXlzUzM4cUJVSWRtdkRtZzgzYTJobW52VGxucnNiN0p3eVlZX0tBVFU5TW1zbG1mcW1EZHdKeDJvd1F0dEdtMlBJeWgyTndYUXhWcEVEREgzb3J3bG9vUW8xMk9HSzZfd2g0UFFZNmY1ZW5CbjZ6YjdaQXUtQ3NpVGR2Z3ZaNjJZcG1rOUpFRG1seHBPQWtCNTgxU1ly?oc=5\" target=\"_blank\">Coalition says it destroyed Houthi drone in Medina — Anadolu Agency</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UA.NEWS</font>",
-      "tags": [
-        "drone",
-        "coalition"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPblRZa1d5NVMwZ3JXQTFQYXlzUzM4cUJVSWRtdkRtZzgzYTJobW52VGxucnNiN0p3eVlZX0tBVFU5TW1zbG1mcW1EZHdKeDJvd1F0dEdtMlBJeWgyTndYUXhWcEVEREgzb3J3bG9vUW8xMk9HSzZfd2g0UFFZNmY1ZW5CbjZ6YjdaQXUtQ3NpVGR2Z3ZaNjJZcG1rOUpFRG1seHBPQWtCNTgxU1ly?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-31T06:34:00.189Z"
-    },
-    {
-      "id": "rss_5a2e913fa914f919",
-      "timestamp": 1793406955000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Saudi-led coalition says it downs Houthi drone over Medina; Houthis deny attack - Deccan Herald",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNZFFsMi1qTl9yWFp3Tld3XzFidnNGWHMyM0xfYjFfM0o2aUlocUEzaUlTTS05b29LRFZrZE81Q0ZPb1Z5ZkhWUUlBX0JBbDZJRFJ1bnA2MWVVblN6OVFaTGhDaGk2OTIzMFpfTXhGblZwNl85eGhZZXpqUzVxNHRNaTN5SXR6Yjl4aXNxYWJpcVdCOWUxY1h6em9aZmkwdzcwcWYwOXlwSVhtckVfY0FfcHNvbWk0QXVPUm5NUnlGUXZVOUQ3MEE?oc=5\" target=\"_blank\">Saudi-led coalition says it downs Houthi drone over Medina; Houthis deny attack</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Deccan Herald</font>",
-      "tags": [
-        "drone",
-        "coalition"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZFFsMi1qTl9yWFp3Tld3XzFidnNGWHMyM0xfYjFfM0o2aUlocUEzaUlTTS05b29LRFZrZE81Q0ZPb1Z5ZkhWUUlBX0JBbDZJRFJ1bnA2MWVVblN6OVFaTGhDaGk2OTIzMFpfTXhGblZwNl85eGhZZXpqUzVxNHRNaTN5SXR6Yjl4aXNxYWJpcVdCOWUxY1h6em9aZmkwdzcwcWYwOXlwSVhtckVfY0FfcHNvbWk0QXVPUm5NUnlGUXZVOUQ3MEE?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-31T13:15:22.622Z"
-    },
-    {
-      "id": "rss_d9ac4c67de6d1a36",
-      "timestamp": 1793392426000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Saudi-led coalition says it downs Houthi drone over Medina; Houthis deny attack - Al-Monitor",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdi0tc1MtQmdVdjRWRnhacFhMMFpTbDBCcUszZlZVbHB0WE9KS0ZGV25HZExTdUxXUWEwLWk2N1NSOFI4STZsekxoNEo1VkIyVzBBVzhFYi1VMFlSTDhaR0s5ZzU1cUVic3JNb3BOdEJIVEJDenNBNU95d3BpSU1EZjUtbFNDTG5jY1hKWXlfOXVZSXlkdmpZWHd3T1lvcVctdXl4UG5rVENjZUI0Z0dkS2l0YXpUdUd5Q01nTHVPbkk?oc=5\" target=\"_blank\">Saudi-led coalition says it downs Houthi drone over Medina; Houthis deny attack</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Al-Monitor</font>",
-      "tags": [
-        "drone",
-        "coalition"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdi0tc1MtQmdVdjRWRnhacFhMMFpTbDBCcUszZlZVbHB0WE9KS0ZGV25HZExTdUxXUWEwLWk2N1NSOFI4STZsekxoNEo1VkIyVzBBVzhFYi1VMFlSTDhaR0s5ZzU1cUVic3JNb3BOdEJIVEJDenNBNU95d3BpSU1EZjUtbFNDTG5jY1hKWXlfOXVZSXlkdmpZWHd3T1lvcVctdXl4UG5rVENjZUI0Z0dkS2l0YXpUdUd5Q01nTHVPbkk?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-31T00:34:36.457Z"
-    },
-    {
-      "id": "rss_6d2c4c11c3ace9c0",
-      "timestamp": 1793389020000,
-      "source": "Reuters",
-      "actor": "other",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Saudi-led coalition says it downs drone over oil-rich Eastern Region - Reuters",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdTZlcVd4TG9tTWJjN0dRNEZ4enV5NHc1bGpzWnZjSjVwcGhuM3M3V2pERWNoNW9QLVFzTE9uVXhJb1lBOWFmMEhCRVZNeFdZX0ZFR21LcnlTLTRwemdlTzZ2OHlidndqVEJKaXJEMDRuVEo1V0xMVlpwWVF3LWVOTmJuOHAyTG9RTFhhUW9mcXVRR0N2dXJxQVRqdVVQQnZqdHFRdVdiZ1dvVzFrWWhHai1JSFhsdzhVcjlCU05IVXg?oc=5\" target=\"_blank\">Saudi-led coalition says it downs drone over oil-rich Eastern Region</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "tags": [
-        "drone",
-        "coalition"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdTZlcVd4TG9tTWJjN0dRNEZ4enV5NHc1bGpzWnZjSjVwcGhuM3M3V2pERWNoNW9QLVFzTE9uVXhJb1lBOWFmMEhCRVZNeFdZX0ZFR21LcnlTLTRwemdlTzZ2OHlidndqVEJKaXJEMDRuVEo1V0xMVlpwWVF3LWVOTmJuOHAyTG9RTFhhUW9mcXVRR0N2dXJxQVRqdVVQQnZqdHFRdVdiZ1dvVzFrWWhHai1JSFhsdzhVcjlCU05IVXg?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.51,
-      "source_weight": 0.85,
-      "fetched_at": "2026-10-31T13:15:22.621Z"
-    },
-    {
-      "id": "rss_a639c0cd9aa3252a",
-      "timestamp": 1793388886000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Yemen : Houthi Ballistic Missile Attack targets aden airport - Yemen Online",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Obmx0dmU4VFd3aHZzMUdaR08tRVdYdHktS1RCY2pfOEVwTy1JbmhkenY1QjBha05McGZnVHFzUUtwdEUxWkY3ME5yRzlVbjR6NE5KeXNHMzA?oc=5\" target=\"_blank\">Yemen : Houthi Ballistic Missile Attack targets aden airport</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yemen Online</font>",
-      "tags": [
-        "missile"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Obmx0dmU4VFd3aHZzMUdaR08tRVdYdHktS1RCY2pfOEVwTy1JbmhkenY1QjBha05McGZnVHFzUUtwdEUxWkY3ME5yRzlVbjR6NE5KeXNHMzA?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-10-30T20:58:43.065Z"
     }
   ]
 }
