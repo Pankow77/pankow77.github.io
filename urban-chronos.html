@@ -1226,9 +1226,16 @@
         }
 
         function updateVitality(name, value, color) {
-            const key = name.charAt(0).toLowerCase() + name.slice(1);
-            document.getElementById('v' + name).textContent = value + '%';
-            document.getElementById('v' + name.substring(0,3) + 'Bar').style.width = value + '%';
+            const barIds = {
+                Efficiency: 'vEffBar',
+                Sovereignty: 'vSovBar',
+                Resilience: 'vResBar',
+                Predictability: 'vPredBar'
+            };
+            const valueEl = document.getElementById('v' + name);
+            const barEl = document.getElementById(barIds[name]);
+            if (valueEl) valueEl.textContent = value + '%';
+            if (barEl) barEl.style.width = value + '%';
         }
 
         // ── RADAR CHART ──

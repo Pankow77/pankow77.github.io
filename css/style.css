@@ -195,17 +195,19 @@ body {
 
 .nav-menu {
     display: flex;
-    gap: 2rem;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 0.35rem 0.7rem;
 }
 
 .nav-link {
     font-family: var(--font-mono);
-    font-size: 0.9rem;
+    font-size: 0.8rem;
     color: var(--text-gray);
     text-decoration: none;
     text-transform: uppercase;
     letter-spacing: 1px;
-    padding: 0.5rem 1rem;
+    padding: 0.4rem 0.65rem;
     border: 1px solid transparent;
     transition: var(--transition-smooth);
     position: relative;
@@ -1535,4 +1537,29 @@ section {
         max-width: 90%;
         margin-bottom: 2rem;
     }
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.4rem 1.1rem;
+    margin: 1.25rem 0 0.5rem;
+}
+
+.footer-links a {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--text-gray);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: var(--transition-smooth);
+}
+
+.footer-links a:hover {
+    color: var(--neon-cyan);
+    text-shadow: 0 0 8px var(--neon-cyan);
+    border-bottom-color: var(--neon-cyan);
 }
