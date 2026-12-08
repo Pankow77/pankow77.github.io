@@ -4,7 +4,19 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
-    # Manual trigger from GitHub UI — works from tablet browser
+    inputs:
+      mode:
+        description: "full rebuilds the Flutter app; static republishes the HTML site and reuses the live /terminus-omni/ build"
+        type: choice
+        options:
+          - full
+          - static
+        default: full
+  # Feed-fetcher pushes with GITHUB_TOKEN, which does not trigger this
+  # workflow on: push. workflow_run does, so daily OSINT data can go live.
+  workflow_run:
+    workflows: ["OSINT Feed Fetcher"]
+    types: [completed]
 
 permissions:
   contents: read
@@ -17,20 +29,47 @@ concurrency:
 
 jobs:
   build:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 2
+
+      - name: Decide build mode
+        id: mode
+        run: |
+          MODE="full"
+          if [ "${{ github.event_name }}" = "workflow_run" ]; then
+            MODE="static"
+          elif [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ github.event.inputs.mode }}" = "static" ]; then
+            MODE="static"
+          elif [ "${{ github.event_name }}" = "push" ]; then
+            BEFORE="${{ github.event.before }}"
+            if [ -n "$BEFORE" ] && [ "$BEFORE" != "0000000000000000000000000000000000000000" ]; then
+              if ! git diff --name-only "$BEFORE" "${{ github.sha }}" | grep -qE '^terminus_omni/'; then
+                MODE="static"
+              fi
+            fi
+          fi
+          echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+          echo "Deploy mode: $MODE"
 
       - name: Setup Flutter
+        if: steps.mode.outputs.mode == 'full'
         uses: subosito/flutter-action@v2
         with:
           channel: 'stable'
 
       - name: Flutter version check
+        if: steps.mode.outputs.mode == 'full'
         run: flutter --version
 
       - name: Download Google Fonts
+        if: steps.mode.outputs.mode == 'full'
         run: |
           mkdir -p terminus_omni/assets/fonts
           mkdir -p terminus_omni/assets/images
@@ -50,33 +89,178 @@ jobs:
           file terminus_omni/assets/fonts/*.ttf
 
       - name: Generate web platform
+        if: steps.mode.outputs.mode == 'full'
         working-directory: terminus_omni
         run: |
           flutter create --platforms=web .
           flutter pub get
 
       - name: Build Flutter web
+        if: steps.mode.outputs.mode == 'full'
         working-directory: terminus_omni
         run: flutter build web --release --base-href /terminus-omni/
+
+      - name: Reuse live Flutter app
+        if: steps.mode.outputs.mode == 'static'
+        run: |
+          python3 << 'PY'
+          import os, re, sys, pathlib, urllib.request, urllib.parse
+
+          BASE = "https://pankow77.github.io"
+          PREFIX = "/terminus-omni/"
+          DEST = pathlib.Path("terminus_omni/build/web")
+          DEST.mkdir(parents=True, exist_ok=True)
+
+          queue = [
+              PREFIX,
+              PREFIX + "index.html",
+              PREFIX + "flutter_bootstrap.js",
+              PREFIX + "flutter.js",
+              PREFIX + "main.dart.js",
+              PREFIX + "manifest.json",
+              PREFIX + "favicon.png",
+              PREFIX + "version.json",
+              PREFIX + "assets/AssetManifest.bin",
+              PREFIX + "assets/AssetManifest.json",
+              PREFIX + "assets/FontManifest.json",
+              PREFIX + "assets/NOTICES",
+              PREFIX + "icons/Icon-192.png",
+              PREFIX + "icons/Icon-512.png",
+              PREFIX + "icons/Icon-maskable-192.png",
+              PREFIX + "icons/Icon-maskable-512.png",
+              PREFIX + "canvaskit/canvaskit.js",
+              PREFIX + "canvaskit/canvaskit.wasm",
+              PREFIX + "canvaskit/skwasm.js",
+              PREFIX + "canvaskit/skwasm.wasm",
+              PREFIX + "canvaskit/chromium/canvaskit.js",
+              PREFIX + "canvaskit/chromium/canvaskit.wasm",
+          ]
+          seen = set()
+          fetched = 0
+          failed = []
+          url_re = re.compile(
+              r"""(?:(?:src|href)=["']([^"']+)["']|["'](/?terminus-omni/[^"']+)["']|["']((?:assets|canvaskit|icons|canvaskit/chromium)/[^"']+)["']|url\((['"]?)([^)'"]+)\4\))"""
+          )
+
+          def normalize(src, page):
+              if not src:
+                  return None
+              src = src.strip()
+              if src.startswith(("data:", "javascript:", "mailto:", "blob:", "#")):
+                  return None
+              if src.startswith("//"):
+                  src = "https:" + src
+              if src.startswith("http://") or src.startswith("https://"):
+                  parsed = urllib.parse.urlparse(src)
+                  if parsed.netloc not in ("pankow77.github.io",):
+                      return None
+                  path = parsed.path
+              else:
+                  path = urllib.parse.urljoin(page, src)
+                  path = urllib.parse.urlparse(path).path
+              if not path.startswith(PREFIX):
+                  # treat bare asset paths as under the Flutter app
+                  if path.startswith(("/assets/", "/canvaskit/", "/icons/")):
+                      path = PREFIX.rstrip("/") + path
+                  elif re.match(r"^(assets|canvaskit|icons)/", path.lstrip("/")):
+                      path = PREFIX + path.lstrip("/")
+                  else:
+                      return None
+              # strip trailing slash except the app root
+              return path
+
+          def download(path):
+              url = BASE + path
+              rel = path[len(PREFIX):]
+              if rel.endswith("/") or rel == "":
+                  rel = rel + "index.html"
+              dest = DEST / rel
+              dest.parent.mkdir(parents=True, exist_ok=True)
+              req = urllib.request.Request(url, headers={"User-Agent": "HS-pages-mirror/1.0"})
+              try:
+                  with urllib.request.urlopen(req, timeout=60) as r:
+                      data = r.read()
+                      dest.write_bytes(data)
+                      ctype = r.headers.get_content_type()
+                      return data, ctype
+              except Exception as e:
+                  return None, e
+
+          while queue:
+              path = queue.pop(0)
+              if path in seen:
+                  continue
+              seen.add(path)
+              data, info = download(path)
+              if data is None:
+                  # entry seeds may 404 if a file is optional
+                  failed.append((path, info))
+                  print(f"SKIP {path}: {info}")
+                  continue
+              fetched += 1
+              print(f"OK   {path} ({len(data)} bytes)")
+              # scan text-like payloads for more URLs
+              head = data[:8]
+              text = None
+              if path.endswith((".html", ".js", ".json", ".css", ".txt")) or head.startswith(b"<") or head.startswith(b"{") or head.startswith(b"["):
+                  try:
+                      text = data.decode("utf-8", "replace")
+                  except Exception:
+                      text = None
+              if not text:
+                  continue
+              page = path if path.endswith("/") else path.rsplit("/", 1)[0] + "/"
+              for m in url_re.finditer(text):
+                  raw = next((g for g in m.groups() if g), None)
+                  nxt = normalize(raw, page)
+                  if nxt and nxt not in seen:
+                      queue.append(nxt)
+
+          print(f"Fetched {fetched} files, {len(failed)} missing")
+          required = [
+              DEST / "index.html",
+              DEST / "flutter_bootstrap.js",
+              DEST / "main.dart.js",
+          ]
+          missing = [str(p) for p in required if not p.exists() or p.stat().st_size == 0]
+          if missing:
+              print("REQUIRED FILES MISSING:", missing, file=sys.stderr)
+              sys.exit(1)
+          print("Live Flutter app mirrored into terminus_omni/build/web")
+          PY
 
       - name: Assemble full site
         run: |
           mkdir -p _site
 
-          # Copy existing site content
-          for item in *.html css js img data docs game hub.html *.png *.svg; do
+          # Copy existing site content (include jpg so photos are not dropped)
+          for item in *.html css js img data docs game *.png *.svg *.jpg *.jpeg *.webp; do
             if [ -e "$item" ]; then
               cp -r "$item" _site/
             fi
           done
 
-          # Add Flutter web build
+          # Add Flutter web build (fresh, or mirrored from the live site)
           cp -r terminus_omni/build/web _site/terminus-omni
+
+          # Avoid Jekyll processing on Pages
+          touch _site/.nojekyll
 
           echo "=== Site root ==="
           ls -la _site/
           echo "=== TERMINUS-OMNI app ==="
           ls -la _site/terminus-omni/
+          echo "=== Feed timestamps ==="
+          python3 - << 'PY'
+          import json, pathlib
+          for name in ("ice-italy.json", "bab-el-mandeb.json"):
+              p = pathlib.Path("_site/data/feeds") / name
+              if p.exists():
+                  d = json.loads(p.read_text())
+                  print(f"{name}: last_fetch={d.get('last_fetch')} epochs={d.get('epoch_count')}")
+              else:
+                  print(f"{name}: MISSING")
+          PY
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
