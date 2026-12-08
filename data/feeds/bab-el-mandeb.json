@@ -1,8 +1,50 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-07T18:17:03.895Z",
+  "last_fetch": "2026-12-08T06:11:01.919Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_557d280c323fdeae",
+      "timestamp": 1796698317000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "The UAE condemns the Houthi attack on Riyadh, Saudi Arabia - Yemen Online",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2TFdqdllVOW5LVVJvYWVNVE9vZWRLM2VldEYwYlR4cUhWM0xvUGV3RmxtUG55V0dULTBXaWY3a251ZXN0S2JDaThPUk5CenlY?oc=5\" target=\"_blank\">The UAE condemns the Houthi attack on Riyadh, Saudi Arabia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yemen Online</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2TFdqdllVOW5LVVJvYWVNVE9vZWRLM2VldEYwYlR4cUhWM0xvUGV3RmxtUG55V0dULTBXaWY3a251ZXN0S2JDaThPUk5CenlY?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-08T06:11:00.547Z"
+    },
+    {
+      "id": "rss_edb297cc49738bfe",
+      "timestamp": 1796678841000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Yemen's Houthis say Saudi strikes kill 9 after Riyadh skyscraper hit - France 24",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPR2VyU2oyVHRSTWVSZVExR2VNaWRKc2NEa2hLNkM4S3kyd18tTnFnaVE0cTFBcWlhM3pvb3BXWWIxU0g0MzBMRzhxOFFUaFB1dnN0OHRkYzJOWlFTSkhvNmhvcl85U2VQOUZoZHU3Tm9GWW1SWDdZNE5yY3lYaFA2N1FPZkFvWW94cEZTdVphVlNCWFVPQm5OenR3YTNyZWdVaFBsNXozNUc1RlF3QjJqMWhBaUJsdw?oc=5\" target=\"_blank\">Yemen's Houthis say Saudi strikes kill 9 after Riyadh skyscraper hit</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">France 24</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR2VyU2oyVHRSTWVSZVExR2VNaWRKc2NEa2hLNkM4S3kyd18tTnFnaVE0cTFBcWlhM3pvb3BXWWIxU0g0MzBMRzhxOFFUaFB1dnN0OHRkYzJOWlFTSkhvNmhvcl85U2VQOUZoZHU3Tm9GWW1SWDdZNE5yY3lYaFA2N1FPZkFvWW94cEZTdVphVlNCWFVPQm5OenR3YTNyZWdVaFBsNXozNUc1RlF3QjJqMWhBaUJsdw?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-08T06:11:00.546Z"
+    },
     {
       "id": "rss_514ba590bbec782e",
       "timestamp": 1796659408000,
@@ -48,6 +90,29 @@
       "fetched_at": "2026-12-07T18:17:02.443Z"
     },
     {
+      "id": "rss_55f6fa2dceab4397",
+      "timestamp": 1796654400000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Saudi skyscraper struck by Houthi drones - CNN",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQUlFyOWpDQjBhUzA2cmRxODI3RGFLMkF0WFBCN1VIdi1uNUlTbkQ2OHl4QnF3NGl1NEt5dm1aVm5lYVRIdktoTHZiTE02Y0Z6T1NpaF8xN2pIblZscnoyVVpvZFJvNWREYkE5SEo2MFBwSzlaNW1OQ0FZQ1NxQUIwVkJ6c3ZLSEdxdTJEaXJrZTBHMGh4MDh2LWx5dHZybjhP?oc=5\" target=\"_blank\">Saudi skyscraper struck by Houthi drones</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNN</font>",
+      "tags": [
+        "drone"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUlFyOWpDQjBhUzA2cmRxODI3RGFLMkF0WFBCN1VIdi1uNUlTbkQ2OHl4QnF3NGl1NEt5dm1aVm5lYVRIdktoTHZiTE02Y0Z6T1NpaF8xN2pIblZscnoyVVpvZFJvNWREYkE5SEo2MFBwSzlaNW1OQ0FZQ1NxQUIwVkJ6c3ZLSEdxdTJEaXJrZTBHMGh4MDh2LWx5dHZybjhP?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-08T06:11:00.546Z"
+    },
+    {
       "id": "rss_2f3ef97ea3a54c7f",
       "timestamp": 1796654077000,
       "source": "OSINT",
@@ -91,6 +156,30 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-07T18:17:02.443Z"
+    },
+    {
+      "id": "rss_62d3b1e77de99b79",
+      "timestamp": 1796627134000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "HMS Prince of Wales was targeted by Houthi attack drones during Red Sea transit last year - Navy Lookout",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxOVWVyZ2VGNkdZUlF6YlQ5MDF2NmlQVFpaSVFENkdkeUFOQzV1TUlBMFBQbU9kajhnZ2M4N0RUTXZ3SV9CTmdOM0xFeUxvSGdJSkJpSFVMUFdJRlAwUjJqS0t5OTZocUtfSGRDRWZFZWpBQkV3aC1SRzRMdGViemNXZlBxNklPZHU0UzFsVVVObk4yN21RS2pUSllEOURqcDgzZUtMc0RCbVpCUnV0eFlEQkVUaVJ2Uk1MQ1E?oc=5\" target=\"_blank\">HMS Prince of Wales was targeted by Houthi attack drones during Red Sea transit last year</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Navy Lookout</font>",
+      "tags": [
+        "drone",
+        "naval"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVWVyZ2VGNkdZUlF6YlQ5MDF2NmlQVFpaSVFENkdkeUFOQzV1TUlBMFBQbU9kajhnZ2M4N0RUTXZ3SV9CTmdOM0xFeUxvSGdJSkJpSFVMUFdJRlAwUjJqS0t5OTZocUtfSGRDRWZFZWpBQkV3aC1SRzRMdGViemNXZlBxNklPZHU0UzFsVVVObk4yN21RS2pUSllEOURqcDgzZUtMc0RCbVpCUnV0eFlEQkVUaVJ2Uk1MQ1E?oc=5",
+      "feed_id": "gn-shipping-redsea",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-08T06:11:01.914Z"
     },
     {
       "id": "rss_851b52a2216ebf11",
@@ -10858,98 +10947,6 @@
       "confidence": 0.51,
       "source_weight": 0.85,
       "fetched_at": "2026-11-02T17:18:30.008Z"
-    },
-    {
-      "id": "rss_3946041a1be99f65",
-      "timestamp": 1793593193000,
-      "source": "OSINT",
-      "actor": "iran",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Middle East latest: Oil prices slide more than 3% as Trump signals more time for Iran diplomacy - The National",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQT2RZbUR3bEtVUzBna1hJbGUwNHBnLXRJQkhtZDRDLXkyNkFlYzFHTU1ndUh0T1J5RHQ4aEpjWVhfT3F1cUVkS2dqc2NIdXFIaTdDSk1BbXJtNmR2eDNMa3M2TEpEbXR4VEtyYmYyS3pDeW50SGhicmNha2NDc0xvTXFGUnJ0UTd3RWZQNA?oc=5\" target=\"_blank\">Middle East latest: Oil prices slide more than 3% as Trump signals more time for Iran diplomacy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The National</font>",
-      "tags": [
-        "iran-proxy"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQT2RZbUR3bEtVUzBna1hJbGUwNHBnLXRJQkhtZDRDLXkyNkFlYzFHTU1ndUh0T1J5RHQ4aEpjWVhfT3F1cUVkS2dqc2NIdXFIaTdDSk1BbXJtNmR2eDNMa3M2TEpEbXR4VEtyYmYyS3pDeW50SGhicmNha2NDc0xvTXFGUnJ0UTd3RWZQNA?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-02T07:18:00.722Z"
-    },
-    {
-      "id": "rss_bedfd2a9a55c76cb",
-      "timestamp": 1793570939000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 3,
-      "text_summary": "A Houthi missile attack targeted a health unit in Lahj amid ongoing military escalation - صوت الإمارات",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdlV4YjBaU2dsalJFWmZLSEVCOHpYMDVXSWk5R3pGemdlMlRJdERDUXhBZHBzQ0V3M05pTzltZ0FCcC1DSXR6U3dGaHF0Q0ptZGQtOTAzUkNzanJ5b25oWEdNSGFqY3VzUUpOM3duYTlPNGFrVy04YjY1VV93dkxGSWFZLURJZjFrbGNISGJFbEZnallNc0R1ZGxlbXRNNVRjUk5JRjFuNlZQNWZoYzNRYVA1dlpiRjNZZ1VBT2JoQVByMEZvNlRsTVNQNjMzWC1ZeThJSUlB?oc=5\" target=\"_blank\">A Houthi missile attack targeted a health unit in Lahj amid ongoing military escalation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">صوت الإمارات</",
-      "tags": [
-        "missile"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdlV4YjBaU2dsalJFWmZLSEVCOHpYMDVXSWk5R3pGemdlMlRJdERDUXhBZHBzQ0V3M05pTzltZ0FCcC1DSXR6U3dGaHF0Q0ptZGQtOTAzUkNzanJ5b25oWEdNSGFqY3VzUUpOM3duYTlPNGFrVy04YjY1VV93dkxGSWFZLURJZjFrbGNISGJFbEZnallNc0R1ZGxlbXRNNVRjUk5JRjFuNlZQNWZoYzNRYVA1dlpiRjNZZ1VBT2JoQVByMEZvNlRsTVNQNjMzWC1ZeThJSUlB?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-02T00:56:51.689Z"
-    },
-    {
-      "id": "rss_3d1c183c0a33b780",
-      "timestamp": 1793562147000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "defensive",
-      "intensity": 2,
-      "text_summary": "Houthi missile attack thwarted, ballistic missile intercepted in southern Saudi Arabia - صوت الإمارات",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLTJIcl9lUDJJV3lXbXdDM2lEcnJtbThvelVna09TOUlGdW9XVEdveVpqSmFaSEtsUklDTFpaSEpia3JfNG1vaHQ0LTE5d0dJRDlvTmdseUhuZS04UEt3cEpmTXBQeEVEOGVFcEdSb1U3UGFGODJUSEpDWE1fMy1iVU8wQ3lTZnlLTW0wdlBneFVPQUc0S3Y0ZUJuWW9BZDM2TGQ5M29kLW82TFV1elh3V2tOZG1zZ3VhelZTa25lTEJ2a1RURkpsS042ZU14b1pHNVRZ?oc=5\" target=\"_blank\">Houthi missile attack thwarted, ballistic missile intercepted in southern Saudi Arabia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">صوت الإمارات</font>",
-      "tags": [
-        "missile"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLTJIcl9lUDJJV3lXbXdDM2lEcnJtbThvelVna09TOUlGdW9XVEdveVpqSmFaSEtsUklDTFpaSEpia3JfNG1vaHQ0LTE5d0dJRDlvTmdseUhuZS04UEt3cEpmTXBQeEVEOGVFcEdSb1U3UGFGODJUSEpDWE1fMy1iVU8wQ3lTZnlLTW0wdlBneFVPQUc0S3Y0ZUJuWW9BZDM2TGQ5M29kLW82TFV1elh3V2tOZG1zZ3VhelZTa25lTEJ2a1RURkpsS042ZU14b1pHNVRZ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-01T21:18:28.439Z"
-    },
-    {
-      "id": "rss_d32468a028ec6dbf",
-      "timestamp": 1793540892000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 2,
-      "text_summary": "Coalition says it targeted Houthi resources used to attack civilians - Arab News",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQaEVWVHNZTlVlUkFBZE15NGRzUnZxa2stV3RqeEFmZDlSbkhsdjVTN29LVzZUSzJ2Tko3dWxDb3dQeUxxYW13ZTV6dDJIb08zQVJBdnBGc2ZTVm5qdTFMZlFfYkN4UmxQTWhMWlVkLS1jangyN2dBRklaSDRBVjN0WWZiaDhkanJfb1FMR1JHWWN0ZkhCN1RWRGx1ZUktVzBYc1pWcTFKZ2FOUVhFTERTcmRMYw?oc=5\" target=\"_blank\">Coalition says it targeted Houthi resources used to attack civilians</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Arab News</font>",
-      "tags": [
-        "coalition"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaEVWVHNZTlVlUkFBZE15NGRzUnZxa2stV3RqeEFmZDlSbkhsdjVTN29LVzZUSzJ2Tko3dWxDb3dQeUxxYW13ZTV6dDJIb08zQVJBdnBGc2ZTVm5qdTFMZlFfYkN4UmxQTWhMWlVkLS1jangyN2dBRklaSDRBVjN0WWZiaDhkanJfb1FMR1JHWWN0ZkhCN1RWRGx1ZUktVzBYc1pWcTFKZ2FOUVhFTERTcmRMYw?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-01T21:18:28.438Z"
     }
   ]
 }
