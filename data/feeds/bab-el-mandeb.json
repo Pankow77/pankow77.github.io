@@ -1,8 +1,31 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-12T23:54:22.965Z",
+  "last_fetch": "2026-12-13T11:24:27.072Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_dd17015ecb73d611",
+      "timestamp": 1797151725000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 3,
+      "text_summary": "Casualties in Houthi Drone Attack on Aden Coast Guard - ASHARQ AL-AWSAT English",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOdzdsVWhCRXB5VjZGWnVtQmhRUTYyZUtwUFdHTGRnWmpwaUg5Y094NTlKalNhZ1Y1bVUyTVdUMGNkZXBuM2xOQmJqeEMtNGR1dHlqZGwzLXBSczFtcjlQX3NyWHVITHJUdFVBRkdQNk51NnBCLUlvRFNXTWwyV1JYSVVJUElSc29jQkNDeVFNdGJVbEdxdXYyMA?oc=5\" target=\"_blank\">Casualties in Houthi Drone Attack on Aden Coast Guard</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ASHARQ AL-AWSAT English</font>",
+      "tags": [
+        "drone"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdzdsVWhCRXB5VjZGWnVtQmhRUTYyZUtwUFdHTGRnWmpwaUg5Y094NTlKalNhZ1Y1bVUyTVdUMGNkZXBuM2xOQmJqeEMtNGR1dHlqZGwzLXBSczFtcjlQX3NyWHVITHJUdFVBRkdQNk51NnBCLUlvRFNXTWwyV1JYSVVJUElSc29jQkNDeVFNdGJVbEdxdXYyMA?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-13T11:24:25.618Z"
+    },
     {
       "id": "rss_6a31c4ebc18ba987",
       "timestamp": 1797112777000,
@@ -10899,30 +10922,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-07T16:56:07.831Z"
-    },
-    {
-      "id": "rss_96f265309f1734a9",
-      "timestamp": 1794038632000,
-      "source": "OSINT",
-      "actor": "centcom",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "US Forces Disable Ship Seeking To Break Iran Blockade - Radio Free Europe/Radio Liberty",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE9OeTc1VE5lcEx0QzNhVlh6TnBVZUhfdi1MR0xZQnJOLWo2U3dHb09ucVhPNXctSTFXNTF6R3EwZEJXSl96SF9zS2FPUWFwcHpHeFVMaGtUckZiaGIydHc1SFMwT3U1R1h5WnMtY2RGUkdtYm1jV2VUMWFB?oc=5\" target=\"_blank\">US Forces Disable Ship Seeking To Break Iran Blockade</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Radio Free Europe/Radio Liberty</font>",
-      "tags": [
-        "iran-proxy",
-        "shipping"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9OeTc1VE5lcEx0QzNhVlh6TnBVZUhfdi1MR0xZQnJOLWo2U3dHb09ucVhPNXctSTFXNTF6R3EwZEJXSl96SF9zS2FPUWFwcHpHeFVMaGtUckZiaGIydHc1SFMwT3U1R1h5WnMtY2RGUkdtYm1jV2VUMWFB?oc=5",
-      "feed_id": "gn-centcom-yemen",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-08T18:37:14.208Z"
     }
   ]
 }
