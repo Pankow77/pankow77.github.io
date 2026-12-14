@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-14T16:07:14.888Z",
+  "last_fetch": "2026-12-14T16:34:55.956Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_40882c2bbd61a0df",
+      "timestamp": 1797265102000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Houthis report new attack on Yemen’s Ras Isa oil port - Anadolu Ajansı",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQci1hS1ZxSm11NlFsckd0dUdjcWxwQXlzMGh0VUVVdUN0d0ZuTnY2U0lTOUZPQWtvVnJOVzZPOUkweHhXdld3YkQ3cEFNaW93M2YzNG9ackxlaFhNXzdhWXFmMU9wMDFCT3hZeUZFQl9WYTJmN1haRmh3WlZid2dUdTV4X01EcGJSeFlDVFRIRjVnUUd3b1dfcmVEdE5oNms?oc=5\" target=\"_blank\">Houthis report new attack on Yemen’s Ras Isa oil port</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anadolu Ajansı</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQci1hS1ZxSm11NlFsckd0dUdjcWxwQXlzMGh0VUVVdUN0d0ZuTnY2U0lTOUZPQWtvVnJOVzZPOUkweHhXdld3YkQ3cEFNaW93M2YzNG9ackxlaFhNXzdhWXFmMU9wMDFCT3hZeUZFQl9WYTJmN1haRmh3WlZid2dUdTV4X01EcGJSeFlDVFRIRjVnUUd3b1dfcmVEdE5oNms?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-14T16:34:54.571Z"
+    },
     {
       "id": "rss_3e957eaf02bcb61b",
       "timestamp": 1797262805000,
@@ -10914,27 +10935,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-08T13:44:20.235Z"
-    },
-    {
-      "id": "rss_590ea4de936a7957",
-      "timestamp": 1794124500000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 4,
-      "text_summary": "Aramco Tower said to be hit in Houthi attack on Riyadh - Breakingthenews.net",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxORzQzdlBqTVNGMTRMOVEyY19VTXllOTMwTHc0bnE2bzNlWGdSclFDT1hmRnVMN0xQRDI0U2NzcjdFRTJPUm5JSm4yZVZrVkZEQ2xvd1FLbjAwbl9RZy1oalE0RXltVWxVdXQ5TjBPWUtMVzJvdHhOTGdnWW51T3FyOVE3bHZOQVVzalExaW9qajNmTFRua3JSUmF0WXdFbVMt?oc=5\" target=\"_blank\">Aramco Tower said to be hit in Houthi attack on Riyadh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Breakingthenews.net</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORzQzdlBqTVNGMTRMOVEyY19VTXllOTMwTHc0bnE2bzNlWGdSclFDT1hmRnVMN0xQRDI0U2NzcjdFRTJPUm5JSm4yZVZrVkZEQ2xvd1FLbjAwbl9RZy1oalE0RXltVWxVdXQ5TjBPWUtMVzJvdHhOTGdnWW51T3FyOVE3bHZOQVVzalExaW9qajNmTFRua3JSUmF0WXdFbVMt?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-08T13:44:20.236Z"
     }
   ]
 }
