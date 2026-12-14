@@ -1,8 +1,32 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-14T15:35:33.673Z",
+  "last_fetch": "2026-12-14T16:07:14.888Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_3e957eaf02bcb61b",
+      "timestamp": 1797262805000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 3,
+      "text_summary": "Saudi-led coalition says it foiled Houthi drone attack on ‘civilian site’ in Riyadh - Anadolu Ajansı",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNUkFDNzZxLTF0dVFLYVpIOEk4bWs1dU56b1F4SE9jdUF5VlN5NWttZlFWMFhWS1lyUG9sODVIeDNZWlRDaTJxM25qbURaekpTbmo4TTBEUVZHbV9ydmRtWjBPV21rTlVRNjdkaU9QNkRfUVNCUDdDbWh6bUtuWVFLX29BNGcxY19EaUpaSm5kck5MYnlySFluUTFLNzgxdXpFWk11RldiV3RpeXg4a3F6LTAxdnNGamR0M2JaOWtUX0dTSmZs?oc=5\" target=\"_blank\">Saudi-led coalition says it foiled Houthi drone attack on ‘civilian site’ in Riyadh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anadolu Ajansı</font>",
+      "tags": [
+        "drone",
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUkFDNzZxLTF0dVFLYVpIOEk4bWs1dU56b1F4SE9jdUF5VlN5NWttZlFWMFhWS1lyUG9sODVIeDNZWlRDaTJxM25qbURaekpTbmo4TTBEUVZHbV9ydmRtWjBPV21rTlVRNjdkaU9QNkRfUVNCUDdDbWh6bUtuWVFLX29BNGcxY19EaUpaSm5kck5MYnlySFluUTFLNzgxdXpFWk11RldiV3RpeXg4a3F6LTAxdnNGamR0M2JaOWtUX0dTSmZs?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-14T16:07:13.464Z"
+    },
     {
       "id": "rss_141ad8e809cee63f",
       "timestamp": 1797261622000,
@@ -25,6 +49,32 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-14T15:35:32.032Z"
+    },
+    {
+      "id": "rss_a6a20cd4ad7263a0",
+      "timestamp": 1797261395000,
+      "source": "OSINT",
+      "actor": "iran",
+      "action_type": "claim",
+      "intensity": 2,
+      "text_summary": "Middle East latest: Iran claims four tankers ablaze in Strait of Hormuz after hitting mines - The National",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNWERvSTd5SUEzR3d5RUFvOXJYR2tMVE9KVUpWVXNWOGh5dmJpVzlCSmpEeEE2bmdCS0lvTG5ETnE5bjBEUF9UVmRiSUpRY0dWa0NxVTVQeWdNek82RGNXZzBBZEFvUXVmaTkxUGtJYks5eE42cmRsUlM5N0Vnb0hRSE1rX2l1S05ESldKMWo0aWc?oc=5\" target=\"_blank\">Middle East latest: Iran claims four tankers ablaze in Strait of Hormuz after hitting mines</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The National</font>",
+      "tags": [
+        "iran-proxy",
+        "shipping",
+        "suez",
+        "cape-route"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWERvSTd5SUEzR3d5RUFvOXJYR2tMVE9KVUpWVXNWOGh5dmJpVzlCSmpEeEE2bmdCS0lvTG5ETnE5bjBEUF9UVmRiSUpRY0dWa0NxVTVQeWdNek82RGNXZzBBZEFvUXVmaTkxUGtJYks5eE42cmRsUlM5N0Vnb0hRSE1rX2l1S05ESldKMWo0aWc?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-14T16:07:13.466Z"
     },
     {
       "id": "rss_675fb916a469a905",
@@ -10885,50 +10935,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-08T13:44:20.236Z"
-    },
-    {
-      "id": "rss_adfb6fd5ecee1613",
-      "timestamp": 1794122639000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Aramco tower in Riyadh financial district damaged as Houthi missiles fly - Türkiye Today",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQV3JwTkd6VHNCdXBaRC1HYUxzb0V4LVU4ajdxY2h3V0w5WUlpcWNJWnNJRzFVSWpOT3VxWFo3dk5fWkJhOFc0S0tZTXRwU0owR0dFWEFyOXZPZ2VFN2tMMmtyYzN4QzU3SXhtRkxfMWVuVzNpOXVndGw3RkxhMHNfU05oeGpaVnZhVWJvdnRsYk5Vc1hPYjZXZ0F1U3phYlZyN2xrR2ltSEFwRHRCMWlWQVBYaFNDUjA?oc=5\" target=\"_blank\">Aramco tower in Riyadh financial district damaged as Houthi missiles fly</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Türkiye Today</font>",
-      "tags": [
-        "missile"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV3JwTkd6VHNCdXBaRC1HYUxzb0V4LVU4ajdxY2h3V0w5WUlpcWNJWnNJRzFVSWpOT3VxWFo3dk5fWkJhOFc0S0tZTXRwU0owR0dFWEFyOXZPZ2VFN2tMMmtyYzN4QzU3SXhtRkxfMWVuVzNpOXVndGw3RkxhMHNfU05oeGpaVnZhVWJvdnRsYk5Vc1hPYjZXZ0F1U3phYlZyN2xrR2ltSEFwRHRCMWlWQVBYaFNDUjA?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-08T13:44:20.236Z"
-    },
-    {
-      "id": "rss_e2a298cde709248d",
-      "timestamp": 1794121953000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Aramco building in Riyadh financial district is damaged in Houthi attack, witnesses say - The Times of Israel",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPNFFDTlFqQ1RsSS01amNJVGY2OTFaeV9jclJzRmVBaHhUSmRXY1c1LWc5Rnl0ZDVHWm93cThBNkVBdENGb2o1WVduTzYyTEVreUpDb0NKRFZ2SXF5SDZCZzBfXzdnb0pqVXJrZEpBVlQ3dWlnOW82NTg3dENORE40VlNxWjR2VEZVNzZmclhfcFA0M0ZaZWlNSVU2R09lelYtVjlpVDl4RjIxNE5VdUhOVE1yT3I1ZHdKeGVSejVDbDZwTHpnSGRxQzE2UmY?oc=5\" target=\"_blank\">Aramco building in Riyadh financial district is damaged in Houthi attack, witnesses say</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Times of Israel</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNFFDTlFqQ1RsSS01amNJVGY2OTFaeV9jclJzRmVBaHhUSmRXY1c1LWc5Rnl0ZDVHWm93cThBNkVBdENGb2o1WVduTzYyTEVreUpDb0NKRFZ2SXF5SDZCZzBfXzdnb0pqVXJrZEpBVlQ3dWlnOW82NTg3dENORE40VlNxWjR2VEZVNzZmclhfcFA0M0ZaZWlNSVU2R09lelYtVjlpVDl4RjIxNE5VdUhOVE1yT3I1ZHdKeGVSejVDbDZwTHpnSGRxQzE2UmY?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-08T13:44:20.235Z"
     }
   ]
 }
