@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-14T17:05:31.731Z",
+  "last_fetch": "2026-12-14T17:33:23.984Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_dd6506d9e37fe995",
+      "timestamp": 1797268392000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "For the Fifth Day, Taiz Defenses Foil Houthi Attack on the City - ASHARQ AL-AWSAT English",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNQXR3ZWs4R0lQN0FodEZrOW1hcE9uNlYxZERGTWc0YUI4Q2VZNEtUc09XdGJER09TeDF0QlhVSnFrUnpVaVZxTXRjQ0R1MFNXRHJCMlVwc1dwTzRXb1dPVlo3Z2g3MWdpNWh6QUFiVUVhWXBvd1hPZ2hPT25iM3NydVRCRmQ0RFB0VEZSaktEM1liUjlnT05tdA?oc=5\" target=\"_blank\">For the Fifth Day, Taiz Defenses Foil Houthi Attack on the City</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ASHARQ AL-AWSAT English</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQXR3ZWs4R0lQN0FodEZrOW1hcE9uNlYxZERGTWc0YUI4Q2VZNEtUc09XdGJER09TeDF0QlhVSnFrUnpVaVZxTXRjQ0R1MFNXRHJCMlVwc1dwTzRXb1dPVlo3Z2g3MWdpNWh6QUFiVUVhWXBvd1hPZ2hPT25iM3NydVRCRmQ0RFB0VEZSaktEM1liUjlnT05tdA?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-14T17:33:22.433Z"
+    },
     {
       "id": "rss_c0a75916c1fb30cf",
       "timestamp": 1797267677000,
@@ -159,6 +180,27 @@
       "confidence": 0.51,
       "source_weight": 0.85,
       "fetched_at": "2026-12-14T15:05:52.950Z"
+    },
+    {
+      "id": "rss_573964d9c0653fb5",
+      "timestamp": 1797250138000,
+      "source": "Al Jazeera",
+      "actor": "other",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Hospital struck in Taiz as fighting intensifies across Yemen - Al Jazeera",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOcWJUNnNBRDBubThWR3o4dE1YTFROTHd0N1dqdVQzY2pqUW1MSU5SV3JhNkhOTUhtblBKa2l0LUtta01NMG5qWGk5cWprSHdlT0JWNkFNdzFPenlwamtqZEhvZzhadXdDUUI2cm9sWjVSX1hpX1ZVaGNORmNUSXBlYTVBakdOZjMxWjUwMDVuTGF4cFNabkdsSW1RVWZUNnF3U3VsetIBqgFBVV95cUxPeXVGcmFINmYwbHN2LWV5M3Vtc29mWlp1d0h5Q3NjWVpZSXdHZkNETHdtQWowbXdvZ0F5M3pOQjRIRlFyM1AwODA1RGpHeEkzV2s5dFVpbEQ0QklLS0RyUGd0eGVOVklRd0J3MUstd3FpN2RqcUg4WU1RWHlLc05FR0RydkJqQXh2T1VJMzVoOXlXbGVFNmViYlBiNFYxT2ZDNVJ1Tjd4WF",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcWJUNnNBRDBubThWR3o4dE1YTFROTHd0N1dqdVQzY2pqUW1MSU5SV3JhNkhOTUhtblBKa2l0LUtta01NMG5qWGk5cWprSHdlT0JWNkFNdzFPenlwamtqZEhvZzhadXdDUUI2cm9sWjVSX1hpX1ZVaGNORmNUSXBlYTVBakdOZjMxWjUwMDVuTGF4cFNabkdsSW1RVWZUNnF3U3VsetIBqgFBVV95cUxPeXVGcmFINmYwbHN2LWV5M3Vtc29mWlp1d0h5Q3NjWVpZSXdHZkNETHdtQWowbXdvZ0F5M3pOQjRIRlFyM1AwODA1RGpHeEkzV2s5dFVpbEQ0QklLS0RyUGd0eGVOVklRd0J3MUstd3FpN2RqcUg4WU1RWHlLc05FR0RydkJqQXh2T1VJMzVoOXlXbGVFNmViYlBiNFYxT2ZDNVJ1Tjd4WFB2UQ?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.48,
+      "source_weight": 0.8,
+      "fetched_at": "2026-12-14T17:33:22.433Z"
     },
     {
       "id": "rss_a5c7dc8ff90fc3b8",
@@ -10889,50 +10931,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-08T13:44:20.236Z"
-    },
-    {
-      "id": "rss_ff9a3cc96959eb32",
-      "timestamp": 1794131449000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Saudi Ministry of Energy reveals damage to an Aramco-affiliated building in Riyadh following a Houthi attack - صوت الإمارات",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi9wFBVV95cUxOREREQTNpZ3hkYnJrVTBNRmdfVGtMR3EtLW9iWVQ5Y1cyb2tfaUFrQUJaOGtvMF9uU3VEQ2p2VGlNVDlVVWZjc0s5bnRlYWd6NmZNMi12TnV0TEhNd09pVUpFekxETkZjNURYNVpBQWFxMzQtS0dXaXZyU2dFTE9VQ1ZMdldBZDkzMlFuZFd4M0dpUHBndVlvNFcxaktkOWtXZ3oyNHI2bHFhaHBneGw4R0ZKQTJ2R2dPd0lOWTR5RnF4cFhxSC1kZG1lQ09jMHJjTTBxalBhc083ejFSWXFrUldDQ0dwODZYWnlwQjBfX3NtR0hUWldN?oc=5\" target=\"_blank\">Saudi Ministry of Energy reveals damage to an Aramco-affiliated building in Riyadh following a ",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOREREQTNpZ3hkYnJrVTBNRmdfVGtMR3EtLW9iWVQ5Y1cyb2tfaUFrQUJaOGtvMF9uU3VEQ2p2VGlNVDlVVWZjc0s5bnRlYWd6NmZNMi12TnV0TEhNd09pVUpFekxETkZjNURYNVpBQWFxMzQtS0dXaXZyU2dFTE9VQ1ZMdldBZDkzMlFuZFd4M0dpUHBndVlvNFcxaktkOWtXZ3oyNHI2bHFhaHBneGw4R0ZKQTJ2R2dPd0lOWTR5RnF4cFhxSC1kZG1lQ09jMHJjTTBxalBhc083ejFSWXFrUldDQ0dwODZYWnlwQjBfX3NtR0hUWldN?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-08T13:44:20.237Z"
-    },
-    {
-      "id": "rss_9d5f0bcc9886857a",
-      "timestamp": 1794129029000,
-      "source": "OSINT",
-      "actor": "other",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Aramco: Building owned by Saudi oil giant damaged in missile attack on Riyadh’s financial district - CNN",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQQnlLRVByNzg2LTdwYlg5YVNWZ3daRUw1YXZ2RTYzWWdRYTZCbjdWN1RRMlRsdWl2MDhPVkxPbE1kZElFS3N5MnpiMjQ3VTlsOGp4bjliUWNSQ0FXQXhGWFZGYlZ4T3dJYUZ3NnI5TU9lcGs4TDgyY2NHYVljb0F5YkRwZV9LWFVwcTZHLQ?oc=5\" target=\"_blank\">Aramco: Building owned by Saudi oil giant damaged in missile attack on Riyadh’s financial district</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNN</font>",
-      "tags": [
-        "missile"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQnlLRVByNzg2LTdwYlg5YVNWZ3daRUw1YXZ2RTYzWWdRYTZCbjdWN1RRMlRsdWl2MDhPVkxPbE1kZElFS3N5MnpiMjQ3VTlsOGp4bjliUWNSQ0FXQXhGWFZGYlZ4T3dJYUZ3NnI5TU9lcGs4TDgyY2NHYVljb0F5YkRwZV9LWFVwcTZHLQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-09T02:19:12.432Z"
     }
   ]
 }
