@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-14T18:38:12.819Z",
+  "last_fetch": "2026-12-14T19:05:09.698Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -269,6 +269,30 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-14T14:07:00.590Z"
+    },
+    {
+      "id": "rss_eb82c39f63970e85",
+      "timestamp": 1797228648000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "defensive",
+      "intensity": 2,
+      "text_summary": "Houthi drone intercepted near Riyadh civilian site, Saudi-led coalition says - France 24",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOQmMxLTAxelB1Z3M3UjFrV0E0aXNpemZoU0lDZlNYWW1DWk96bW5GbkNpenR0OG1PTEktbFlaVXRrV0d6MllnaDVWakFZaFpLU1JaTXZocUFCcC1ORl9oSVVtMExzT3FzQnVUdjhxYkRsbHNzc3ZLZlVXRm54clA3OWM4U0x4QUZaSktQNS15b1dHQy0xYnF6QnJnNkRhRmVlaVFVRlMzaGxnMEphY284SEV2TmZoM21hc1V4cmZlVQ?oc=5\" target=\"_blank\">Houthi drone intercepted near Riyadh civilian site, Saudi-led coalition says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">France 24</font>",
+      "tags": [
+        "drone",
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQmMxLTAxelB1Z3M3UjFrV0E0aXNpemZoU0lDZlNYWW1DWk96bW5GbkNpenR0OG1PTEktbFlaVXRrV0d6MllnaDVWakFZaFpLU1JaTXZocUFCcC1ORl9oSVVtMExzT3FzQnVUdjhxYkRsbHNzc3ZLZlVXRm54clA3OWM4U0x4QUZaSktQNS15b1dHQy0xYnF6QnJnNkRhRmVlaVFVRlMzaGxnMEphY284SEV2TmZoM21hc1V4cmZlVQ?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-14T19:05:07.830Z"
     },
     {
       "id": "rss_db7c391bb0e87707",
@@ -10915,27 +10939,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-08T13:44:20.236Z"
-    },
-    {
-      "id": "rss_f25c4e56cefd5502",
-      "timestamp": 1794136422000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "claim",
-      "intensity": 3,
-      "text_summary": "Yemen's Houthis claim attack on Riyadh financial district, Aramco skyscraper damaged - Le Monde.fr",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdVpESFR5V1lpV3h4X2tUUU5JX1c4QUtYRUFaYTJVRnJKZngzTXdfX081VjNpYk55S21MYkpsaHhWNWtPeDhNN2Z2eGUxTzFPbVcwQkNrMXNXME5rOVlVUl80TWVlS2ZqZjZ1U1B1UjRZcTAwM3QtODZaYkc0RG9KQldta1laUl9vbEJiRU5oV0VHWmVraXVJZGFOQnVnZHJnZjZkRC1MajFKaGlrZjdHRDlwNkNDRVVWLUpheTBxNGM5akpXZVBVT25wSGxNQXpvZGdWQUVDaThCR0FkTThBYS1SOFpvRUM5?oc=5\" target=\"_blank\">Yemen's Houthis claim attack on Riyadh financial district, Aramco skyscraper damaged</a>&nbsp;&nbsp;<font color=\"#6",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdVpESFR5V1lpV3h4X2tUUU5JX1c4QUtYRUFaYTJVRnJKZngzTXdfX081VjNpYk55S21MYkpsaHhWNWtPeDhNN2Z2eGUxTzFPbVcwQkNrMXNXME5rOVlVUl80TWVlS2ZqZjZ1U1B1UjRZcTAwM3QtODZaYkc0RG9KQldta1laUl9vbEJiRU5oV0VHWmVraXVJZGFOQnVnZHJnZjZkRC1MajFKaGlrZjdHRDlwNkNDRVVWLUpheTBxNGM5akpXZVBVT25wSGxNQXpvZGdWQUVDaThCR0FkTThBYS1SOFpvRUM5?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-08T18:37:13.808Z"
     }
   ]
 }
