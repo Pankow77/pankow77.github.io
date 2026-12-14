@@ -1,8 +1,31 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-14T15:05:54.513Z",
+  "last_fetch": "2026-12-14T15:35:33.673Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_141ad8e809cee63f",
+      "timestamp": 1797261622000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Coalition says attempted Houthi attack on civilian site in Riyadh thwarted - Arab News",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPS2NkbkZTN21Jd2VNRHZ4RHV4aXF1UFNrMFBJeEMya3JqblJKZGNGa3IwUm1xRmx0cVVDNU9Vb0FQRnBKbHA1aDhyQVpXdVVsWlY5REVuS3NKVVBEZlF2X2pNa3pFMElpS1I3NnJ2SXhEYTg3WEVRcVdvWGh2eFZzSHBqbGppQWlGNHFnZjlDdXQzMHZQWWtvbksweEo4LUFhazRPYWN1RGdaODJQRW9rRTFHbk1HWTJHdm9xdg?oc=5\" target=\"_blank\">Coalition says attempted Houthi attack on civilian site in Riyadh thwarted</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Arab News</font>",
+      "tags": [
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS2NkbkZTN21Jd2VNRHZ4RHV4aXF1UFNrMFBJeEMya3JqblJKZGNGa3IwUm1xRmx0cVVDNU9Vb0FQRnBKbHA1aDhyQVpXdVVsWlY5REVuS3NKVVBEZlF2X2pNa3pFMElpS1I3NnJ2SXhEYTg3WEVRcVdvWGh2eFZzSHBqbGppQWlGNHFnZjlDdXQzMHZQWWtvbksweEo4LUFhazRPYWN1RGdaODJQRW9rRTFHbk1HWTJHdm9xdg?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-14T15:35:32.032Z"
+    },
     {
       "id": "rss_675fb916a469a905",
       "timestamp": 1797256583000,
@@ -10905,27 +10928,6 @@
       "origin": "rss",
       "confidence": 0.3,
       "source_weight": 0.5,
-      "fetched_at": "2026-11-08T13:44:20.235Z"
-    },
-    {
-      "id": "rss_e54d22160edf6ae8",
-      "timestamp": 1794115440000,
-      "source": "Reuters",
-      "actor": "other",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Saudi Aramco building in Riyadh damaged by falling debris after attempted attack, ministry says - Reuters",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMEd1Mi1tMEV0cUFGYkd2V01lQ1NkczNNYzZXTlpTOXByR3BaSk82N21DOEpTeEtNMlJ1bFJ3S2pLTVZBOUp5cDFwOUpGakNxMTR1a2RyaHJBcDNOZUJqR1dDZllfejBPWGZ3UVYyT2s3Uk9XaFE3LW1qQkxtNHhlcmFRcGk0bDlWeHZyQmNNOEJyT1lWeVZlTEJlZ0xpRHF6UUs0RnRTWExlbEJ4eDc4YTY4d0VfM2x3dllKUGhZa1Z4QQ?oc=5\" target=\"_blank\">Saudi Aramco building in Riyadh damaged by falling debris after attempted attack, ministry says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMEd1Mi1tMEV0cUFGYkd2V01lQ1NkczNNYzZXTlpTOXByR3BaSk82N21DOEpTeEtNMlJ1bFJ3S2pLTVZBOUp5cDFwOUpGakNxMTR1a2RyaHJBcDNOZUJqR1dDZllfejBPWGZ3UVYyT2s3Uk9XaFE3LW1qQkxtNHhlcmFRcGk0bDlWeHZyQmNNOEJyT1lWeVZlTEJlZ0xpRHF6UUs0RnRTWExlbEJ4eDc4YTY4d0VfM2x3dllKUGhZa1Z4QQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.51,
-      "source_weight": 0.85,
       "fetched_at": "2026-11-08T13:44:20.235Z"
     }
   ]
