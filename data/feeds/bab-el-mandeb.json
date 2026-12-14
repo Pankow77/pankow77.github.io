@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-14T14:37:55.219Z",
+  "last_fetch": "2026-12-14T15:05:54.513Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_675fb916a469a905",
+      "timestamp": 1797256583000,
+      "source": "Reuters",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Yemen's Houthis say Saudi strike on Hodeidah hospital kills seven people - Reuters",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNl8yck5IT3JpTWh2MWJCRXI5NFhvUVVSbzlGYkxfU2QwdWJNQzNCU0trYzFBa3daWGZ1S1dxdjNsbEF6dWp1eEkyWWhQTTdoOHhMWHUzUlJYWXZJeDByX2tzcVVvM2RMN0dUUkNyNzQyMDFIczd4QnI1Y005MkVnZWhKM2tXbm9MeTJ6b2xVSzBPcldWQmxwTGVSVmlNRGQ5a3ZTckNsRzNvU2RWcHZYa25ZSGkxdXRUMVE5bHBnUEZIcDg?oc=5\" target=\"_blank\">Yemen's Houthis say Saudi strike on Hodeidah hospital kills seven people</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNl8yck5IT3JpTWh2MWJCRXI5NFhvUVVSbzlGYkxfU2QwdWJNQzNCU0trYzFBa3daWGZ1S1dxdjNsbEF6dWp1eEkyWWhQTTdoOHhMWHUzUlJYWXZJeDByX2tzcVVvM2RMN0dUUkNyNzQyMDFIczd4QnI1Y005MkVnZWhKM2tXbm9MeTJ6b2xVSzBPcldWQmxwTGVSVmlNRGQ5a3ZTckNsRzNvU2RWcHZYa25ZSGkxdXRUMVE5bHBnUEZIcDg?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.51,
+      "source_weight": 0.85,
+      "fetched_at": "2026-12-14T15:05:52.950Z"
+    },
     {
       "id": "rss_a5c7dc8ff90fc3b8",
       "timestamp": 1797234234000,
@@ -10906,27 +10927,6 @@
       "confidence": 0.51,
       "source_weight": 0.85,
       "fetched_at": "2026-11-08T13:44:20.235Z"
-    },
-    {
-      "id": "rss_a41d42580067508b",
-      "timestamp": 1794103860000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "warning",
-      "intensity": 2,
-      "text_summary": "Saudi Arabia issues danger alerts for Dammam, Dhahran and Abqaiq amid Houthi threats - The Times of India",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxOclJUMlRWM1BHUHNFT0JjV2JnVFB5VlQ1WjFOeTlMX0s3Q2xhUGtkTk9KSk5RVDFqaU5kbmNfQkE3UmtyYWNfVTBEcUxzd3VrTlNGbWdaQmNiWlhGWDh6RFhkWEY4WUt6Um9GSEdiNjRQZlRGUm5KWC05ODdUVnFDaEIyUEllVG5yem1qSmFyWFl0X0J0SDdCZXRkNVFIR0JCYVhYV3NZR2F3Mm5kM2N4Umh3bldBWTJVSTZPWXd6RzljeF9ZZGp6WkJRNUd4R3FMbUhWSlJxLXlLUmkyYU9YWnNrdVFGbGlnUkVoOUk5eW5zSmM2YkHSAfsBQVVfeXFMTzlwd2RtQ0hYNDBxWkxTdjJHTmwxNnpfOGlZNDBRR0hqNE9zODR3RkVaNkRWUGQwWmhSeVdNX2dPWnVwOWkxNU83OHVQRXhzSTZLb3dlS3",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOclJUMlRWM1BHUHNFT0JjV2JnVFB5VlQ1WjFOeTlMX0s3Q2xhUGtkTk9KSk5RVDFqaU5kbmNfQkE3UmtyYWNfVTBEcUxzd3VrTlNGbWdaQmNiWlhGWDh6RFhkWEY4WUt6Um9GSEdiNjRQZlRGUm5KWC05ODdUVnFDaEIyUEllVG5yem1qSmFyWFl0X0J0SDdCZXRkNVFIR0JCYVhYV3NZR2F3Mm5kM2N4Umh3bldBWTJVSTZPWXd6RzljeF9ZZGp6WkJRNUd4R3FMbUhWSlJxLXlLUmkyYU9YWnNrdVFGbGlnUkVoOUk5eW5zSmM2YkHSAfsBQVVfeXFMTzlwd2RtQ0hYNDBxWkxTdjJHTmwxNnpfOGlZNDBRR0hqNE9zODR3RkVaNkRWUGQwWmhSeVdNX2dPWnVwOWkxNU83OHVQRXhzSTZLb3dlS3F1WHJ2NkgyeWxGWUEydlJ4R09NTEtqRTM2amJ6SnQ0WXJJZVoxR0c4bmxEc2s4bi1YQkEzRnFneThOZHNnd3pTVmptLXRPMVRtR0Y2OTU4Sk1FVm5EblM3OEtJbW13LUh5YWtMVEF6ZlkySGZqZkFrSnlWWnVDbkhLWENWeXozbFFUR1Qzb096QWdNajNhOXo1eHVnSVBfdFFPcjdESGhsX083N1E?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-08T06:26:13.764Z"
     }
   ]
 }
