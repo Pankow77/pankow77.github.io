@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-14T16:34:55.956Z",
+  "last_fetch": "2026-12-14T17:05:31.731Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_c0a75916c1fb30cf",
+      "timestamp": 1797267677000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Saudi Arabia: Houthi Attack on Civilian Site in Riyadh Thwarted - Yemen Online",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KbE44Ujl2dTl4cmM0YTh5WFBsSlRheTJSVl9NNTJwNlM2aGlRSW9lX0NJUjFhdnZ4Vk5TUjBTamdCZUxzMXJ4S2V2aWJrb2hI?oc=5\" target=\"_blank\">Saudi Arabia: Houthi Attack on Civilian Site in Riyadh Thwarted</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yemen Online</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KbE44Ujl2dTl4cmM0YTh5WFBsSlRheTJSVl9NNTJwNlM2aGlRSW9lX0NJUjFhdnZ4Vk5TUjBTamdCZUxzMXJ4S2V2aWJrb2hI?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-14T17:05:30.216Z"
+    },
     {
       "id": "rss_40882c2bbd61a0df",
       "timestamp": 1797265102000,
@@ -47,6 +68,27 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-14T16:07:13.464Z"
+    },
+    {
+      "id": "rss_6a5dbca8118595ea",
+      "timestamp": 1797262740000,
+      "source": "OSINT",
+      "actor": "other",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "UK-made munition apparently used in deadly Saudi airstrike on Yemen - The Guardian",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEVwVkFxalRMUmx0cUcxdFpRcFhtSzdYQXJ6eVAxMWRCdUJBeE1TamtPLU9RbWFabmRSemRkM0wxSGVTNjNqODlQbUlVR2dHTmZqbjhlWGk2UTFmbF9qMENFeHJOMy13OGYwcmczeklIby00c1g1M21PYWZWTUhqM3ZqYklTR3JGQ0l0T09mNnBvMjh3bC1kR01JSzNXYlU0UHRkSHdmZ0dHMzJyb3U3cW5MSQ?oc=5\" target=\"_blank\">UK-made munition apparently used in deadly Saudi airstrike on Yemen</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Guardian</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEVwVkFxalRMUmx0cUcxdFpRcFhtSzdYQXJ6eVAxMWRCdUJBeE1TamtPLU9RbWFabmRSemRkM0wxSGVTNjNqODlQbUlVR2dHTmZqbjhlWGk2UTFmbF9qMENFeHJOMy13OGYwcmczeklIby00c1g1M21PYWZWTUhqM3ZqYklTR3JGQ0l0T09mNnBvMjh3bC1kR01JSzNXYlU0UHRkSHdmZ0dHMzJyb3U3cW5MSQ?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-14T17:05:30.217Z"
     },
     {
       "id": "rss_141ad8e809cee63f",
@@ -10891,50 +10933,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-09T02:19:12.432Z"
-    },
-    {
-      "id": "rss_f3f821973e2e06bc",
-      "timestamp": 1794124984000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 2,
-      "text_summary": "Yemen: 33 killed in strike near Sanaa, Houthis say - DW.com",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYUFERC1lbTBBTWQ4VEI3M3dfeXVZVG0xeDYxX08yS19jcldQcUJKX2NxZ1pqZ0x3aWxqYy1lUURPblNJZ3FBTlAwR3o5TzRaLXV3WEZqWjJBWDdndnVkbG9Xcms5aGZtU3dqTjBMSDAwUFhIZlplQkJHQnNZQWQ4M0gwSmk1NS1Z0gGIAUFVX3lxTE5ILTY0WUpjTXA1SzM3ektyZHFmX3A2cGZxc1pUZ3VzYUUtZ2NTbkhSNjcxWjdPVkpDcHNsWk9NQW1wRkVuX2lSZVRwU2RXclpHa2dsRjFTcUVud3pCZ1k2aFZrdEI1OVpjV2kwT2QzTFQ1NWJtRF9vcDhBbnVFUW9VNmtKUWV1MU8?oc=5\" target=\"_blank\">Yemen: 33 killed in strike near Sanaa, Houthis say</a>&n",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYUFERC1lbTBBTWQ4VEI3M3dfeXVZVG0xeDYxX08yS19jcldQcUJKX2NxZ1pqZ0x3aWxqYy1lUURPblNJZ3FBTlAwR3o5TzRaLXV3WEZqWjJBWDdndnVkbG9Xcms5aGZtU3dqTjBMSDAwUFhIZlplQkJHQnNZQWQ4M0gwSmk1NS1Z0gGIAUFVX3lxTE5ILTY0WUpjTXA1SzM3ektyZHFmX3A2cGZxc1pUZ3VzYUUtZ2NTbkhSNjcxWjdPVkpDcHNsWk9NQW1wRkVuX2lSZVRwU2RXclpHa2dsRjFTcUVud3pCZ1k2aFZrdEI1OVpjV2kwT2QzTFQ1NWJtRF9vcDhBbnVFUW9VNmtKUWV1MU8?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-08T18:37:13.809Z"
-    },
-    {
-      "id": "rss_d6b213b32256b702",
-      "timestamp": 1794124574000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Houthi Missile Attack Targets King Abdullah Financial District - Kurdistan24",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY3lnYl82YTR1SFUtZ2RCX0h4dEVBaGN4dHdSYnBKNFlvUlpCVXdTcDR5OERiX1ZKQlFJVExnQjY2dmwwZTg5OHJxNHp5V3gwZ28yaTI4UnNPdnpOM0lHMjVUZjRaLVdQQTZ2VEhuX1JhMVphNDZOSUJEOG11V28yazVyNWlpRWRJVG9qVWxQT1VpejNBX0RnNkxPWnI4dFdidjlzVUZ0ZUF6QQ?oc=5\" target=\"_blank\">Houthi Missile Attack Targets King Abdullah Financial District</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kurdistan24</font>",
-      "tags": [
-        "missile"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY3lnYl82YTR1SFUtZ2RCX0h4dEVBaGN4dHdSYnBKNFlvUlpCVXdTcDR5OERiX1ZKQlFJVExnQjY2dmwwZTg5OHJxNHp5V3gwZ28yaTI4UnNPdnpOM0lHMjVUZjRaLVdQQTZ2VEhuX1JhMVphNDZOSUJEOG11V28yazVyNWlpRWRJVG9qVWxQT1VpejNBX0RnNkxPWnI4dFdidjlzVUZ0ZUF6QQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-08T13:44:20.235Z"
     }
   ]
 }
