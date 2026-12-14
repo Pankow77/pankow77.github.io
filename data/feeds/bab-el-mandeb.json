@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-14T13:36:59.484Z",
+  "last_fetch": "2026-12-14T14:07:02.056Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_a5c7dc8ff90fc3b8",
+      "timestamp": 1797234234000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Shafaq News..Oil rises amid Houthi attack fears - شفق نيوز",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE1JSHM5SjFFbXBSSi1peU1DVU94ekpFcVBtY0E0QmFHSWYtX3A0WWlNdjlJRlNSU2Z1U3dRbEYtWnZzcEpnZTlzTHlmb0ZJdTczdWItMUpMck1wd29Yb0hVQ0phcXVsYmx2NVpXWmZzNWZvdw?oc=5\" target=\"_blank\">Shafaq News..Oil rises amid Houthi attack fears</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">شفق نيوز</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JSHM5SjFFbXBSSi1peU1DVU94ekpFcVBtY0E0QmFHSWYtX3A0WWlNdjlJRlNSU2Z1U3dRbEYtWnZzcEpnZTlzTHlmb0ZJdTczdWItMUpMck1wd29Yb0hVQ0phcXVsYmx2NVpXWmZzNWZvdw?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-14T14:07:00.590Z"
+    },
     {
       "id": "rss_db7c391bb0e87707",
       "timestamp": 1797224520000,
@@ -10906,27 +10927,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-08T06:26:13.764Z"
-    },
-    {
-      "id": "rss_0b7e3233190ee462",
-      "timestamp": 1794071364000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 2,
-      "text_summary": "Houthis say at least 25 killed in Saudi air strike - BBC",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE01Z21MaS1UMnZrUWRfSE8zM2x0NnVrVkRaYXJiQ1lMVWJJWjZtRGpLWm9rcFljaWVNVm9VRWExbUxOZUV3WUJQNEd0Sm5ZZXBFdnkwRldXTTN3OTA?oc=5\" target=\"_blank\">Houthis say at least 25 killed in Saudi air strike</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01Z21MaS1UMnZrUWRfSE8zM2x0NnVrVkRaYXJiQ1lMVWJJWjZtRGpLWm9rcFljaWVNVm9VRWExbUxOZUV3WUJQNEd0Sm5ZZXBFdnkwRldXTTN3OTA?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-07T20:39:14.575Z"
     }
   ]
 }
