@@ -1,8 +1,55 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-14T18:06:23.416Z",
+  "last_fetch": "2026-12-14T18:38:12.819Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_9c770e9d7c39699b",
+      "timestamp": 1797270710000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Houthis threaten Jeddah port as Saudi Arabia reports drone attack: What to know - Al-Monitor",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNam1Mam1QTDI0WkhkMEY3TjZFTGxNclEyQTlYdTdoNGtZTXpBdDV2UEZoS2tQb0pvcjVMSHpiRFlGV0I5UU5va2tXNGVVcTJVZ015VXRCUFBkMG5yblNaeTRTd2NoMDV3bk00WmNFd0N6SHNTU1RMQUNhMDFuZVgzbGN6NVVDcElTcm84OGFrZGtaZV8wdmFzZ3FlTUVYdktmMWp0dmpzTEZQYlc1c045S3BQQzhVN1Yx?oc=5\" target=\"_blank\">Houthis threaten Jeddah port as Saudi Arabia reports drone attack: What to know</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Al-Monitor</font>",
+      "tags": [
+        "drone"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNam1Mam1QTDI0WkhkMEY3TjZFTGxNclEyQTlYdTdoNGtZTXpBdDV2UEZoS2tQb0pvcjVMSHpiRFlGV0I5UU5va2tXNGVVcTJVZ015VXRCUFBkMG5yblNaeTRTd2NoMDV3bk00WmNFd0N6SHNTU1RMQUNhMDFuZVgzbGN6NVVDcElTcm84OGFrZGtaZV8wdmFzZ3FlTUVYdktmMWp0dmpzTEZQYlc1c045S3BQQzhVN1Yx?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-14T18:38:11.350Z"
+    },
+    {
+      "id": "rss_6d1f40c091d4aa10",
+      "timestamp": 1797270064000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 3,
+      "text_summary": "Shafaq News..Saudi-led Coalition foils Houthi drone attack on Riyadh - شفق نيوز",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNQVptRXVOclJaM2g3Z2tTcDAweDJLU2NwNTdVWnNfX1VoREN1TVpKOUlpTDFpWXdRUHpfNG5zSWtaclFlbVdJYVQyZHFCZzItMFdoNUs3QzVySzA1azlvbTJiWUhTUDdQQS0tVVUxcXlNZHZTMHI5Smhjc092MjR2NHZwemQ3VVVVYzkyWU0yV2RqY2c?oc=5\" target=\"_blank\">Shafaq News..Saudi-led Coalition foils Houthi drone attack on Riyadh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">شفق نيوز</font>",
+      "tags": [
+        "drone",
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQVptRXVOclJaM2g3Z2tTcDAweDJLU2NwNTdVWnNfX1VoREN1TVpKOUlpTDFpWXdRUHpfNG5zSWtaclFlbVdJYVQyZHFCZzItMFdoNUs3QzVySzA1azlvbTJiWUhTUDdQQS0tVVUxcXlNZHZTMHI5Smhjc092MjR2NHZwemQ3VVVVYzkyWU0yV2RqY2c?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-14T18:38:11.350Z"
+    },
     {
       "id": "rss_dd6506d9e37fe995",
       "timestamp": 1797268392000,
@@ -10889,48 +10936,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-08T18:37:13.808Z"
-    },
-    {
-      "id": "rss_b491d62c89699172",
-      "timestamp": 1794135122000,
-      "source": "Al Jazeera",
-      "actor": "other",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Saudi Aramco building in Riyadh damaged in ‘attempted’ attack - Al Jazeera",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOam9zc1FkUTVXSWFQS0FvbG5pRlRaTjVyRDNrU0pubVYtU1Q2SUM3T0NuVWltenY4VUNXRGh6LW1fLWRxcFVKWEhyY2ZlODZHdEV5UkJiNkhBOHpYUUY2U3FLNnM3RHpkS3o3Tm9jNnEzUEg1VGdCdmlHV0trMDdEX3p5UWp6XzJFTEtyWlBTUFhocldQcXlJeTg1N3d6d0FSMGk4WVdwZW16Q3Q4dlZTdDVoSm_SAboBQVVfeXFMTnlpdEw5V3RCT3NRU2pOUUdmSExLODRyNVY5US1jTnkyWG9POFRpM3JGMVFEb0ZpZ2ZieFBWd1Brd0kyQll0dlBtenRZQjVoQ2J6UDBQSFlCVDhfNU5obnpHM0lLYkpRVHJvUmt6YkRzc3loMnpiSnUtczlrOHdFTm5rNWVmdlJGbWt2RXhnbUxyaDBoRkN2dX",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOam9zc1FkUTVXSWFQS0FvbG5pRlRaTjVyRDNrU0pubVYtU1Q2SUM3T0NuVWltenY4VUNXRGh6LW1fLWRxcFVKWEhyY2ZlODZHdEV5UkJiNkhBOHpYUUY2U3FLNnM3RHpkS3o3Tm9jNnEzUEg1VGdCdmlHV0trMDdEX3p5UWp6XzJFTEtyWlBTUFhocldQcXlJeTg1N3d6d0FSMGk4WVdwZW16Q3Q4dlZTdDVoSm_SAboBQVVfeXFMTnlpdEw5V3RCT3NRU2pOUUdmSExLODRyNVY5US1jTnkyWG9POFRpM3JGMVFEb0ZpZ2ZieFBWd1Brd0kyQll0dlBtenRZQjVoQ2J6UDBQSFlCVDhfNU5obnpHM0lLYkpRVHJvUmt6YkRzc3loMnpiSnUtczlrOHdFTm5rNWVmdlJGbWt2RXhnbUxyaDBoRkN2dXBmM3R1T2JTczhaUEpiV3hZbmpVV1ZSSjh3ZUNQRXFNOVJn?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.48,
-      "source_weight": 0.8,
-      "fetched_at": "2026-11-08T13:44:20.235Z"
-    },
-    {
-      "id": "rss_1abf43c2bd07cfab",
-      "timestamp": 1794131603000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 3,
-      "text_summary": "Riyadh financial district targeted, Aramco Tower damaged in Houthi attack - Latest news from Azerbaijan",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQd0tjdTFKTUE5bUU5N1JmM0doRlJHQTFkZHVhYUVKTy1QQjFHR3ZHeFZoTUZlaHptVzFXLVZQU1ZsU3ZydVlhN0FTRkVoaXU0V0xlZVRlM1RhSzNPakhmdGZQR1czd09HOGdkU0dfb21hMkt0VU96c081ZWFYRnZwNGFfdEJDX0I4Ni1kYjZGZmJrRERnMEZRcQ?oc=5\" target=\"_blank\">Riyadh financial district targeted, Aramco Tower damaged in Houthi attack</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Latest news from Azerbaijan</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQd0tjdTFKTUE5bUU5N1JmM0doRlJHQTFkZHVhYUVKTy1QQjFHR3ZHeFZoTUZlaHptVzFXLVZQU1ZsU3ZydVlhN0FTRkVoaXU0V0xlZVRlM1RhSzNPakhmdGZQR1czd09HOGdkU0dfb21hMkt0VU96c081ZWFYRnZwNGFfdEJDX0I4Ni1kYjZGZmJrRERnMEZRcQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-08T13:44:20.236Z"
     }
   ]
 }
