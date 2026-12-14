@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-14T06:58:28.222Z",
+  "last_fetch": "2026-12-14T07:25:27.585Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -23,6 +23,30 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-14T05:38:56.742Z"
+    },
+    {
+      "id": "rss_787a016fe73da02c",
+      "timestamp": 1797215098000,
+      "source": "OSINT",
+      "actor": "iran",
+      "action_type": "claim",
+      "intensity": 3,
+      "text_summary": "Middle East latest: Iran's IRGC claims five tankers hit by naval mines in Strait of Hormuz - The National",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQTllGQy1ydTI2LTB2aFlLSGRFZnJiMVkzelJnVHQxajhYdURfTHpVTmU4UXNuam5RZUU2SXlCTUJVWWJuWWRTM09BSDdmalRQYlRJdGo2eDRsaW5UbEJiQlRBcnlVdVNwM3dDWS1mTXhjbjFVelo0cmZ6aEJDRGdRaG0zMVZ1akxqcFE?oc=5\" target=\"_blank\">Middle East latest: Iran's IRGC claims five tankers hit by naval mines in Strait of Hormuz</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The National</font>",
+      "tags": [
+        "iran-proxy",
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTllGQy1ydTI2LTB2aFlLSGRFZnJiMVkzelJnVHQxajhYdURfTHpVTmU4UXNuam5RZUU2SXlCTUJVWWJuWWRTM09BSDdmalRQYlRJdGo2eDRsaW5UbEJiQlRBcnlVdVNwM3dDWS1mTXhjbjFVelo0cmZ6aEJDRGdRaG0zMVZ1akxqcFE?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-14T07:25:26.376Z"
     },
     {
       "id": "rss_c47571445d78dfc0",
@@ -10903,27 +10927,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-07T20:39:14.575Z"
-    },
-    {
-      "id": "rss_83c8aacb4771dec3",
-      "timestamp": 1794061803000,
-      "source": "BBC",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 2,
-      "text_summary": "Second airstrike in Yemen in two days kills 52: Women and children among victims; Houthi rebels allege Saud... - Bhaskar English",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOTDlUMG43NC03VXB6eU9DVG1wWnBaOE1aQjFSU2tJQzVuUFpiMnhLQU9DNGJnaHdUOHdNZnE0V1V3OTFWaVJpb19WdnppRGdDaFRZbUNvV1JsUEpBZkRNb1puMXZCaVNjN3c1WXA2bzdweEFSOC1kR3RpTmtBaFN3eVo4Y3pqTFZ4d0ZfRVFhRTZ5ZllBQWRaRHZ4NGIwWVJCSGp3SWhIVHBSTjRTOHBBcWhvdFgxVkNYS3FUc9IBwgFBVV95cUxPYXM4VmJEbHVSeEwwNFUxcTZWWTM1cDU3N3ZTZEpqRmpaMnZkYmphSjg5dXB3cWhuWDhaS0toNzl0SENqWVRmdmQyRWphWjdrZ2t5cVlzdWszTktvWDRZMlZ4S1hqOUl2aS13b0JnbzlYRjE3azItMnF0NzF6c1p4ZlFXYWkxNFotbzJnNHFSVk",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTDlUMG43NC03VXB6eU9DVG1wWnBaOE1aQjFSU2tJQzVuUFpiMnhLQU9DNGJnaHdUOHdNZnE0V1V3OTFWaVJpb19WdnppRGdDaFRZbUNvV1JsUEpBZkRNb1puMXZCaVNjN3c1WXA2bzdweEFSOC1kR3RpTmtBaFN3eVo4Y3pqTFZ4d0ZfRVFhRTZ5ZllBQWRaRHZ4NGIwWVJCSGp3SWhIVHBSTjRTOHBBcWhvdFgxVkNYS3FUc9IBwgFBVV95cUxPYXM4VmJEbHVSeEwwNFUxcTZWWTM1cDU3N3ZTZEpqRmpaMnZkYmphSjg5dXB3cWhuWDhaS0toNzl0SENqWVRmdmQyRWphWjdrZ2t5cVlzdWszTktvWDRZMlZ4S1hqOUl2aS13b0JnbzlYRjE3azItMnF0NzF6c1p4ZlFXYWkxNFotbzJnNHFSVkNwQ0dNbDlEZF8xZnpyaUQtNDFUalVCdXRQMWE2aU9mT2NSZUpGUHM4MWgyUmR0WVhkUQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.48,
-      "source_weight": 0.8,
-      "fetched_at": "2026-11-07T16:56:07.831Z"
     }
   ]
 }
