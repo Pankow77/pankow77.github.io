@@ -1,8 +1,31 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-15T08:08:03.818Z",
+  "last_fetch": "2026-12-15T08:39:11.054Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_85dcfb7e633b0190",
+      "timestamp": 1797323018000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "defensive",
+      "intensity": 2,
+      "text_summary": "Middle East latest: Houthi ballistic missile intercepted heading towards Riyadh - The National",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPRkN0ZVdOVDhsR3RJSWxiVGRjaE0yM1poTzdVbXVBcnRMM010dFRXU25xMjJzWjJWdkRQbXdzMkk5dVp1bkNVWXZzb0k4blRzOENvZjYyVWN2bHl4bUdvMUJlYnR1S2FwM0o1Z09iMW1nR08yZzF6ZGdSVnRpZlBSSDhwWVFkZEZyOTFheGRETFpCUQ?oc=5\" target=\"_blank\">Middle East latest: Houthi ballistic missile intercepted heading towards Riyadh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The National</font>",
+      "tags": [
+        "missile"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRkN0ZVdOVDhsR3RJSWxiVGRjaE0yM1poTzdVbXVBcnRMM010dFRXU25xMjJzWjJWdkRQbXdzMkk5dVp1bkNVWXZzb0k4blRzOENvZjYyVWN2bHl4bUdvMUJlYnR1S2FwM0o1Z09iMW1nR08yZzF6ZGdSVnRpZlBSSDhwWVFkZEZyOTFheGRETFpCUQ?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-15T08:39:09.685Z"
+    },
     {
       "id": "rss_c9c3a7e17f9cfafe",
       "timestamp": 1797319380000,
@@ -10937,27 +10960,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-08T18:37:13.809Z"
-    },
-    {
-      "id": "rss_9559d0f23caca4dd",
-      "timestamp": 1794151421000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Saudi Aramco building damaged in Houthi attack on Riyadh - upi",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNbFNSMFd3UXRQZW53eFIwR2hHWWE4UmI4STNFVWhOU2U2VElIZ3UtYkxLdXFZdTBnUkxKQ0h5Qk5GaFdHb0NvT0QyYWFfdG5ObldBYW5aSzFLYlZ0VGxBM0R3NmY4bU9hRjh3T2NZZVFGRXpVaXhkZlZLeEx0ckd6QWNPNno4eXhmTTRFOW5KamlhTndYekpxX2FiNVJ5dE16OGdz0gGoAUFVX3lxTE5VQTBxcE1nWndCTGdZYUVFelNoaGxLalZPNEdzdzY3a19TczVTU3hxT0gxWUtLXzBNb3J1SmZ0dkhpbjJVSW9STXhrNkRkVGdxQ0FZaGlLM1N4bHphY2JxUkZmQnFhZ0JQY0hvRUJhemt6NWlCYzhFUnF3b3hIZFZPa1BDM2Y2aHBTUWhEbWpTTm9YbDZLWWNLWk9GdEFzMnUyekV6alMyaQ",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbFNSMFd3UXRQZW53eFIwR2hHWWE4UmI4STNFVWhOU2U2VElIZ3UtYkxLdXFZdTBnUkxKQ0h5Qk5GaFdHb0NvT0QyYWFfdG5ObldBYW5aSzFLYlZ0VGxBM0R3NmY4bU9hRjh3T2NZZVFGRXpVaXhkZlZLeEx0ckd6QWNPNno4eXhmTTRFOW5KamlhTndYekpxX2FiNVJ5dE16OGdz0gGoAUFVX3lxTE5VQTBxcE1nWndCTGdZYUVFelNoaGxLalZPNEdzdzY3a19TczVTU3hxT0gxWUtLXzBNb3J1SmZ0dkhpbjJVSW9STXhrNkRkVGdxQ0FZaGlLM1N4bHphY2JxUkZmQnFhZ0JQY0hvRUJhemt6NWlCYzhFUnF3b3hIZFZPa1BDM2Y2aHBTUWhEbWpTTm9YbDZLWWNLWk9GdEFzMnUyekV6alMyaQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-08T18:37:13.808Z"
     }
   ]
 }
