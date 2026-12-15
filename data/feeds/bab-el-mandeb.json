@@ -1,8 +1,55 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-15T07:07:43.586Z",
+  "last_fetch": "2026-12-15T07:37:20.518Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_c9c3a7e17f9cfafe",
+      "timestamp": 1797319380000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "defensive",
+      "intensity": 2,
+      "text_summary": "Saudi Arabia Intercepts Houthi Ballistic Missile Targeting Riyadh - Kurdistan24",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNRGtCLUZmQlczUXNzaUsyN1ZBZV9GNTR3aXRHSWtGaGctU3VLLWpMZnh1YWZmR09mMGYyaklwYnNVZzI1eXlsRGExUDAyR2Q3STlGYWVCQ284MlcwQmFNN0hveUZJcXBZSTZDY2NReUdGOFYycy03Q21ETDlJck4tTVhHTm9XaWdXUUZGVGJSbVhiaUUwbm9iME9aX1NfekxtbEtBN1R0T1MtcUNhLVE?oc=5\" target=\"_blank\">Saudi Arabia Intercepts Houthi Ballistic Missile Targeting Riyadh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kurdistan24</font>",
+      "tags": [
+        "missile"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRGtCLUZmQlczUXNzaUsyN1ZBZV9GNTR3aXRHSWtGaGctU3VLLWpMZnh1YWZmR09mMGYyaklwYnNVZzI1eXlsRGExUDAyR2Q3STlGYWVCQ284MlcwQmFNN0hveUZJcXBZSTZDY2NReUdGOFYycy03Q21ETDlJck4tTVhHTm9XaWdXUUZGVGJSbVhiaUUwbm9iME9aX1NfekxtbEtBN1R0T1MtcUNhLVE?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-15T07:37:19.107Z"
+    },
+    {
+      "id": "rss_6d6638515a61c385",
+      "timestamp": 1797318480000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 3,
+      "text_summary": "Saudi air defenses intercept Houthi missile, foil drone attack on Riyadh - Al Arabiya English",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPS1U1c25VUFJNakVvak5oU0lHckNBMFl2dTlfSGxOV3F3YThpdzNOSktiT3h6SDZlTUVrNndJMlpfalVEQi1LVjQ4OUZ6Vmt5Q1hpSUhWckhneS0wa1pNSDNLTlk0MDRJTmRSM0tLZE03VXdmNVhDbFh3NE9UX0o2NnU1b0ZUOGVwNEU0MUpvaGlXd0E5QkplNHIzRUJWV0V3VlBFdlo3QWpzYlRaX2lWSno5Q2liQnFJNVlYRnRDc0lQN1BNWWFCUNIBzgFBVV95cUxNc0Joc0JzLVFWT21CdndaN0pnYlBWOU84U0FZNzN2ZXRURjB0S2thR0JrQ0pUVWxvbThFNll5Qm5PM3RfeEh0OGVfcmNZa2JaX2xjTGgwN2ZMWklWTnhNeDZ4VVpuV29UYkpKcWItQUlrX1Q2UzZMMlF3Z3hOSGpjTXYyVV",
+      "tags": [
+        "missile",
+        "drone"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPS1U1c25VUFJNakVvak5oU0lHckNBMFl2dTlfSGxOV3F3YThpdzNOSktiT3h6SDZlTUVrNndJMlpfalVEQi1LVjQ4OUZ6Vmt5Q1hpSUhWckhneS0wa1pNSDNLTlk0MDRJTmRSM0tLZE03VXdmNVhDbFh3NE9UX0o2NnU1b0ZUOGVwNEU0MUpvaGlXd0E5QkplNHIzRUJWV0V3VlBFdlo3QWpzYlRaX2lWSno5Q2liQnFJNVlYRnRDc0lQN1BNWWFCUNIBzgFBVV95cUxNc0Joc0JzLVFWT21CdndaN0pnYlBWOU84U0FZNzN2ZXRURjB0S2thR0JrQ0pUVWxvbThFNll5Qm5PM3RfeEh0OGVfcmNZa2JaX2xjTGgwN2ZMWklWTnhNeDZ4VVpuV29UYkpKcWItQUlrX1Q2UzZMMlF3Z3hOSGpjTXYyVVJ4QUh5WTEyY2htZXU4dV9McnJSMksxR3M0aWpjTjF6ZThBZ0J1TldWVlppUUpKaWlsUG5oUXQxWUEtWmxzbTJwZGdqdTFTTDhPdw?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-15T07:37:19.108Z"
+    },
     {
       "id": "rss_05b071f2dc6df3ad",
       "timestamp": 1797303648000,
@@ -10911,50 +10958,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-08T18:37:13.808Z"
-    },
-    {
-      "id": "rss_55d0efddc253dd79",
-      "timestamp": 1794145162000,
-      "source": "OSINT",
-      "actor": "other",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Building owned by Saudi oil giant damaged in missile attack on Riyadh’s financial district - Egypt Independent",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRXk1TEdmTnZuSXhiMnRReEVndUpLTkduRGdyT3UzT1huQkVsVnNIZW1LMVFreF9yaXNWSzl0eGFkakJKTGM5aDRzY2VYUVlPTFhGS2gwa0E2c1dkY1p5UVV0cnhzeHUtWlFycU1KUVN2RGNwY0d4UUtrRnBrQU1jd09XVVhWd3dUdnlGVFVrS3NkbVFJNVpGRTZ2RlFvY2JLUDg1UWh2TjZKRHpWUXJtOTBkaVZUel8xTklEeDdyS20?oc=5\" target=\"_blank\">Building owned by Saudi oil giant damaged in missile attack on Riyadh’s financial district</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Egypt Independent</font>",
-      "tags": [
-        "missile"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRXk1TEdmTnZuSXhiMnRReEVndUpLTkduRGdyT3UzT1huQkVsVnNIZW1LMVFreF9yaXNWSzl0eGFkakJKTGM5aDRzY2VYUVlPTFhGS2gwa0E2c1dkY1p5UVV0cnhzeHUtWlFycU1KUVN2RGNwY0d4UUtrRnBrQU1jd09XVVhWd3dUdnlGVFVrS3NkbVFJNVpGRTZ2RlFvY2JLUDg1UWh2TjZKRHpWUXJtOTBkaVZUel8xTklEeDdyS20?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-08T18:37:13.809Z"
-    },
-    {
-      "id": "rss_3c390f93cbfcc141",
-      "timestamp": 1794142343000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Saudi Arabia's 'Heart' Financial District Hit... \"Aramco Tower Damaged in Houthi Attack\" - news.sbs.co.kr",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE9zMzl6UGZKVkJEOEhTY0ZaTUhNUnlmSlVFb2x5aXp2TEdmUG5VaHVQVUZRSjNBVVBYdUhBVnU5NTdlZEo2OVJVX3FkdFpaeUVkYmJ1dWQtcDdfaGpQSFZzUnIwQTkzSnlSc0pfbkt3?oc=5\" target=\"_blank\">Saudi Arabia's 'Heart' Financial District Hit... \"Aramco Tower Damaged in Houthi Attack\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">news.sbs.co.kr</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zMzl6UGZKVkJEOEhTY0ZaTUhNUnlmSlVFb2x5aXp2TEdmUG5VaHVQVUZRSjNBVVBYdUhBVnU5NTdlZEo2OVJVX3FkdFpaeUVkYmJ1dWQtcDdfaGpQSFZzUnIwQTkzSnlSc0pfbkt3?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-08T13:44:20.237Z"
     }
   ]
 }
