@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-15T15:05:44.994Z",
+  "last_fetch": "2026-12-15T15:34:58.839Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -46,6 +46,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-15T11:05:38.016Z"
+    },
+    {
+      "id": "rss_fb2955faff35931c",
+      "timestamp": 1797331784000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "defensive",
+      "intensity": 2,
+      "text_summary": "Saudi Arabia intercepts Houthi missile headed for Riyadh - MS NOW",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPZERmalh0UE5sTUFqcENYNGt6QXMxTldqd2xLUmw5bjR5dTJYVFV3bk1SMVc1VC1heGdQbDh2dnVrY0prZG1LQkdFd24yTGtqanBqNDBZa3N6YnlqRU5Xb0R2RHoxRXUxYklBOEFrVkk0bTFQaXByRmt1SFU3b3E0aF9pQkl6b28?oc=5\" target=\"_blank\">Saudi Arabia intercepts Houthi missile headed for Riyadh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MS NOW</font>",
+      "tags": [
+        "missile"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZERmalh0UE5sTUFqcENYNGt6QXMxTldqd2xLUmw5bjR5dTJYVFV3bk1SMVc1VC1heGdQbDh2dnVrY0prZG1LQkdFd24yTGtqanBqNDBZa3N6YnlqRU5Xb0R2RHoxRXUxYklBOEFrVkk0bTFQaXByRmt1SFU3b3E0aF9pQkl6b28?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-15T15:34:57.580Z"
     },
     {
       "id": "rss_f7351b6d991f0e36",
@@ -10941,27 +10964,6 @@
         "geo"
       ],
       "article_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNME42cE40Mk9sODA3dHc5LWNWZTRab1JhY1RmcVA0WklGQ0VOUlRUSkhXc0x2eThQM3lCVE43VlpnSWgwVUFSb29RVW5oZnBPMjFzWXkxYXAxSEUtTHpRcmRFR3pBTUxIX1F4clI5clBrTVNodTRPOHl2c3dlREFqdW9ROWx3R2xoS1JLMWVPSXI?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-08T18:37:13.808Z"
-    },
-    {
-      "id": "rss_c3e34869b07b0ba8",
-      "timestamp": 1794158775000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Iconic Saudi Tower Hit as Yemen’s Houthis Target Riyadh - WSJ",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPSUtxYmp1UFN6dHhjdnM2X24xYm05OVFCNWJGSWJ4V2t6bm80VDhVQXpmWnZ5TzE4Mk1FTHdBSnVFTlUxN3ZzVFF3cTUzYUNuMGVYYkwwbENfMmpXdy1GeTdpaUFFLUs0aFQzaU4tZVdYc0ZDX1N6Q0NEYkFsT25FdFc3dUl2X1FXd3RrZlpvajJyZFBkbXB0QXRBX1JqTVhyUElr?oc=5\" target=\"_blank\">Iconic Saudi Tower Hit as Yemen’s Houthis Target Riyadh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSUtxYmp1UFN6dHhjdnM2X24xYm05OVFCNWJGSWJ4V2t6bm80VDhVQXpmWnZ5TzE4Mk1FTHdBSnVFTlUxN3ZzVFF3cTUzYUNuMGVYYkwwbENfMmpXdy1GeTdpaUFFLUs0aFQzaU4tZVdYc0ZDX1N6Q0NEYkFsT25FdFc3dUl2X1FXd3RrZlpvajJyZFBkbXB0QXRBX1JqTVhyUElr?oc=5",
       "feed_id": "gn-redsea-houthi",
       "origin": "rss",
       "confidence": 0.3,
