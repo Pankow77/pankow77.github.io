@@ -1,8 +1,31 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-15T02:39:00.675Z",
+  "last_fetch": "2026-12-15T03:07:33.604Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_05b071f2dc6df3ad",
+      "timestamp": 1797303648000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Red Sea shipping grows but remains below pre-2023 Houthi attack levels - www.thenationalnews.com",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeGxVcVFLTFNFaV9IeUZUeE5lLXlFSnhZTVhSWVpVRVZZLWZuOWhkWmIxUHVOMXRWeXpIWEZ3V2tXYzFlaGtoWmtwVjNoTTlVZ0dFX0RhS1F6YVhmRTFISlhmMTdhaVdUdFdtN2tWcG5JSzFfc0RoVGF4RllBQlBYNHp1WVhaNm9sNnpIbUNia1pzRFNCbHdIZjEyNlFuYmg0VHR1NUhJTDJ4N0x1TmZTQXJqVGZndmdTdTJWOGplTjJWQQ?oc=5\" target=\"_blank\">Red Sea shipping grows but remains below pre-2023 Houthi attack levels</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.thenationalnews.com</font>",
+      "tags": [
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeGxVcVFLTFNFaV9IeUZUeE5lLXlFSnhZTVhSWVpVRVZZLWZuOWhkWmIxUHVOMXRWeXpIWEZ3V2tXYzFlaGtoWmtwVjNoTTlVZ0dFX0RhS1F6YVhmRTFISlhmMTdhaVdUdFdtN2tWcG5JSzFfc0RoVGF4RllBQlBYNHp1WVhaNm9sNnpIbUNia1pzRFNCbHdIZjEyNlFuYmg0VHR1NUhJTDJ4N0x1TmZTQXJqVGZndmdTdTJWOGplTjJWQQ?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-15T03:07:32.064Z"
+    },
     {
       "id": "rss_fb7a985fc65ef71f",
       "timestamp": 1797298741000,
@@ -10932,27 +10955,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-08T13:44:20.237Z"
-    },
-    {
-      "id": "rss_7271692a4deb213e",
-      "timestamp": 1794140880000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Saudi Aramco tower hit in Houthi attack on Riyadh, windows shattered, floors damaged | Video | World News - Hindustan Times",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdy0zRFNPYVhfWU4tNnMyemR6VWpYQTFCTzQzc2x6ZnlVbWV3dWk5WWY2MW8zb3JsVngybG9XaTkwYUN5ZGpQWHN6VFBsVEVjZnJrcncyU1ZZV1MtSGNubmFFZC1RLTNMZWRhR1RjMDFHYm4xa1o1eXVsbFpaSXRFYVVVOVNIajc5UG5Wb2JWNUZIZHNEcUNrQlNXbWx6VTRoenNNRVE2VHBQYnVqYkI3WktwcWlwc3lBelU4eFdUX3VWUU5ERlY4VlRkWVY2OUIzSVBMa1F1emZBUGxpM2JKWUtBYnB3QdIB6wFBVV95cUxQbWQ4djRtaXhwenFXcWZaLVBtUm40dGgwLUZjem80TXFtRFNIWnhfX2R2MTVUdmxkUGhpV3dhNFpuRmU1ZDFrc3RnNkJGSVlyeFhybmRXcXFadC16YWZSak1tN2RPTG",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdy0zRFNPYVhfWU4tNnMyemR6VWpYQTFCTzQzc2x6ZnlVbWV3dWk5WWY2MW8zb3JsVngybG9XaTkwYUN5ZGpQWHN6VFBsVEVjZnJrcncyU1ZZV1MtSGNubmFFZC1RLTNMZWRhR1RjMDFHYm4xa1o1eXVsbFpaSXRFYVVVOVNIajc5UG5Wb2JWNUZIZHNEcUNrQlNXbWx6VTRoenNNRVE2VHBQYnVqYkI3WktwcWlwc3lBelU4eFdUX3VWUU5ERlY4VlRkWVY2OUIzSVBMa1F1emZBUGxpM2JKWUtBYnB3QdIB6wFBVV95cUxQbWQ4djRtaXhwenFXcWZaLVBtUm40dGgwLUZjem80TXFtRFNIWnhfX2R2MTVUdmxkUGhpV3dhNFpuRmU1ZDFrc3RnNkJGSVlyeFhybmRXcXFadC16YWZSak1tN2RPTGRIWHgwUW5kYzJWTW9weXJqOFhpdy1CLVgwQjdDQzdTR21IRWNRRXE1Q2JZTFh1c18tLVR1SlNQaFZoT280TlhIRHBkSFRrS1lVckJyM0NyX1RvekJVY01ZOHlGQnYtYS1qMmNvU3gzUHlBVTNsUmpzaFpTalYteGNnTFFJVzJVMXhRZDYw?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-08T13:44:20.236Z"
     }
   ]
 }
