@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-15T23:05:21.621Z",
+  "last_fetch": "2026-12-15T23:33:25.477Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -1313,6 +1313,27 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-09T17:45:21.949Z"
+    },
+    {
+      "id": "rss_4a760ee3a15c9200",
+      "timestamp": 1796830027000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Saudi Kingdom Tower damaged, 13 wounded in latest Houthi attack on a Riyadh landmark - Charlotte Observer",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxNeUNMLXVaUEtiMHZsSXlxWU5palJseVBjM3JXQmNFdFUxT0ZGLVJDcktsY2RBSEN0cDhuVE55QTVybjI5cGVoS1pQOGpnXzhhVDc4WWUtc3VIbzBtMFFUa3NNNFZDb09SU2diM1FqRnlQVGRUVlJmWEhpU0EyeW1vMUh4NlRwZw?oc=5\" target=\"_blank\">Saudi Kingdom Tower damaged, 13 wounded in latest Houthi attack on a Riyadh landmark</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Charlotte Observer</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeUNMLXVaUEtiMHZsSXlxWU5palJseVBjM3JXQmNFdFUxT0ZGLVJDcktsY2RBSEN0cDhuVE55QTVybjI5cGVoS1pQOGpnXzhhVDc4WWUtc3VIbzBtMFFUa3NNNFZDb09SU2diM1FqRnlQVGRUVlJmWEhpU0EyeW1vMUh4NlRwZw?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-15T23:33:24.019Z"
     },
     {
       "id": "rss_18dfbf5bfd723dea",
@@ -10946,27 +10967,6 @@
       "confidence": 0.51,
       "source_weight": 0.85,
       "fetched_at": "2026-11-08T22:37:48.189Z"
-    },
-    {
-      "id": "rss_4e0eb18eaf991d09",
-      "timestamp": 1794167158000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Houthi Attack Damages Aramco Headquarters in Saudi Arabia’s Riyadh - Morocco World News",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNMFMtSDZUaGVId0p4MTcxTDBmcGw5NkF1YVJzRm55d0tISUtwRGZHTEdwUmh3cFotbWo4NkdFWS1sa1E3ZDVZcTNFRzVrQmJ2eUdiVFJnclVwQVNMTWRQQXhjd0kzblB6NU41RHRXSXRrQ2x0ODdDOWVzaktFZHpFNnlLZWtHamxSaEtPZjg4eUl0VlNFclhqWlVIZFVFM3ViN3U1OGxPVmkwbmRuLWx3TnpMR0s?oc=5\" target=\"_blank\">Houthi Attack Damages Aramco Headquarters in Saudi Arabia’s Riyadh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Morocco World News</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMFMtSDZUaGVId0p4MTcxTDBmcGw5NkF1YVJzRm55d0tISUtwRGZHTEdwUmh3cFotbWo4NkdFWS1sa1E3ZDVZcTNFRzVrQmJ2eUdiVFJnclVwQVNMTWRQQXhjd0kzblB6NU41RHRXSXRrQ2x0ODdDOWVzaktFZHpFNnlLZWtHamxSaEtPZjg4eUl0VlNFclhqWlVIZFVFM3ViN3U1OGxPVmkwbmRuLWx3TnpMR0s?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-08T22:37:48.190Z"
     }
   ]
 }
