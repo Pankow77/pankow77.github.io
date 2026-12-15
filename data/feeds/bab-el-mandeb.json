@@ -1,8 +1,32 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-15T01:37:44.680Z",
+  "last_fetch": "2026-12-15T02:08:16.550Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_3cc3d300d7f02dcf",
+      "timestamp": 1797297099000,
+      "source": "OSINT",
+      "actor": "centcom",
+      "action_type": "strike",
+      "intensity": 3,
+      "text_summary": "Iran says it's behind a drone attack on air base in Kuwait used by US forces, and other Mideast news - MySA",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQWWpGRXBybEJVcHN1Y0NGREl2N2l0RFNoX3ZKN00zVlp0N3hTYUtleWVZVi1SVXB3Nk9hTnpHYUlLd1lmVWQ2QUhwYmh2N0E0ZFBmcFl3eG85YXFWUjJEMmFVTDEzaXdRaEoyZ1BaV3ZJTms4OWVXRVZXeGZKcHpPNlFhLXN1bmtYRDc2MVZIaVYyWFJrdnFoazhwTTVqb1VuZXB3?oc=5\" target=\"_blank\">Iran says it's behind a drone attack on air base in Kuwait used by US forces, and other Mideast news</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MySA</font>",
+      "tags": [
+        "iran-proxy",
+        "drone"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWWpGRXBybEJVcHN1Y0NGREl2N2l0RFNoX3ZKN00zVlp0N3hTYUtleWVZVi1SVXB3Nk9hTnpHYUlLd1lmVWQ2QUhwYmh2N0E0ZFBmcFl3eG85YXFWUjJEMmFVTDEzaXdRaEoyZ1BaV3ZJTms4OWVXRVZXeGZKcHpPNlFhLXN1bmtYRDc2MVZIaVYyWFJrdnFoazhwTTVqb1VuZXB3?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-15T02:08:15.056Z"
+    },
     {
       "id": "rss_345fa932af9714b1",
       "timestamp": 1797288874000,
@@ -10926,27 +10950,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-08T13:44:20.236Z"
-    },
-    {
-      "id": "rss_b10dc401cdc5d3ae",
-      "timestamp": 1794140201000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Saudi Aramco Tower Damaged as Yemen’s Houthis Attack Riyadh - The New York Times",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPNnVZQXBkYXFpSEd2Mk9LUnNxNTRRaVFWaVREQ1NxeXI0enROaGVMX1RKc041WWtaLU9hYjVQSGxLZHlyNUItaWxSRVB3a3lkMWZ5eDFuM3RhYTgzSy03cmVTZGZ2QlB6NTNNTERfRG01Uk1aV0pJUFMzd1BmSURQWnhfcFlNRUxVbjJNbXV2MA?oc=5\" target=\"_blank\">Saudi Aramco Tower Damaged as Yemen’s Houthis Attack Riyadh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNnVZQXBkYXFpSEd2Mk9LUnNxNTRRaVFWaVREQ1NxeXI0enROaGVMX1RKc041WWtaLU9hYjVQSGxLZHlyNUItaWxSRVB3a3lkMWZ5eDFuM3RhYTgzSy03cmVTZGZ2QlB6NTNNTERfRG01Uk1aV0pJUFMzd1BmSURQWnhfcFlNRUxVbjJNbXV2MA?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-08T13:44:20.235Z"
     }
   ]
 }
