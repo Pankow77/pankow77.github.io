@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-15T10:34:53.079Z",
+  "last_fetch": "2026-12-15T11:05:38.021Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_f79e45b61510c933",
+      "timestamp": 1797332035000,
+      "source": "OSINT",
+      "actor": "other",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Pirate attack in Gulf of Aden sees bulker crew retreat to citadel - TradeWinds News",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPUXF1Wm9FRDFjZ1hnVEJSLXdEVjFTVE1zcXRPdWV0ZFB1ZVUxeTVGUUZEc0M2NUloa1RrY2pvcW9BbG1jdWZqcndzMWp6NGE1d1lUZldfS2U1S2w5R3dfQzNRWlRETk1jZGNRbFk3MEtUajgyWURfaDBmdDJRS2pZbHowaGJFOTdxWWZ2WV96UW5HcHR6T0RLdFlSR1A4NUhHaWtpbGhFX0FFc2tqRWdCQVNnMUFaLW8?oc=5\" target=\"_blank\">Pirate attack in Gulf of Aden sees bulker crew retreat to citadel</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradeWinds News</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUXF1Wm9FRDFjZ1hnVEJSLXdEVjFTVE1zcXRPdWV0ZFB1ZVUxeTVGUUZEc0M2NUloa1RrY2pvcW9BbG1jdWZqcndzMWp6NGE1d1lUZldfS2U1S2w5R3dfQzNRWlRETk1jZGNRbFk3MEtUajgyWURfaDBmdDJRS2pZbHowaGJFOTdxWWZ2WV96UW5HcHR6T0RLdFlSR1A4NUhHaWtpbGhFX0FFc2tqRWdCQVNnMUFaLW8?oc=5",
+      "feed_id": "gn-shipping-redsea",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-15T11:05:38.016Z"
+    },
     {
       "id": "rss_f7351b6d991f0e36",
       "timestamp": 1797324345000,
@@ -10941,27 +10962,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-08T22:37:48.190Z"
-    },
-    {
-      "id": "rss_c98332511d7fec6d",
-      "timestamp": 1794155161000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Three Arab nations join Africa’s strongest military in condemning latest Houthi attacks on Saudi Arabia’s $1.7 trillion oil giant, Aramco - Business Insider Africa",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcUw5ZndPdHd0R21Cb2UzMk0wU0RUdVJsTkpJMlU0Wkt2V2VVY3lwWHJ0YUVkT2NZUVZxdWFfc1FuSEJQMk5qa0pJeExFNXJKZmViY3htdm9sOWJiRWxrWUc2WjFvakhMeVRtU1RaYVA4REtsWEEtclN5bVp1aFlOdVVPaFBvR0pGSm80azRfTTNZbGo0VzJEdU1Nd29xVEhDQ2c4MGpxTTFROVdyNXdHUWxjdzYwN0xNMHE1V1hLdTloNzhzQms4YlNEYkp3TXRf?oc=5\" target=\"_blank\">Three Arab nations join Africa’s strongest military in condemning latest Houthi attacks on Saudi Arabia’s $1.7 trillion oil giant, Aramco</a>&nbsp;",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcUw5ZndPdHd0R21Cb2UzMk0wU0RUdVJsTkpJMlU0Wkt2V2VVY3lwWHJ0YUVkT2NZUVZxdWFfc1FuSEJQMk5qa0pJeExFNXJKZmViY3htdm9sOWJiRWxrWUc2WjFvakhMeVRtU1RaYVA4REtsWEEtclN5bVp1aFlOdVVPaFBvR0pGSm80azRfTTNZbGo0VzJEdU1Nd29xVEhDQ2c4MGpxTTFROVdyNXdHUWxjdzYwN0xNMHE1V1hLdTloNzhzQms4YlNEYkp3TXRf?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-08T18:37:13.808Z"
     }
   ]
 }
