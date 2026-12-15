@@ -1,8 +1,31 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-15T13:05:53.503Z",
+  "last_fetch": "2026-12-15T13:35:13.811Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_a2d50a1eb648b2ca",
+      "timestamp": 1797339856000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "defensive",
+      "intensity": 2,
+      "text_summary": "Saudi Arabia says it intercepted Houthi missile - The Jerusalem Post",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE42SW1CVE5VcFZYSkVpNDFscnhQT1hKTjdfbDl6OWdzaUlpZWRvdk13ZUF0cC1abmlzaXBVbGcwQUFKWXhLYVFFVUdtUy1XZWVpRWlfMEdVQkVIdjdO?oc=5\" target=\"_blank\">Saudi Arabia says it intercepted Houthi missile</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Jerusalem Post</font>",
+      "tags": [
+        "missile"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42SW1CVE5VcFZYSkVpNDFscnhQT1hKTjdfbDl6OWdzaUlpZWRvdk13ZUF0cC1abmlzaXBVbGcwQUFKWXhLYVFFVUdtUy1XZWVpRWlfMEdVQkVIdjdO?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-15T13:35:12.609Z"
+    },
     {
       "id": "rss_f79e45b61510c933",
       "timestamp": 1797332035000,
@@ -10944,27 +10967,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-08T18:37:13.808Z"
-    },
-    {
-      "id": "rss_e49e02ba75ef4673",
-      "timestamp": 1794158142000,
-      "source": "OSINT",
-      "actor": "other",
-      "action_type": "strike",
-      "intensity": 2,
-      "text_summary": "Saudi Aramco Tower Targeted in Rare Strike on Riyadh Finance Hub - Bloomberg",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOLUpUaXJBZU5CYXNqcDJjZkEtUlc5MWZRcVlsWmFWaWhDcHRJMTNLM05iV25SMEtHTGZyTTZHN3NlaGlGY1dwUFUxQmxXcFNxdmt5R3J1MVJGbmdjblFVMmR0UldtU2M3b0htSGE0YmNBSnNpd1JtVnJHTWlMMnRycHdYUFR1WGN5ck1rdjM0ZmtjNEstR1ZjZjh5X1d2M3g4RUY0bXVoR1VOOUNuWllTVm9qVzJuQQ?oc=5\" target=\"_blank\">Saudi Aramco Tower Targeted in Rare Strike on Riyadh Finance Hub</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLUpUaXJBZU5CYXNqcDJjZkEtUlc5MWZRcVlsWmFWaWhDcHRJMTNLM05iV25SMEtHTGZyTTZHN3NlaGlGY1dwUFUxQmxXcFNxdmt5R3J1MVJGbmdjblFVMmR0UldtU2M3b0htSGE0YmNBSnNpd1JtVnJHTWlMMnRycHdYUFR1WGN5ck1rdjM0ZmtjNEstR1ZjZjh5X1d2M3g4RUY0bXVoR1VOOUNuWllTVm9qVzJuQQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-08T22:37:48.189Z"
     }
   ]
 }
