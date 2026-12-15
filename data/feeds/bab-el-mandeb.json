@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-15T17:04:12.820Z",
+  "last_fetch": "2026-12-15T17:33:24.760Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_1b6b7ae910894a1f",
+      "timestamp": 1797348825000,
+      "source": "OSINT",
+      "actor": "other",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Pirate attack in Gulf of Aden sees bulker crew retreat to citadel - TradeWinds News",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPMFFia3cya2IwOFdBR1ZsekVUdC00X2JFTF93dldOQWVqbmdPZGdLa1pFdlJHUG1rcEwwOTk3bXZraVlJQzFib3NvSDJCempNSklHOVlZN1k3TlRYT25wSWNnV1lNZGgtejk4cnRUdkNDbElEUmFHdy1ZLXJldFlsN3h3UFdMUE5SQWZWenI1bW8ybnZqdTdyVVA0bGxEXzVkMFF3ZW1vSlc3WXlCRUZTS1k1RQ?oc=5\" target=\"_blank\">Pirate attack in Gulf of Aden sees bulker crew retreat to citadel</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradeWinds News</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMFFia3cya2IwOFdBR1ZsekVUdC00X2JFTF93dldOQWVqbmdPZGdLa1pFdlJHUG1rcEwwOTk3bXZraVlJQzFib3NvSDJCempNSklHOVlZN1k3TlRYT25wSWNnV1lNZGgtejk4cnRUdkNDbElEUmFHdy1ZLXJldFlsN3h3UFdMUE5SQWZWenI1bW8ybnZqdTdyVVA0bGxEXzVkMFF3ZW1vSlc3WXlCRUZTS1k1RQ?oc=5",
+      "feed_id": "gn-shipping-redsea",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-15T17:33:24.756Z"
+    },
     {
       "id": "rss_a2d50a1eb648b2ca",
       "timestamp": 1797339856000,
@@ -10949,29 +10970,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-08T22:37:48.190Z"
-    },
-    {
-      "id": "rss_08928c5221397a40",
-      "timestamp": 1794164015000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 2,
-      "text_summary": "Saudis destroy Houthi missile launch platform - The Jerusalem Post",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhTm1xOGdRVlFkT3d2aW9fUXNDN1FfSERBX210VjVaRVJjVV94bTB6cU52SnI3MGZxbmN1UFpvRHNYUzV1cUdHZkltaEJQd0RBbTBSRUlGSUU5ei1X?oc=5\" target=\"_blank\">Saudis destroy Houthi missile launch platform</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Jerusalem Post</font>",
-      "tags": [
-        "missile"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhTm1xOGdRVlFkT3d2aW9fUXNDN1FfSERBX210VjVaRVJjVV94bTB6cU52SnI3MGZxbmN1UFpvRHNYUzV1cUdHZkltaEJQd0RBbTBSRUlGSUU5ei1X?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-09T02:19:12.432Z"
     }
   ]
 }
