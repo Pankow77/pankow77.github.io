@@ -1,8 +1,32 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-14T23:33:15.625Z",
+  "last_fetch": "2026-12-15T00:16:18.384Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_345fa932af9714b1",
+      "timestamp": 1797288874000,
+      "source": "OSINT",
+      "actor": "centcom",
+      "action_type": "strike",
+      "intensity": 3,
+      "text_summary": "Iran says it’s behind a drone attack on air base in Kuwait used by US forces, and other Mideast news - WKBN.com",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWTlya1dYVVEtTHZyaGtUSHM2R3B0b0JjcXgxWTJYNjl6U1pQQlVRdENpU2loclU1bmRKQ0pQc3FjQ1IwZzZBejFkamNjanhIbDI2LTAyZzdJaWFlMk0tdUdIWUVLQmJNbG1oaVk3NFpqWTdOOFNuOTdIa2Mzb0ZWNDdZZThkYjFFX29FbzJIdDdmNVNtUnNQcVRlYThLZGVGRzJ6YW1oa3RGOEwzRFAtdE94elh2UTZGV1RQUG9pZGw2QUlVbDRQbXpBWXg1Mjc1VGFFVDNn0gHbAUFVX3lxTE9acVl2Q3E0c0dvYkRKWmxtZlRRZTFKSVcxbDcwM3Z5ajVFNW13MGFSa2NwVUcyaldTeW1LczJSNkdOLWVwc2ZrOFd5LXZ3ZmR2UmNYcHZDRElCdFhWT1hCeDlyR29LUEtaaUhvdnJoQjZtVlU3WF",
+      "tags": [
+        "iran-proxy",
+        "drone"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWTlya1dYVVEtTHZyaGtUSHM2R3B0b0JjcXgxWTJYNjl6U1pQQlVRdENpU2loclU1bmRKQ0pQc3FjQ1IwZzZBejFkamNjanhIbDI2LTAyZzdJaWFlMk0tdUdIWUVLQmJNbG1oaVk3NFpqWTdOOFNuOTdIa2Mzb0ZWNDdZZThkYjFFX29FbzJIdDdmNVNtUnNQcVRlYThLZGVGRzJ6YW1oa3RGOEwzRFAtdE94elh2UTZGV1RQUG9pZGw2QUlVbDRQbXpBWXg1Mjc1VGFFVDNn0gHbAUFVX3lxTE9acVl2Q3E0c0dvYkRKWmxtZlRRZTFKSVcxbDcwM3Z5ajVFNW13MGFSa2NwVUcyaldTeW1LczJSNkdOLWVwc2ZrOFd5LXZ3ZmR2UmNYcHZDRElCdFhWT1hCeDlyR29LUEtaaUhvdnJoQjZtVlU3WFFBcmlfcHhIOE9ZUnllLU9pc1UtVkQySGdkTVNSZzM4dDBLd0NnZUlRWVo5WkZsdklOVkg1bjJKSG5EbGxxT2RKTWRiX3kyZEQzZnN2OG91cFlyNXpyMzNOZE9sVV9RamFic0RKTQ?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-15T00:16:17.399Z"
+    },
     {
       "id": "rss_8de40a99c5436a05",
       "timestamp": 1797280225000,
@@ -10923,27 +10947,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-08T13:44:20.235Z"
-    },
-    {
-      "id": "rss_b70d986a0cdc2c25",
-      "timestamp": 1794138219000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Aramco Tower in Riyadh KAFD Damaged After Houthi Attack - https://houseofsaud.com/",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwQ0toOTlZUVQ2YWgxd0dNQkwwaWFNU2lPSlRlc0NjV1VTcjk2NUM1UmZ6Y2s3YTV6bUdnZHc2dERsSWw4ZFVaWnIza2p1ci1ZdmVpRV9kZ2RlUGN3TFdJQ0VoVFI?oc=5\" target=\"_blank\">Aramco Tower in Riyadh KAFD Damaged After Houthi Attack</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://houseofsaud.com/</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwQ0toOTlZUVQ2YWgxd0dNQkwwaWFNU2lPSlRlc0NjV1VTcjk2NUM1UmZ6Y2s3YTV6bUdnZHc2dERsSWw4ZFVaWnIza2p1ci1ZdmVpRV9kZ2RlUGN3TFdJQ0VoVFI?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-08T13:44:20.236Z"
     }
   ]
 }
