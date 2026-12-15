@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-15T11:05:38.021Z",
+  "last_fetch": "2026-12-15T11:34:09.636Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -187,6 +187,30 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-15T02:08:15.056Z"
+    },
+    {
+      "id": "rss_1110ebafabac83a1",
+      "timestamp": 1797290494000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Blast And Smoke Reported Near Riyadh Tower As Coalition Says It Thwarted Houthi Drone Attack: 12 outlets compared - NewsCord",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxOaXpSSVlxc09JTHI3a0t2bnNyOTFFbXFoUmJnTzVxWTB3ZmMzUmtSbE9JS1RhMmp2Znpqcm5yN3NoaThXa056bzhxZllkT092bi1jbWdWN3ZmR2ptYXVfVm9kXzZra0pEcGk5LXh6Q0xqeTJwbW92T204THFleXBBVWQtOW80dUFmM2RCdFM2eEVBVUFiTk5aT2tXaFNKdUlwc2hfRldfT01NZzhDNGpTX2FGYlJHVkhPb2dJTmw0VEh2b1h3MUdtZTNQZ3U0THktUHdQb3poWWtEZFJ6Mmpkakd5aU1CeDJX?oc=5\" target=\"_blank\">Blast And Smoke Reported Near Riyadh Tower As Coalition Says It Thwarted Houthi Drone Attack: 12 outlets compared</",
+      "tags": [
+        "drone",
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOaXpSSVlxc09JTHI3a0t2bnNyOTFFbXFoUmJnTzVxWTB3ZmMzUmtSbE9JS1RhMmp2Znpqcm5yN3NoaThXa056bzhxZllkT092bi1jbWdWN3ZmR2ptYXVfVm9kXzZra0pEcGk5LXh6Q0xqeTJwbW92T204THFleXBBVWQtOW80dUFmM2RCdFM2eEVBVUFiTk5aT2tXaFNKdUlwc2hfRldfT01NZzhDNGpTX2FGYlJHVkhPb2dJTmw0VEh2b1h3MUdtZTNQZ3U0THktUHdQb3poWWtEZFJ6Mmpkakd5aU1CeDJX?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-15T11:34:08.340Z"
     },
     {
       "id": "rss_345fa932af9714b1",
@@ -10941,27 +10965,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-08T22:37:48.189Z"
-    },
-    {
-      "id": "rss_05012e9a77c008e5",
-      "timestamp": 1794157201000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Africa’s most powerful military joins Bahrain, Kuwait and Syria in fierce backlash over Houthi attacks on Saudi Arabia’s $1.7 trillion oil giant, Aramco - Business Insider Africa",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxORTZJY2VTeGl1Tkd5SkwzbV9PVjRnWXp6TXNqTGJtNFJCOUtSSzNkazBzQ3MxMHotM29TS1BOcHJnMThnbnEzR2lOSlZRcmtRU2ZhM2hCS05PYThfR2lkcmVfcEZNNE9YNUJ0clhSQkRNRks5dExnYVdNNU5YWGRLU3RaWXliT2ZJRENzODlPaUFhNUpQZ01tZ01lTmRzQnk3RnB4RHFyNDhlQnFmZTVQSGUtRkg0RExteEZSYlJnZjk3NFRGOFBCX2ZLdUdRYl83OHRkYW1YTHJ1UQ?oc=5\" target=\"_blank\">Africa’s most powerful military joins Bahrain, Kuwait and Syria in fierce backlash over Houthi attacks on Saudi Arabia’s $1.7 trillio",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORTZJY2VTeGl1Tkd5SkwzbV9PVjRnWXp6TXNqTGJtNFJCOUtSSzNkazBzQ3MxMHotM29TS1BOcHJnMThnbnEzR2lOSlZRcmtRU2ZhM2hCS05PYThfR2lkcmVfcEZNNE9YNUJ0clhSQkRNRks5dExnYVdNNU5YWGRLU3RaWXliT2ZJRENzODlPaUFhNUpQZ01tZ01lTmRzQnk3RnB4RHFyNDhlQnFmZTVQSGUtRkg0RExteEZSYlJnZjk3NFRGOFBCX2ZLdUdRYl83OHRkYW1YTHJ1UQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-08T22:37:48.190Z"
     }
   ]
 }
