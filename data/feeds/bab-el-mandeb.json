@@ -1,8 +1,31 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-16T18:32:45.718Z",
+  "last_fetch": "2026-12-16T19:03:56.770Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_cccf6ef1d5a2e47b",
+      "timestamp": 1797447425000,
+      "source": "OSINT",
+      "actor": "other",
+      "action_type": "statement",
+      "intensity": 4,
+      "text_summary": "Saudi-linked tanker sunk in Gulf of Aden attack, four crew missing - Lloyd's List",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNRmJvcWpxcGVMU0dhcE9kVEhfMEF2bXczVGVKcmg3dDZ0WTg2WUpTVUtXZTFEY0RMV0xidkFhdE5iSWcxYUF0c2pfd1VacEVrY2t4X29fZTFwRzVSaWlZdmRtNHlUNmtpVmV4YVh6VUhrQ2wybzQ4Y2RpSDcwaG9ZNlNkb2ZZZEg1Zk15aEd6T3NtWWRGLUctSzJfdS03WjlrM0tF?oc=5\" target=\"_blank\">Saudi-linked tanker sunk in Gulf of Aden attack, four crew missing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Lloyd's List</font>",
+      "tags": [
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRmJvcWpxcGVMU0dhcE9kVEhfMEF2bXczVGVKcmg3dDZ0WTg2WUpTVUtXZTFEY0RMV0xidkFhdE5iSWcxYUF0c2pfd1VacEVrY2t4X29fZTFwRzVSaWlZdmRtNHlUNmtpVmV4YVh6VUhrQ2wybzQ4Y2RpSDcwaG9ZNlNkb2ZZZEg1Zk15aEd6T3NtWWRGLUctSzJfdS03WjlrM0tF?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-16T19:03:55.087Z"
+    },
     {
       "id": "rss_544ec43f54e5d4cc",
       "timestamp": 1797442151000,
@@ -10943,29 +10966,6 @@
         "geo"
       ],
       "article_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQazBZMEg3S2FjQk9seDBFMFdOSUhLNjkzZHFSOTJldzNVbUVieHVJekRZR1l5WXRsejR5eVhIZGNTTmJnWk8tSjd1ZXcycFJTZ1RrRjBKSUwwTjRQQ1lyUG9HU05lWXB4NEgybll4V0RXSGgxVVdHdFFwaXR2TmltQ19tcmxKUGtTNlFWaF9ScU1iOFZNd3o4X0pWSXhobWJBNFZHS3UwNFlRQQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-09T10:01:10.092Z"
-    },
-    {
-      "id": "rss_cb847db7e11af5c0",
-      "timestamp": 1794210010000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Saudi-Led Coalition Says It Destroyed Houthi Launch Platform in Sanaa - https://houseofsaud.com/",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTFBaNWNLVG1paUc2aUhCaVRGM1NSSnZCbnpPVm50ZWlON0JRNU1QWWZ2UDliYks4a2ZTMlB2UVR1ZzU4UkE2emVlNzhYMHJFRDh2Q2FWLVFPREw2eXFxWl9pNXdkbDVvV1lPVFlHZzRhb0Z2b0dIRDV1SXRBUnY?oc=5\" target=\"_blank\">Saudi-Led Coalition Says It Destroyed Houthi Launch Platform in Sanaa</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://houseofsaud.com/</font>",
-      "tags": [
-        "coalition"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBaNWNLVG1paUc2aUhCaVRGM1NSSnZCbnpPVm50ZWlON0JRNU1QWWZ2UDliYks4a2ZTMlB2UVR1ZzU4UkE2emVlNzhYMHJFRDh2Q2FWLVFPREw2eXFxWl9pNXdkbDVvV1lPVFlHZzRhb0Z2b0dIRDV1SXRBUnY?oc=5",
       "feed_id": "gn-redsea-houthi",
       "origin": "rss",
       "confidence": 0.3,
