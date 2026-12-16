@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-16T21:04:52.608Z",
+  "last_fetch": "2026-12-16T21:32:23.446Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -94,6 +94,27 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-16T19:03:55.087Z"
+    },
+    {
+      "id": "rss_7909279824789c72",
+      "timestamp": 1797442620000,
+      "source": "Reuters",
+      "actor": "other",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "NEWSLETTER: The Gulf, turned upside down in 2026 - Reuters",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNb25PckVSaFJmd05OQjdobW0yN3Z5MjRjZmJ6MFFwY05IQmZMOXRyTEt1NVBHOUlXTEIybjRuV0t3QmJUQmhWa0RGT1RCMHlRa21tRklMQmtYOGVKWXhLYlVFT1A5blVzSXM1c0ptNGlZTnN1aVR5VWFsVXhpMGh1UGZsNDg2T2JWcmc?oc=5\" target=\"_blank\">NEWSLETTER: The Gulf, turned upside down in 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNb25PckVSaFJmd05OQjdobW0yN3Z5MjRjZmJ6MFFwY05IQmZMOXRyTEt1NVBHOUlXTEIybjRuV0t3QmJUQmhWa0RGT1RCMHlRa21tRklMQmtYOGVKWXhLYlVFT1A5blVzSXM1c0ptNGlZTnN1aVR5VWFsVXhpMGh1UGZsNDg2T2JWcmc?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.51,
+      "source_weight": 0.85,
+      "fetched_at": "2026-12-16T21:32:21.995Z"
     },
     {
       "id": "rss_544ec43f54e5d4cc",
@@ -10956,27 +10977,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-09T20:54:43.550Z"
-    },
-    {
-      "id": "rss_dd83e3ba0866a34d",
-      "timestamp": 1794222973000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Houthi attack disrupts business in Riyadh financial district - Arabian Gulf Business Insight | AGBI",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOZUplb2U5RE1ZSkZ1bURLYS1jeGRsdlFDWW40cTJtd0Z0ZDk2ZkVVUWoxN0NUMVNWTWZXdzFXejIta3dBYWl3U214dUxDNGx1a0JOeEFqOWZTNFRyNkR0VnBteXJZeklNV3l1MzNKNVJ1dlNxRFNIR2NsR0tMcHhINnY3bjRSRXhnMldxVXlNZTFlOUx3dmpyNDBRbURyb0k?oc=5\" target=\"_blank\">Houthi attack disrupts business in Riyadh financial district</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Arabian Gulf Business Insight | AGBI</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZUplb2U5RE1ZSkZ1bURLYS1jeGRsdlFDWW40cTJtd0Z0ZDk2ZkVVUWoxN0NUMVNWTWZXdzFXejIta3dBYWl3U214dUxDNGx1a0JOeEFqOWZTNFRyNkR0VnBteXJZeklNV3l1MzNKNVJ1dlNxRFNIR2NsR0tMcHhINnY3bjRSRXhnMldxVXlNZTFlOUx3dmpyNDBRbURyb0k?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-09T20:54:43.549Z"
     }
   ]
 }
