@@ -1,8 +1,31 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-16T16:04:21.044Z",
+  "last_fetch": "2026-12-16T16:32:56.566Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_0246d4e0a2cc5b75",
+      "timestamp": 1797438416000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Houthi attacks on Riyadh expand as Saudi oil infrastructure and Gulf shipping routes come under pressure - Latin Times",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNc3FpRnpMMW8zM3pWb01uQ1NpR1N4TFBoTVdQc1hCRGRWMFlKckxPaTJzRnF6ZlJkQTF4UzMwSFFwWE1vcmtmWnRtNW9DQlZ5Y21kRFV6MXd6LUxzQmVIUTQzNWJhWmNJaks2UG44UWFRSF9mbTZBRFlLeHdGbUtHLUFyNTh5eURvRUE?oc=5\" target=\"_blank\">Houthi attacks on Riyadh expand as Saudi oil infrastructure and Gulf shipping routes come under pressure</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Latin Times</font>",
+      "tags": [
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNc3FpRnpMMW8zM3pWb01uQ1NpR1N4TFBoTVdQc1hCRGRWMFlKckxPaTJzRnF6ZlJkQTF4UzMwSFFwWE1vcmtmWnRtNW9DQlZ5Y21kRFV6MXd6LUxzQmVIUTQzNWJhWmNJaks2UG44UWFRSF9mbTZBRFlLeHdGbUtHLUFyNTh5eURvRUE?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-16T16:32:55.189Z"
+    },
     {
       "id": "rss_9f8a4dfeb38fb5e6",
       "timestamp": 1797423300000,
@@ -10946,30 +10969,6 @@
       "confidence": 0.51,
       "source_weight": 0.85,
       "fetched_at": "2026-11-09T20:54:43.548Z"
-    },
-    {
-      "id": "rss_6b90efffc91419b9",
-      "timestamp": 1794207533000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "defensive",
-      "intensity": 2,
-      "text_summary": "Saudi coalition intercepts Houthi missiles over Riyadh - Yeni Şafak English",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNXzRBenJKNV81OFVZdlFTTGhCTkpDM0VQMlFHUTd0cDF4MXlTZEkxTkZYUjhmUWxTUHppcFhnQjRwcGpFX0JiRUl3c2JyTm9sVjVGcGhVOC1rVlFyOWtYUF9PeDdSSWQ2bHEtRzFIeHRfU2ZpUTJma1duX2ZlNVJyMW9zTjFhc1NwWmFYczJXRHJUQVZnS19TZQ?oc=5\" target=\"_blank\">Saudi coalition intercepts Houthi missiles over Riyadh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yeni Şafak English</font>",
-      "tags": [
-        "missile",
-        "coalition"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNXzRBenJKNV81OFVZdlFTTGhCTkpDM0VQMlFHUTd0cDF4MXlTZEkxTkZYUjhmUWxTUHppcFhnQjRwcGpFX0JiRUl3c2JyTm9sVjVGcGhVOC1rVlFyOWtYUF9PeDdSSWQ2bHEtRzFIeHRfU2ZpUTJma1duX2ZlNVJyMW9zTjFhc1NwWmFYczJXRHJUQVZnS19TZQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-09T20:54:43.550Z"
     }
   ]
 }
