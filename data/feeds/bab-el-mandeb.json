@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-15T23:33:25.477Z",
+  "last_fetch": "2026-12-16T00:15:18.686Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -44,6 +44,27 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-15T20:34:56.956Z"
+    },
+    {
+      "id": "rss_5b75ae4647614f8b",
+      "timestamp": 1797356122000,
+      "source": "OSINT",
+      "actor": "other",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Bulk Carrier Crew Takes Refuge in Citadel After Attack in Gulf of Aden - Data Portuaria",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTGQ4MmhYazN6Sl9vXzJxdGZ0R1cyNTZ6ektodHFCT2lvZmlkMGozd3p0TFRSU2l1VnRPWDBnZUpEMm1SajhZS1htek1mSHpNOVN1QmhxNXQ5TllUaUZaMFNEbW5LQzFCYWdxYmZ4ZmhfWUIwLVJORjBKQmtFd2tPUmZ4OS1PeUJmU1RYN2VvaWVPRllBU3AtckU4NFBXZGd1Z1dCbjdwcjV3d2xSZ1lUcWZwSWhKSWtN?oc=5\" target=\"_blank\">Bulk Carrier Crew Takes Refuge in Citadel After Attack in Gulf of Aden</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Data Portuaria</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTGQ4MmhYazN6Sl9vXzJxdGZ0R1cyNTZ6ektodHFCT2lvZmlkMGozd3p0TFRSU2l1VnRPWDBnZUpEMm1SajhZS1htek1mSHpNOVN1QmhxNXQ5TllUaUZaMFNEbW5LQzFCYWdxYmZ4ZmhfWUIwLVJORjBKQmtFd2tPUmZ4OS1PeUJmU1RYN2VvaWVPRllBU3AtckU4NFBXZGd1Z1dCbjdwcjV3d2xSZ1lUcWZwSWhKSWtN?oc=5",
+      "feed_id": "gn-shipping-redsea",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-16T00:15:18.681Z"
     },
     {
       "id": "rss_1b6b7ae910894a1f",
@@ -10945,27 +10966,6 @@
       "origin": "rss",
       "confidence": 0.3,
       "source_weight": 0.5,
-      "fetched_at": "2026-11-08T22:37:48.189Z"
-    },
-    {
-      "id": "rss_8d8d5e7367802525",
-      "timestamp": 1794172950000,
-      "source": "Reuters",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Houthi attack damages Aramco building in Riyadh’s financial district By Reuters - Investing.com",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOHdyVVE1M0VmQ0g4MVNtVzBydzdmaVVRbjA2czlVM2hHcmd2RTZWQ2s4SlhwUXhnVTRjVjlmVVFCTlUwNUR4VzhPaFVQRWt2UlBBWUUzLVFnTXNPdW54OVF3UUJvakFHRGIwNE1tbV84Y1F2VzBURkw2WUlsTGQ0X3FIc3QyZUFGTUhQZm82NEIxNWc3d2pJUVN3OFpJRFlwMnl1Y0QzajBkZ1BuYkJUcHVKMXE5LXlzUEtIMDltSlBBLVFMN3NNNkowaWVNdmt3UTlKd2k4NGhZdDlDY2p4YnZuaXc?oc=5\" target=\"_blank\">Houthi attack damages Aramco building in Riyadh’s financial district By Reuters</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Inv",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOHdyVVE1M0VmQ0g4MVNtVzBydzdmaVVRbjA2czlVM2hHcmd2RTZWQ2s4SlhwUXhnVTRjVjlmVVFCTlUwNUR4VzhPaFVQRWt2UlBBWUUzLVFnTXNPdW54OVF3UUJvakFHRGIwNE1tbV84Y1F2VzBURkw2WUlsTGQ0X3FIc3QyZUFGTUhQZm82NEIxNWc3d2pJUVN3OFpJRFlwMnl1Y0QzajBkZ1BuYkJUcHVKMXE5LXlzUEtIMDltSlBBLVFMN3NNNkowaWVNdmt3UTlKd2k4NGhZdDlDY2p4YnZuaXc?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.51,
-      "source_weight": 0.85,
       "fetched_at": "2026-11-08T22:37:48.189Z"
     }
   ]
