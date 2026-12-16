@@ -1,8 +1,31 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-16T14:05:09.437Z",
+  "last_fetch": "2026-12-16T14:32:38.010Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_9f8a4dfeb38fb5e6",
+      "timestamp": 1797423300000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Houthi missile attack targets Riyadh - The Business Standard",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxNSzIyOW16WEVYNnkxVmRQdGp0RnZ3SG54MUtpUDNwQzQ4d2xjX2djWG8yVUI4MnFodENTS05XRElKYUVDS1Y0ZzU2dkFnQ3BiMm5tT0RiZ3hqVkM0T3NyMnpiSXlzUUFBWjY5UHYtQV9tZkN0N3FSbVBIR0ZpdWNXMA?oc=5\" target=\"_blank\">Houthi missile attack targets Riyadh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Business Standard</font>",
+      "tags": [
+        "missile"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSzIyOW16WEVYNnkxVmRQdGp0RnZ3SG54MUtpUDNwQzQ4d2xjX2djWG8yVUI4MnFodENTS05XRElKYUVDS1Y0ZzU2dkFnQ3BiMm5tT0RiZ3hqVkM0T3NyMnpiSXlzUUFBWjY5UHYtQV9tZkN0N3FSbVBIR0ZpdWNXMA?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-16T14:32:36.582Z"
+    },
     {
       "id": "rss_a2cfb604c045101a",
       "timestamp": 1797414508000,
@@ -10947,27 +10970,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-09T20:54:43.550Z"
-    },
-    {
-      "id": "rss_6e8abbfe9f5b9af8",
-      "timestamp": 1794204947000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Iconic Saudi High-Rise 'Blown' in Brutal Houthi Attack | Firstpost Live - Firstpost",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVm1ZTjVPenJZTHJwcFhFSnozLWtVWklwaVhPUDFRQ3MwaVlQeDFfVUVRZ2xDRm95elpWRlZWY0hkZ1VMa1hmb0dBU2d2YjFxMXdiRnIyS2Nfd2VSSy1uWlJRc0JzWVA2Mm8yQ0pERG1PMEluWmdRS2t4MVJWWVcxSWFmX0tNakI0NVdMbnN4MWc2OHU5U0JJNU1xR014T0lTS3BvQTJSdk5QM25KT09tWjNFc0hxUTlsVTNwUi1HNTUzN3JjRFJaU2RFMlZib3d3WWVLczRB?oc=5\" target=\"_blank\">Iconic Saudi High-Rise 'Blown' in Brutal Houthi Attack | Firstpost Live</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Firstpost</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVm1ZTjVPenJZTHJwcFhFSnozLWtVWklwaVhPUDFRQ3MwaVlQeDFfVUVRZ2xDRm95elpWRlZWY0hkZ1VMa1hmb0dBU2d2YjFxMXdiRnIyS2Nfd2VSSy1uWlJRc0JzWVA2Mm8yQ0pERG1PMEluWmdRS2t4MVJWWVcxSWFmX0tNakI0NVdMbnN4MWc2OHU5U0JJNU1xR014T0lTS3BvQTJSdk5QM25KT09tWjNFc0hxUTlsVTNwUi1HNTUzN3JjRFJaU2RFMlZib3d3WWVLczRB?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-09T10:01:10.092Z"
     }
   ]
 }
