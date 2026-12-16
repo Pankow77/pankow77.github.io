@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-16T01:33:56.033Z",
+  "last_fetch": "2026-12-16T02:06:16.912Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -862,6 +862,27 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-13T11:24:25.618Z"
+    },
+    {
+      "id": "rss_2b03c8e1e30c9794",
+      "timestamp": 1797121740000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 4,
+      "text_summary": "Houthi attack injures 21 civilians in Taiz - Breakingthenews.net",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxOVUJRdkhTXzFuLWVlc3RYNF9TSVloamFIRW1mT0dfaGJDc2VGTGZQeWtmMFRBNm5qazdSNlBKck5YYVlDNjA1ZHdFeXdBLU9OVjRkRnJQTVpCT2Y2LVdwS3RBZ0pSUWJpdTRKMUhSSU1pdERjdGRqM3h5MVlLSzNMcDRncng5QVVSNERNQmhYRW8?oc=5\" target=\"_blank\">Houthi attack injures 21 civilians in Taiz</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Breakingthenews.net</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVUJRdkhTXzFuLWVlc3RYNF9TSVloamFIRW1mT0dfaGJDc2VGTGZQeWtmMFRBNm5qazdSNlBKck5YYVlDNjA1ZHdFeXdBLU9OVjRkRnJQTVpCT2Y2LVdwS3RBZ0pSUWJpdTRKMUhSSU1pdERjdGRqM3h5MVlLSzNMcDRncng5QVVSNERNQmhYRW8?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-16T02:06:15.366Z"
     },
     {
       "id": "rss_6a31c4ebc18ba987",
@@ -10941,27 +10962,6 @@
         "geo"
       ],
       "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcFExa2tKc0U4VnBvLU9pUlhiRkhyVjEzc3JZbGxnVFpzRUlrUWpTRjNLcmtZLUxFRm1XVXlvX0FacWEwN2FaT0JaZ2FuYnNHR25lSTFyd2psSVo0OWU4RWs1alZVeTFPWjJYRVV0UzR4c1B4OWtwNXBxNUJUMmc3QXY3U0J6aGpOY003dkRQOVlySmVmNnhZSlNwV0ZDWThvTFJsSV9yRWNnMFhrMk5vTS10SklKMDUzQmc?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-08T22:37:48.189Z"
-    },
-    {
-      "id": "rss_c39385e3681de25a",
-      "timestamp": 1794173856000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 2,
-      "text_summary": "Aramco Tower hit in heart of Saudi capital as Houthis launch fresh strikes - BBC",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3VFhjNFMxVXpNZWhoTnJhcEs4clhMM3BveHNLUkpSUGhubGF5VDdWemd5aTVWLVY1aWNoT1l2Tm5kTWczXzVCTUoyMjJXcGtFdXVzZjgxcHVrYzg?oc=5\" target=\"_blank\">Aramco Tower hit in heart of Saudi capital as Houthis launch fresh strikes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3VFhjNFMxVXpNZWhoTnJhcEs4clhMM3BveHNLUkpSUGhubGF5VDdWemd5aTVWLVY1aWNoT1l2Tm5kTWczXzVCTUoyMjJXcGtFdXVzZjgxcHVrYzg?oc=5",
       "feed_id": "gn-redsea-houthi",
       "origin": "rss",
       "confidence": 0.3,
