@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-16T21:32:23.446Z",
+  "last_fetch": "2026-12-16T22:04:25.981Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_015b49b60e154a72",
+      "timestamp": 1797455934000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "The Houthis Keep Escalating the Conflict With Saudi Arabia. Riyadh Has Come Under Attack Two Days In a Row. - International Business Times",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPWGFjcUwzd2tEcU5HeG5VZmtvYWQ4MHkzaHM3dU5FUWhsb0xuZDFEVU9TWmtDNmZyM3BpLWN5TzkwZ0FzdWl1dGJPX1NtYWlBemRRS2ZrOHpIUlYzTTVLU000YTVlcmFpZlZvRlVhaENSZG83NVBNU2Y3bENpNjJhSk5aMA?oc=5\" target=\"_blank\">The Houthis Keep Escalating the Conflict With Saudi Arabia. Riyadh Has Come Under Attack Two Days In a Row.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">International Business Times</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWGFjcUwzd2tEcU5HeG5VZmtvYWQ4MHkzaHM3dU5FUWhsb0xuZDFEVU9TWmtDNmZyM3BpLWN5TzkwZ0FzdWl1dGJPX1NtYWlBemRRS2ZrOHpIUlYzTTVLU000YTVlcmFpZlZvRlVhaENSZG83NVBNU2Y3bENpNjJhSk5aMA?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-16T22:04:24.561Z"
+    },
     {
       "id": "rss_6fa551fe80efcd3b",
       "timestamp": 1797449662000,
@@ -10956,27 +10977,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-10T03:06:44.035Z"
-    },
-    {
-      "id": "rss_c335a6350b828e5d",
-      "timestamp": 1794236354000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Pakistan condemns attempted Houthi attack on Aramco building in Riyadh - Arab News PK",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOVHVRV0RkbjdNVlFKSW5jbzJ0QVNSMHFqUFhhd0pLOW0yY3U1eWU2b3B0U3Z0ODczOGZFV0pkSHZPTnQxLXJnX01oSDRkZTlOUThITGhNTng5MXN0MFdnQjZvYnZmTl9INFVpNnF2amFlU2llQ3BWd2RLWFpIZnNLS2UwV09wOUhEZUt1WklwOTYyWlhoS09CVGhqOUdrdXVfaFhvUkJvbVVQaFlIbnlEdQ?oc=5\" target=\"_blank\">Pakistan condemns attempted Houthi attack on Aramco building in Riyadh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Arab News PK</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVHVRV0RkbjdNVlFKSW5jbzJ0QVNSMHFqUFhhd0pLOW0yY3U1eWU2b3B0U3Z0ODczOGZFV0pkSHZPTnQxLXJnX01oSDRkZTlOUThITGhNTng5MXN0MFdnQjZvYnZmTl9INFVpNnF2amFlU2llQ3BWd2RLWFpIZnNLS2UwV09wOUhEZUt1WklwOTYyWlhoS09CVGhqOUdrdXVfaFhvUkJvbVVQaFlIbnlEdQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-09T20:54:43.550Z"
     }
   ]
 }
