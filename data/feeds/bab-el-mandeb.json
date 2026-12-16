@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-16T09:32:31.664Z",
+  "last_fetch": "2026-12-16T10:32:46.659Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_a2cfb604c045101a",
+      "timestamp": 1797414508000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Yemen's Houthi media say 13 killed in attack on Bedouin tents - Deccan Herald",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPQS1ySWV0Z0JpOGF5UjJjM3B3UHI2MEduZklFSmszWjh5eVNDY3FHWmRpQVV4SkxYUUs5aWJINzlRQWh2T0NtaGxHV3J0WDl0dnJ2MGh6QjJpTXdUQk9iV0RMWkZBQ3Z4eC1wbmN1bVBjLV9jdlVXaWtiUFFTWk5VcjFTakJfUWcyX1hlOWlsUEVOSjZydEhrNHo4QWNMR1YwVVR5YldDbjBrS2FtcGdOSUtoOA?oc=5\" target=\"_blank\">Yemen's Houthi media say 13 killed in attack on Bedouin tents</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Deccan Herald</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQS1ySWV0Z0JpOGF5UjJjM3B3UHI2MEduZklFSmszWjh5eVNDY3FHWmRpQVV4SkxYUUs5aWJINzlRQWh2T0NtaGxHV3J0WDl0dnJ2MGh6QjJpTXdUQk9iV0RMWkZBQ3Z4eC1wbmN1bVBjLV9jdlVXaWtiUFFTWk5VcjFTakJfUWcyX1hlOWlsUEVOSjZydEhrNHo4QWNMR1YwVVR5YldDbjBrS2FtcGdOSUtoOA?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-16T10:32:45.301Z"
+    },
     {
       "id": "rss_1f77d1ca8c7f4645",
       "timestamp": 1797401057000,
@@ -10947,27 +10968,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-09T10:01:10.091Z"
-    },
-    {
-      "id": "rss_684fef943ef5fe20",
-      "timestamp": 1794184564000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Houthi attack damages Aramco tower in Riyadh - The Express Tribune",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZExEemZjYnZUTjhRWmFRRVU1ZEE1X05BMHg4emtkZkFTMl9CRFRzLVNDRWVuSVFXLUx2ZnpubXloVXcxZy03QUU3bEhjaDlkeXQ2dVBvNEZuWTg4cjlEdXVIcHlDek1LVUszM0stQ3dVdjFEUG5KUjBCNVZDUXBqVUhOY0JfNGZw0gGQAUFVX3lxTE9VeUV4S3NRa3RxNVg3MUFORGJQWWNoRmlhTFlXTlNOekFrOEZzQUNMX0ZNZnd6b1pQOHROSzYwcWw2SHQybmk3RWNrT2ttYUNBNmNCVElHdFFZWU1GQVJnR0twVjJMTjRGbDA5WWcxOW50dDYxWHpOaWpTN0hoRkJReHNOY0tvWDhyaGx4SGllSQ?oc=5\" target=\"_blank\">Houthi attack damages Aramco tower in Riyadh<",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZExEemZjYnZUTjhRWmFRRVU1ZEE1X05BMHg4emtkZkFTMl9CRFRzLVNDRWVuSVFXLUx2ZnpubXloVXcxZy03QUU3bEhjaDlkeXQ2dVBvNEZuWTg4cjlEdXVIcHlDek1LVUszM0stQ3dVdjFEUG5KUjBCNVZDUXBqVUhOY0JfNGZw0gGQAUFVX3lxTE9VeUV4S3NRa3RxNVg3MUFORGJQWWNoRmlhTFlXTlNOekFrOEZzQUNMX0ZNZnd6b1pQOHROSzYwcWw2SHQybmk3RWNrT2ttYUNBNmNCVElHdFFZWU1GQVJnR0twVjJMTjRGbDA5WWcxOW50dDYxWHpOaWpTN0hoRkJReHNOY0tvWDhyaGx4SGllSQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-09T02:19:12.433Z"
     }
   ]
 }
