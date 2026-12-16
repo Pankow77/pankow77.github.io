@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-16T11:04:44.727Z",
+  "last_fetch": "2026-12-16T11:32:38.936Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -23,6 +23,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-16T10:32:45.301Z"
+    },
+    {
+      "id": "rss_ef3d48c2dc61699e",
+      "timestamp": 1797408874000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Saudi-Led Coalition Says It Thwarted a Houthi Attack Towards Riyadh Region - https://houseofsaud.com/",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE96LXIwLUpfMWd4Q3Y4QklHMFpmZE1CV2MzaHFFQng1cFNkRGV0MUF3YjJvNmVVWGZpaXlrOXpEVzB3WkRaVi1MS3FHN2oyUXJ5OGh0aUZQcUJqcklqVms0ejItMUI0cl81cVRRanBLS2RveDg2VDZzd0NnVjJnTk0?oc=5\" target=\"_blank\">Saudi-Led Coalition Says It Thwarted a Houthi Attack Towards Riyadh Region</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://houseofsaud.com/</font>",
+      "tags": [
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96LXIwLUpfMWd4Q3Y4QklHMFpmZE1CV2MzaHFFQng1cFNkRGV0MUF3YjJvNmVVWGZpaXlrOXpEVzB3WkRaVi1MS3FHN2oyUXJ5OGh0aUZQcUJqcklqVms0ejItMUI0cl81cVRRanBLS2RveDg2VDZzd0NnVjJnTk0?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-16T11:32:37.637Z"
     },
     {
       "id": "rss_1f77d1ca8c7f4645",
@@ -10945,29 +10968,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-09T10:01:10.092Z"
-    },
-    {
-      "id": "rss_4637e3007011842a",
-      "timestamp": 1794197530000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Missile Debris Damages Aramco Tower in Riyadh After Houthi Attack - The SOFX Report",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPUWdYN3luWFZoajVXX2s5SDZzMnpRUnBvWHppZWRoc2RLVDVUN1lxS3hmR1ExaEgwZncwX2ZLLXF1S2pTalJTXzF1T1RtdG80cFYwcnZWTHVtZGlld21NbHZicVpEQUVWV3F6QnlmeHY4dFAxSkQwNFVkTGVHT0ZMLVRIcTQ3Y2RfWmtxOGhDbno?oc=5\" target=\"_blank\">Missile Debris Damages Aramco Tower in Riyadh After Houthi Attack</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The SOFX Report</font>",
-      "tags": [
-        "missile"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUWdYN3luWFZoajVXX2s5SDZzMnpRUnBvWHppZWRoc2RLVDVUN1lxS3hmR1ExaEgwZncwX2ZLLXF1S2pTalJTXzF1T1RtdG80cFYwcnZWTHVtZGlld21NbHZicVpEQUVWV3F6QnlmeHY4dFAxSkQwNFVkTGVHT0ZMLVRIcTQ3Y2RfWmtxOGhDbno?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-09T10:01:10.091Z"
     }
   ]
 }
