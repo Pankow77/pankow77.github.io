@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-17T09:05:02.068Z",
+  "last_fetch": "2026-12-17T09:32:43.547Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_785ba06b989cf1d3",
+      "timestamp": 1797499672000,
+      "source": "OSINT",
+      "actor": "other",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "\"Deeply worrisome\": India condemns attack on Chinese bulk carrier in Gulf of Aden; two Indians feared missing - ANI News",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbG9oVmhUZHROblk0TUtQUVBmYlFtc0NKRmJHTWhHN1pqUmQ5VEkxeHJJWUZMZXphcndhd2tLT05rdEl6THZDcDFGRkp4V3NBaEV4YS14VHlodXJldU9FZnp3LVFsdmlOVjlzS2poM2hxam9QRVI4WFp6U1ZDV1V6cV93cEJ3cHZsMXl1N0w3azdJZ1JjTHdsWjMxSlRBYS1UQ05fZW1kblVSWVI4NHRFbkthcFBNWGtfX0N3azg0bXNVN3VZRERaQVdFVkxIVjBmeDdYSHNrVUY3OUFabmFzc0dmbDBHbEdhb2F1a0FJc1U?oc=5\" target=\"_blank\">\"Deeply worrisome\": India condemns attack on Chinese bulk carrier in Gulf of Aden; two Indians feared mi",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbG9oVmhUZHROblk0TUtQUVBmYlFtc0NKRmJHTWhHN1pqUmQ5VEkxeHJJWUZMZXphcndhd2tLT05rdEl6THZDcDFGRkp4V3NBaEV4YS14VHlodXJldU9FZnp3LVFsdmlOVjlzS2poM2hxam9QRVI4WFp6U1ZDV1V6cV93cEJ3cHZsMXl1N0w3azdJZ1JjTHdsWjMxSlRBYS1UQ05fZW1kblVSWVI4NHRFbkthcFBNWGtfX0N3azg0bXNVN3VZRERaQVdFVkxIVjBmeDdYSHNrVUY3OUFabmFzc0dmbDBHbEdhb2F1a0FJc1U?oc=5",
+      "feed_id": "gn-shipping-redsea",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-17T09:32:43.543Z"
+    },
     {
       "id": "rss_e67e27385df9ec6a",
       "timestamp": 1797485290000,
@@ -10954,31 +10975,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-10T18:45:42.617Z"
-    },
-    {
-      "id": "rss_c5cdada86596a749",
-      "timestamp": 1794275580000,
-      "source": "Reuters",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 2,
-      "text_summary": "Saudi-led coalition reports Houthi missile, drone interceptions; Saba reports Saudi strikes on Sanaa - Reuters",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxPeEFMZHZXSnB4Q1RWMGxYRGJrYUFLdXBsc2ZGcmowbDhlNGVjMWxtOWt6bno5WWZnd2F2NVNncnJKdFM1bm1QU2RGQmNNOFBXampZcHpYLU1mdGxIRFJ4Z0drcHcyNHYtTmhVWEVlY0FldWp1d3ZoWlpoZXljR2w1b1lvb2pSR3owY2tnbUF2MDFYQXZlNUxsUUM1TGdaQ1lJZ3ZSUzl6cVp2czBFeTA3akRSS19vMTR3LW1qcGZGUExhbEJQTlpzSFdfNGc2dw?oc=5\" target=\"_blank\">Saudi-led coalition reports Houthi missile, drone interceptions; Saba reports Saudi strikes on Sanaa</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</fo",
-      "tags": [
-        "missile",
-        "drone",
-        "coalition"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeEFMZHZXSnB4Q1RWMGxYRGJrYUFLdXBsc2ZGcmowbDhlNGVjMWxtOWt6bno5WWZnd2F2NVNncnJKdFM1bm1QU2RGQmNNOFBXampZcHpYLU1mdGxIRFJ4Z0drcHcyNHYtTmhVWEVlY0FldWp1d3ZoWlpoZXljR2w1b1lvb2pSR3owY2tnbUF2MDFYQXZlNUxsUUM1TGdaQ1lJZ3ZSUzl6cVp2czBFeTA3akRSS19vMTR3LW1qcGZGUExhbEJQTlpzSFdfNGc2dw?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.51,
-      "source_weight": 0.85,
-      "fetched_at": "2026-11-10T11:29:01.472Z"
     }
   ]
 }
