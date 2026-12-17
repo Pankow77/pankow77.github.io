@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-17T12:05:57.672Z",
+  "last_fetch": "2026-12-17T12:33:29.051Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -23,6 +23,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-17T12:05:56.706Z"
+    },
+    {
+      "id": "rss_eea8a69386741af2",
+      "timestamp": 1797506055000,
+      "source": "OSINT",
+      "actor": "other",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Oil Tanker Sinks In Gulf Of Aden After Attack Off Djibouti With 4 Crew Members Missing - Marine Insight",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5BQjNycEMzY0tFckRwc21NZGxqVmpzSGpvVFRKb1B0YjhRcTRPRXk1aDBCaTdqZTAzM1FadURrTUR1eVdQeFBwQmVQUUlTZlI5UUZPcnp3c2E0eUotMVdtQ0U4OGZsajVNdW9Idg?oc=5\" target=\"_blank\">Oil Tanker Sinks In Gulf Of Aden After Attack Off Djibouti With 4 Crew Members Missing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Marine Insight</font>",
+      "tags": [
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BQjNycEMzY0tFckRwc21NZGxqVmpzSGpvVFRKb1B0YjhRcTRPRXk1aDBCaTdqZTAzM1FadURrTUR1eVdQeFBwQmVQUUlTZlI5UUZPcnp3c2E0eUotMVdtQ0U4OGZsajVNdW9Idg?oc=5",
+      "feed_id": "gn-shipping-redsea",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-17T12:33:29.046Z"
     },
     {
       "id": "rss_785ba06b989cf1d3",
@@ -10952,27 +10975,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-10T11:29:01.474Z"
-    },
-    {
-      "id": "rss_f169a24b12f102bd",
-      "timestamp": 1794285733000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Saudi official inspects Aramco Riyadh office after Houthi attack - Al-Monitor",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPRHFiX0cwVmNqVzZ3Y3ZDZTdLTTlHS1hzYktDQk5OVHg1RzN4SXpKSWJ5NkxVX2UwY1BzcThZYWpNOTJuWEZYSGVVWXNRamx5b3MzblVWUFk5ZDZVZE5XMTh1OE9UWjdBU2RxWW5TRTlFM1NTdkc4Z3A1S3FMcTdodlgyMFZBMXRZZXVzdnp3SVE1SWYyd01jQWwtM3VrRzFmZ1ZqZGpaWk9ScFpTQ2c?oc=5\" target=\"_blank\">Saudi official inspects Aramco Riyadh office after Houthi attack</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Al-Monitor</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRHFiX0cwVmNqVzZ3Y3ZDZTdLTTlHS1hzYktDQk5OVHg1RzN4SXpKSWJ5NkxVX2UwY1BzcThZYWpNOTJuWEZYSGVVWXNRamx5b3MzblVWUFk5ZDZVZE5XMTh1OE9UWjdBU2RxWW5TRTlFM1NTdkc4Z3A1S3FMcTdodlgyMFZBMXRZZXVzdnp3SVE1SWYyd01jQWwtM3VrRzFmZ1ZqZGpaWk9ScFpTQ2c?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-10T11:29:01.472Z"
     }
   ]
 }
