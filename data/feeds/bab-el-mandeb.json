@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-17T18:32:41.885Z",
+  "last_fetch": "2026-12-17T19:03:43.268Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -46,6 +46,27 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-17T15:04:04.114Z"
+    },
+    {
+      "id": "rss_7a06cf8d2c736e75",
+      "timestamp": 1797514875000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "China and Houthis Traded Red Sea Safe Passage for Arms Parts - gCaptain",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPSlV6bnRxZ2pNbFI5eXdJcEdVUmN5dmRWV3FGeUh0WE5VMVg4RXotVGMyUDdWSERiNmxRQlJneTVwa0JLMjNIOV9yNzd6SXJ0QllCV3ZWX2drNFQxWGlZbl9NbjlfSlJkRmVQTWNhV2JsVDNLOVRadzQ5TU1Tay01b3VyVmhXVzlLVUE?oc=5\" target=\"_blank\">China and Houthis Traded Red Sea Safe Passage for Arms Parts</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">gCaptain</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSlV6bnRxZ2pNbFI5eXdJcEdVUmN5dmRWV3FGeUh0WE5VMVg4RXotVGMyUDdWSERiNmxRQlJneTVwa0JLMjNIOV9yNzd6SXJ0QllCV3ZWX2drNFQxWGlZbl9NbjlfSlJkRmVQTWNhV2JsVDNLOVRadzQ5TU1Tay01b3VyVmhXVzlLVUE?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-17T19:03:41.778Z"
     },
     {
       "id": "rss_4520a786bd6474b3",
@@ -178,6 +199,27 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-17T17:04:08.477Z"
+    },
+    {
+      "id": "rss_202b9b735a9c8a55",
+      "timestamp": 1797486491000,
+      "source": "Al Jazeera",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Why are the Houthis targeting Yemen’s coastguard? - Al Jazeera",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNS2R3YWtuTkFvNjEtQ0w3dHRSOW5rcGtSZEZ5Yl9DX0JyU2JheVVBYU1rVGhHcjVIVW5FRkhYTGhwRG9VZDBxdDNQMzRPVkxKc2dUVmFSSG5tamdvYmtHRkdUY1IyVUU4bEpJa1k1Z0wyNGFsREgyQXotOUh6ZEdMNC13M2Fkc3Y2aFM4SWZmeEVvQ0nSAZgBQVVfeXFMUEJwSDFROG14Q3NxelUxZ3gzMXRpT2tTdmdUM1M3VmxzeHVCOEJzbXJDYXFkbWxTZGpLTDBoVS1TMlJJR2R2NG4ybkhjUzA2THlXUXV3b0NXS2JxMkdrYVgtQlFEeVl3ajgwV3lPVWdMeXZ2STN5aWt5ZW9QRTdIeG02OWN3QnRnamJ4Q2lvWVBJeWtKdUhKNDI?oc=5\" target=\"_blank\">Why are the Houthis ",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS2R3YWtuTkFvNjEtQ0w3dHRSOW5rcGtSZEZ5Yl9DX0JyU2JheVVBYU1rVGhHcjVIVW5FRkhYTGhwRG9VZDBxdDNQMzRPVkxKc2dUVmFSSG5tamdvYmtHRkdUY1IyVUU4bEpJa1k1Z0wyNGFsREgyQXotOUh6ZEdMNC13M2Fkc3Y2aFM4SWZmeEVvQ0nSAZgBQVVfeXFMUEJwSDFROG14Q3NxelUxZ3gzMXRpT2tTdmdUM1M3VmxzeHVCOEJzbXJDYXFkbWxTZGpLTDBoVS1TMlJJR2R2NG4ybkhjUzA2THlXUXV3b0NXS2JxMkdrYVgtQlFEeVl3ajgwV3lPVWdMeXZ2STN5aWt5ZW9QRTdIeG02OWN3QnRnamJ4Q2lvWVBJeWtKdUhKNDI?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.48,
+      "source_weight": 0.8,
+      "fetched_at": "2026-12-17T19:03:41.779Z"
     },
     {
       "id": "rss_e67e27385df9ec6a",
@@ -10935,48 +10977,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-11T12:00:06.770Z"
-    },
-    {
-      "id": "rss_8a8724bf8e26475e",
-      "timestamp": 1794353253000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Fact Check: FAKE Image Of Aramco Tower In Riyadh After Houthi Attack Is AI-Generated - Yahoo",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNTjdLVkVCMzZVUHJ1UnBaWmxFckFNX2k5TFFaT29Nci04bnRIRmZIYlZxUHJDNHNoUlV0dm8xZnNQNnA5M2lxRWR6Y1RJTjl1SkVrODVJaW5mdHA5ejMwSW9xbHB5TXdJbV9YdFB6TkczMVNJRTdFMU11WlpOQThheFBHWDRWVi1Wb3hDS0pB?oc=5\" target=\"_blank\">Fact Check: FAKE Image Of Aramco Tower In Riyadh After Houthi Attack Is AI-Generated</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTjdLVkVCMzZVUHJ1UnBaWmxFckFNX2k5TFFaT29Nci04bnRIRmZIYlZxUHJDNHNoUlV0dm8xZnNQNnA5M2lxRWR6Y1RJTjl1SkVrODVJaW5mdHA5ejMwSW9xbHB5TXdJbV9YdFB6TkczMVNJRTdFMU11WlpOQThheFBHWDRWVi1Wb3hDS0pB?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-15T07:28:39.985Z"
-    },
-    {
-      "id": "rss_7a8d8782d5ea7016",
-      "timestamp": 1794344400000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Houthis Launch Another Attack on Pumping Stations Along Crucial Saudi East-West - Crude Oil Prices Today | OilPrice.com",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxOMm5mWEtVVG5peGFmQTQ5SFVYd1NNR2QxV3VyTUtDNC1hT3hYUjVtR0hEblJHcTgzelBOOFBDdFE0NzMzLUYwMUp0X3dIZmZ2cy1QS1dtdjVWenc2OE5ESEd0elcyREpXZ1V0Z2xmb1FOMW05bHJ2NU56bldJamk5UEdoVVhSYklJWVBzRE9nckhMazhiYmZnYVdSY3ZKaVlhT0NmNExfcDhMMnBPdTBOT0dpTUt1eW5hOFRCX09KWVJQaXhkaUlsdGw4Y9IBywFBVV95cUxOMm5mWEtVVG5peGFmQTQ5SFVYd1NNR2QxV3VyTUtDNC1hT3hYUjVtR0hEblJHcTgzelBOOFBDdFE0NzMzLUYwMUp0X3dIZmZ2cy1QS1dtdjVWenc2OE5ESEd0elcyREpXZ1V0Z2xmb1FOMW05bHJ2NU56bldJamk5UE",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMm5mWEtVVG5peGFmQTQ5SFVYd1NNR2QxV3VyTUtDNC1hT3hYUjVtR0hEblJHcTgzelBOOFBDdFE0NzMzLUYwMUp0X3dIZmZ2cy1QS1dtdjVWenc2OE5ESEd0elcyREpXZ1V0Z2xmb1FOMW05bHJ2NU56bldJamk5UEdoVVhSYklJWVBzRE9nckhMazhiYmZnYVdSY3ZKaVlhT0NmNExfcDhMMnBPdTBOT0dpTUt1eW5hOFRCX09KWVJQaXhkaUlsdGw4Y9IBywFBVV95cUxOMm5mWEtVVG5peGFmQTQ5SFVYd1NNR2QxV3VyTUtDNC1hT3hYUjVtR0hEblJHcTgzelBOOFBDdFE0NzMzLUYwMUp0X3dIZmZ2cy1QS1dtdjVWenc2OE5ESEd0elcyREpXZ1V0Z2xmb1FOMW05bHJ2NU56bldJamk5UEdoVVhSYklJWVBzRE9nckhMazhiYmZnYVdSY3ZKaVlhT0NmNExfcDhMMnBPdTBOT0dpTUt1eW5hOFRCX09KWVJQaXhkaUlsdGw4Yw?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-10T23:52:21.158Z"
     }
   ]
 }
