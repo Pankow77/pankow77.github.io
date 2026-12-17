@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-17T01:05:05.769Z",
+  "last_fetch": "2026-12-17T01:34:16.886Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -88,6 +88,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-16T22:04:24.561Z"
+    },
+    {
+      "id": "rss_12d6c54d8e22c928",
+      "timestamp": 1797452286000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Houthi projectile strikes power plant in southwestern Saudi Arabia, says Saudi-led coalition - Anadolu Ajansı",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxOaHNJWi10eHZoVFhvSVFrX0k2NU5sNF90a01EdmRla1NZRFZZU3ZBSHlNQzM1dHFTR29tS1B2QXJuMDlxblQ2MUJINHhkQUN5VTdQYzlQTFB6OVo0MHhiTUFvZkUycUsyNE4tbm1lVXp2c2NXZ1FVbldUZHRZLVBwVVFaeGlyZjVHS0thN3RJMjN3ZG9RVGg4NGo3U2FyZGZoYk14R01jVmlMaUswYVNGX1BrZWFFWVM2NmhNMFFSdlQtZkxjTXFaRVdKaVo?oc=5\" target=\"_blank\">Houthi projectile strikes power plant in southwestern Saudi Arabia, says Saudi-led coalition</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anadolu Ajansı</font>",
+      "tags": [
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaHNJWi10eHZoVFhvSVFrX0k2NU5sNF90a01EdmRla1NZRFZZU3ZBSHlNQzM1dHFTR29tS1B2QXJuMDlxblQ2MUJINHhkQUN5VTdQYzlQTFB6OVo0MHhiTUFvZkUycUsyNE4tbm1lVXp2c2NXZ1FVbldUZHRZLVBwVVFaeGlyZjVHS0thN3RJMjN3ZG9RVGg4NGo3U2FyZGZoYk14R01jVmlMaUswYVNGX1BrZWFFWVM2NmhNMFFSdlQtZkxjTXFaRVdKaVo?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-17T01:34:15.501Z"
     },
     {
       "id": "rss_6fa551fe80efcd3b",
@@ -10958,27 +10981,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-12T23:07:37.336Z"
-    },
-    {
-      "id": "rss_3156e6c972df6828",
-      "timestamp": 1794250989000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Windows BLOWN OUT At Saudi Aramco HQ After Alleged Houthi Attack In Riyadh - The Australian",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVUVzb2JINjFFRXhwZC04ZmhBV01vSFRSQklYV0xkM3VkWm5zSmNQMEdiWTFRWk9VMnhjbEJiYmktdGJBU2dWcFYwVFFRdXZHU0V2RG1RU2tTSWFxQkUwSzVZNnV1Z3dVTDQzV0R6cm9yanE0SGQtVVNpNnVxTnhUa0pOZWFYOHFON2VuTHpKTzlaNWJ6R3ZMQ01HXzRRdEZlOElNS0VNVVJ4Skt6bkFvdkVtSEtuaDZKTHR3V2pUVi1HcjVjSU1heFE5M3lBY0xRUUxGYnZHRUZwdGYzZmZCQWVGMjVUUQ?oc=5\" target=\"_blank\">Windows BLOWN OUT At Saudi Aramco HQ After Alleged Houthi Attack In Riyadh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The A",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVUVzb2JINjFFRXhwZC04ZmhBV01vSFRSQklYV0xkM3VkWm5zSmNQMEdiWTFRWk9VMnhjbEJiYmktdGJBU2dWcFYwVFFRdXZHU0V2RG1RU2tTSWFxQkUwSzVZNnV1Z3dVTDQzV0R6cm9yanE0SGQtVVNpNnVxTnhUa0pOZWFYOHFON2VuTHpKTzlaNWJ6R3ZMQ01HXzRRdEZlOElNS0VNVVJ4Skt6bkFvdkVtSEtuaDZKTHR3V2pUVi1HcjVjSU1heFE5M3lBY0xRUUxGYnZHRUZwdGYzZmZCQWVGMjVUUQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-09T20:54:43.550Z"
     }
   ]
 }
