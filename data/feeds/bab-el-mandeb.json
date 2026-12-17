@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-17T19:32:30.686Z",
+  "last_fetch": "2026-12-17T20:04:32.063Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -46,6 +46,27 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-17T15:04:04.114Z"
+    },
+    {
+      "id": "rss_dd3c0eed6cea760e",
+      "timestamp": 1797515496000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Houthi attack targets power plant in Jazan as Saudi energy infrastructure comes under fire - International Business Times",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE16cWM5WmdJbUZnQjcwLUl0Rm42akhKSmlFMjRTV1F5RkdvTWFGSmZZakNta2VLM19ubUU2Vmo2bFJyWEhjNlRQbkhvWjlUMUpUTWFEdUxKem53U1hHS1BPSTktT3hNai11bXFv?oc=5\" target=\"_blank\">Houthi attack targets power plant in Jazan as Saudi energy infrastructure comes under fire</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">International Business Times</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16cWM5WmdJbUZnQjcwLUl0Rm42akhKSmlFMjRTV1F5RkdvTWFGSmZZakNta2VLM19ubUU2Vmo2bFJyWEhjNlRQbkhvWjlUMUpUTWFEdUxKem53U1hHS1BPSTktT3hNai11bXFv?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-17T20:04:30.637Z"
     },
     {
       "id": "rss_7a06cf8d2c736e75",
@@ -10960,27 +10981,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-11T19:29:38.885Z"
-    },
-    {
-      "id": "rss_d9ad42ab1d9675c0",
-      "timestamp": 1794387518000,
-      "source": "Al Jazeera",
-      "actor": "houthi",
-      "action_type": "claim",
-      "intensity": 2,
-      "text_summary": "Yemeni forces, Houthis exchange attacks, claim to inflict heavy losses - Al Jazeera",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQbnJlaDBPVHFnakdjcW9wclBST3dmUFdIX2lRY3F4eWwtX3pmNWtQbVZFOURieHdsUTdxLXJIY20zYVp2eFNXNk00NnhxZ21DMmRnWTJualhnWml6SUxKYWlza0NiZmVkdUF0Mjl3VGtRUHZ1WlVrMm1XMm90Wk11UDA4aDFNbDFpdUFNMll2Q3pVUWpYdEVBY1Jnc0FSR1BhcW13X1lZZEtCWmRYM1Fz0gG0AUFVX3lxTFBkLVo4clNIWUgxSlBVR1E0YjJEYU9KdWRCa1pTSENmNl96SEtRWFJKVmc3ZERyYkY2b084eWxibE5tcUhQdkNSOWk4Yk92WWJiZjRvZ2sxTU5wdTRmWDJCWkdFaEFmX0hqMURBZEVGTzFPaURCR3kxZ1h0T21fMkJodXF2RUZMektmdEVDaTJRNmMwbmg3MzE3UFZ1N1",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbnJlaDBPVHFnakdjcW9wclBST3dmUFdIX2lRY3F4eWwtX3pmNWtQbVZFOURieHdsUTdxLXJIY20zYVp2eFNXNk00NnhxZ21DMmRnWTJualhnWml6SUxKYWlza0NiZmVkdUF0Mjl3VGtRUHZ1WlVrMm1XMm90Wk11UDA4aDFNbDFpdUFNMll2Q3pVUWpYdEVBY1Jnc0FSR1BhcW13X1lZZEtCWmRYM1Fz0gG0AUFVX3lxTFBkLVo4clNIWUgxSlBVR1E0YjJEYU9KdWRCa1pTSENmNl96SEtRWFJKVmc3ZERyYkY2b084eWxibE5tcUhQdkNSOWk4Yk92WWJiZjRvZ2sxTU5wdTRmWDJCWkdFaEFmX0hqMURBZEVGTzFPaURCR3kxZ1h0T21fMkJodXF2RUZMektmdEVDaTJRNmMwbmg3MzE3UFZ1N1hHWkpDT3RPeDdySE1qZ19rVExRTk55VQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.48,
-      "source_weight": 0.8,
-      "fetched_at": "2026-11-11T12:00:05.992Z"
     }
   ]
 }
