@@ -1,8 +1,31 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-17T14:04:13.194Z",
+  "last_fetch": "2026-12-17T14:33:08.440Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_4520a786bd6474b3",
+      "timestamp": 1797510446000,
+      "source": "OSINT",
+      "actor": "other",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Four missing, feared dead, after attack sinks Saudi tanker off Djibouti - Riviera Maritime Media",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPeDE0VGhnMVdyaUdWMTVJakVLN1B3ejNjdHMyeUpKZ0I2TW9FcEM2QUdHWGpEZm1iak5la29vdEFkbnFaMG1OT1BUZnZjWXpCbHhiTVBNOV8zWkVzS0ZCZ2c5LW5MOVdnRHBIdEdtWm9BMFlqcXdhNGxEM1V5UVBSUnpod2FqWWRkcEtPenctZkhvVUhsX1Z5Y2hZSHBRRm1NSFZMaE1DYmlZMHl1V3czS2hQb3dySkJVQmc?oc=5\" target=\"_blank\">Four missing, feared dead, after attack sinks Saudi tanker off Djibouti</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Riviera Maritime Media</font>",
+      "tags": [
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeDE0VGhnMVdyaUdWMTVJakVLN1B3ejNjdHMyeUpKZ0I2TW9FcEM2QUdHWGpEZm1iak5la29vdEFkbnFaMG1OT1BUZnZjWXpCbHhiTVBNOV8zWkVzS0ZCZ2c5LW5MOVdnRHBIdEdtWm9BMFlqcXdhNGxEM1V5UVBSUnpod2FqWWRkcEtPenctZkhvVUhsX1Z5Y2hZSHBRRm1NSFZMaE1DYmlZMHl1V3czS2hQb3dySkJVQmc?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-17T14:33:07.029Z"
+    },
     {
       "id": "rss_6343b1fc6ac13a3f",
       "timestamp": 1797508003000,
@@ -10956,27 +10979,6 @@
       "confidence": 0.48,
       "source_weight": 0.8,
       "fetched_at": "2026-11-10T11:29:01.472Z"
-    },
-    {
-      "id": "rss_8a8cc40ae65ca484",
-      "timestamp": 1794290489000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "At least 33 killed in Houthi attacks on Yemen's Taiz, rights group says - Latest news from Azerbaijan",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNd3Z1RFV1emQ2c29EV0ZudFRfUEhkaGc4QzFOSkotOUJqZVNqQ05DdXgtOERjTG9PZTRMWXV4RmpFdjZ2OWdkUHhOdU44REp4bmJMV3VPR2R6SHlmaEZXbEFyTkJ5Q0RnWm1mMEwtamtRN2NjbG9EelRmZS1CNFdsYWpZQlJJSWVmdVVBYmF6NF9XMkVKaWc?oc=5\" target=\"_blank\">At least 33 killed in Houthi attacks on Yemen's Taiz, rights group says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Latest news from Azerbaijan</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNd3Z1RFV1emQ2c29EV0ZudFRfUEhkaGc4QzFOSkotOUJqZVNqQ05DdXgtOERjTG9PZTRMWXV4RmpFdjZ2OWdkUHhOdU44REp4bmJMV3VPR2R6SHlmaEZXbEFyTkJ5Q0RnWm1mMEwtamtRN2NjbG9EelRmZS1CNFdsYWpZQlJJSWVmdVVBYmF6NF9XMkVKaWc?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-10T11:29:01.474Z"
     }
   ]
 }
