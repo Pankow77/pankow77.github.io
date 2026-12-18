@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-18T19:04:40.886Z",
+  "last_fetch": "2026-12-18T19:32:42.964Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -529,6 +529,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-17T06:37:41.492Z"
+    },
+    {
+      "id": "rss_3b1268e779de8b97",
+      "timestamp": 1797484335000,
+      "source": "OSINT",
+      "actor": "other",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Gulf Of Aden Shipwreck: 2 Indians Among 4 Missing After Chinese-Flagged Cargo Ship Sinks Off Djibouti - Republic World",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeGtDUFpPRkFfX18wcV83TU9HOEF3Nk5qUi1FWkVoZGVYVGFOY18wU2RjMW5TWHl3RlJISDAzRWZfbVZ3MnF2QnI5aVFmZEpKVXBaaHZ5RzBRTTV2OTBDMkl4RnpRdG9MUEQwTWVJZjhXOVc5T08yUS1lYV8yTzhKekJ6d1BRaTJxNzViUXJkT0hHZ3pvZzdoYlA2eVJpTmk5TVBLYkJqUVFBTTYtaVp6RFBNZDFqdkNuOC16c2Z4UDJWNVhyaXB4Z0dDOGpDTzduLXQ1Mlk4YUZmUUxrd2xzYW5fdmFtekx6Y3E5SURZOFhqQdIB9wFBVV95cUxQaURtSGdtNTAySC1ESnEtMlhaM09BQnlXYUJsTVhHRGtyWDFnMVFSb3A1dWJ1Z1F1ZWF5Yk91V25HNGRlUHZmTWJ2cXFaOV9vSzdlcWRYU2ptQ0",
+      "tags": [
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeGtDUFpPRkFfX18wcV83TU9HOEF3Nk5qUi1FWkVoZGVYVGFOY18wU2RjMW5TWHl3RlJISDAzRWZfbVZ3MnF2QnI5aVFmZEpKVXBaaHZ5RzBRTTV2OTBDMkl4RnpRdG9MUEQwTWVJZjhXOVc5T08yUS1lYV8yTzhKekJ6d1BRaTJxNzViUXJkT0hHZ3pvZzdoYlA2eVJpTmk5TVBLYkJqUVFBTTYtaVp6RFBNZDFqdkNuOC16c2Z4UDJWNVhyaXB4Z0dDOGpDTzduLXQ1Mlk4YUZmUUxrd2xzYW5fdmFtekx6Y3E5SURZOFhqQdIB9wFBVV95cUxQaURtSGdtNTAySC1ESnEtMlhaM09BQnlXYUJsTVhHRGtyWDFnMVFSb3A1dWJ1Z1F1ZWF5Yk91V25HNGRlUHZmTWJ2cXFaOV9vSzdlcWRYU2ptQ05nLWhsWWdpNFZFVnUyY3gtdEVibE1sa2luSVN5VEpyVll3SDhHdkdieW9SR1A1RUFta3ZMWnBZdWVvYUJNcWt4M1pPTkgtbmxaTnFkMWtEN3Y4d0k1N2RHUVNTV1M5eDNpZ1JKdmpmS1BsRDdpOEhiRFFtMHRHRmFoTFVJelN6NDBIcGZzNHRUMmRjd29xRmttOVBtSjJibXVXVm5Z?oc=5",
+      "feed_id": "gn-shipping-redsea",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-18T19:32:42.959Z"
     },
     {
       "id": "rss_492ab056ed7206ef",
@@ -10954,27 +10977,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-13T11:26:21.892Z"
-    },
-    {
-      "id": "rss_405a6ed03561922c",
-      "timestamp": 1794530795000,
-      "source": "Al Jazeera",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 2,
-      "text_summary": "Yemen’s Houthis renew strikes on Saudi Arabia as UNSC extends sanctions - Al Jazeera",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNczh4SThZNndlcnhvbjZxLWgzZ0x1Ym5zRUt0WHQ1V1k3dW54dDFGNFFGa015aE9NLVNBanFwNVB6S1JPLWp0ZEswUGpDc1pwRWtTbzJZOFdWQTlXVzA0QlhIZ0xTM1VNTUZzS3RGck80TU1tRmVxclhFLTlJbVBtWmdjVnNkUDB6RGJudDhabHktT1lkYzdlNzdBTUFDY0FjN3FXSTFuWGVxeWxvNkFlTUl30gG3AUFVX3lxTE1TT3FLV3RuLVdWMUR6TXc3UFhRODUxeVdpWDdoeUxnMUtpYTk1bVJJMy1jYnp4S0liVXJlTlB2WXM3M2ZwMktmTi1pbzBPbURfcl9LNDRaM0ZJZ21fOThTQzRtX3kzTUk3cWQ1TzlJb2I2OWFuWDk5ekVsd3JHck04SGpvUUhZU2lJaHhMRGhPNWR1eHJ1VFltYU",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNczh4SThZNndlcnhvbjZxLWgzZ0x1Ym5zRUt0WHQ1V1k3dW54dDFGNFFGa015aE9NLVNBanFwNVB6S1JPLWp0ZEswUGpDc1pwRWtTbzJZOFdWQTlXVzA0QlhIZ0xTM1VNTUZzS3RGck80TU1tRmVxclhFLTlJbVBtWmdjVnNkUDB6RGJudDhabHktT1lkYzdlNzdBTUFDY0FjN3FXSTFuWGVxeWxvNkFlTUl30gG3AUFVX3lxTE1TT3FLV3RuLVdWMUR6TXc3UFhRODUxeVdpWDdoeUxnMUtpYTk1bVJJMy1jYnp4S0liVXJlTlB2WXM3M2ZwMktmTi1pbzBPbURfcl9LNDRaM0ZJZ21fOThTQzRtX3kzTUk3cWQ1TzlJb2I2OWFuWDk5ekVsd3JHck04SGpvUUhZU2lJaHhMRGhPNWR1eHJ1VFltYUU1ZzJjLTBLMmM3UVM5ZTFRbHZDSVRUZnlKdlFwbw?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.48,
-      "source_weight": 0.8,
-      "fetched_at": "2026-11-13T11:26:21.891Z"
     }
   ]
 }
