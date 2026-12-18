@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-18T05:04:46.847Z",
+  "last_fetch": "2026-12-18T05:32:34.857Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -178,6 +178,27 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-17T19:03:41.778Z"
+    },
+    {
+      "id": "rss_203819b415fae504",
+      "timestamp": 1797510470000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Houthis Tighten Taiz Siege as Fighting Intensifies, Worsening Civilian Conditions: 6 outlets compared - NewsCord",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaURpT3ZhelpubWRMaGl2N2hQY3VHYkNCaEktTEF5enA5LU9qTHcwNjVHdHlqRGUyWmN0RXB2MHFKV1NWaHZuZUoyd2kwZ0tVbHROZl95Rkk5dGU1U2lKTW5UUDBreFJVVTN3dVc2bWZYSTVWT0xjS3hWT3dzZHZUSkxzelU1RXk5YVl2SHQybzN2eW5EV3JNdFZtUWxLUkJJZG5wdXpnS3BMVG15dG5sNTNNWmRXNm1RWHZzLWVyV294TUpQMklSMlRjdllKaW9wWFJhSjE4WHFiMkc0akZ6YnV4RWMzOG9tNWc?oc=5\" target=\"_blank\">Houthis Tighten Taiz Siege as Fighting Intensifies, Worsening Civilian Conditions: 6 outlets compared</a>&nbsp;&",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaURpT3ZhelpubWRMaGl2N2hQY3VHYkNCaEktTEF5enA5LU9qTHcwNjVHdHlqRGUyWmN0RXB2MHFKV1NWaHZuZUoyd2kwZ0tVbHROZl95Rkk5dGU1U2lKTW5UUDBreFJVVTN3dVc2bWZYSTVWT0xjS3hWT3dzZHZUSkxzelU1RXk5YVl2SHQybzN2eW5EV3JNdFZtUWxLUkJJZG5wdXpnS3BMVG15dG5sNTNNWmRXNm1RWHZzLWVyV294TUpQMklSMlRjdllKaW9wWFJhSjE4WHFiMkc0akZ6YnV4RWMzOG9tNWc?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-18T05:32:33.471Z"
     },
     {
       "id": "rss_4520a786bd6474b3",
@@ -10954,29 +10975,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-15T07:28:39.985Z"
-    },
-    {
-      "id": "rss_0e7da0fc4db92ada",
-      "timestamp": 1794469108000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Houthi-Saudi conflict edges closer to Mecca after missile attack - Middle East Online",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOV1ZrYmNNUDVEV0ZON2dvbnFaM0RTSHdTdmNPTHQ2dDlBOGRsTFVId1lyLUI5RGRvdXloWWllLXNSRjZvLWk3RGF1Z0FZWngtWENYOFBTZHEtekhCdVV4ZEtaNkxrWk9maklRUkN4YTJvLXBrUEdjSzhUdnVCdlpEN0lIbUNQVEFNOVItRlRMZFVHT1NWVGN2V2JUYw?oc=5\" target=\"_blank\">Houthi-Saudi conflict edges closer to Mecca after missile attack</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Middle East Online</font>",
-      "tags": [
-        "missile"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV1ZrYmNNUDVEV0ZON2dvbnFaM0RTSHdTdmNPTHQ2dDlBOGRsTFVId1lyLUI5RGRvdXloWWllLXNSRjZvLWk3RGF1Z0FZWngtWENYOFBTZHEtekhCdVV4ZEtaNkxrWk9maklRUkN4YTJvLXBrUEdjSzhUdnVCdlpEN0lIbUNQVEFNOVItRlRMZFVHT1NWVGN2V2JUYw?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-12T09:09:37.296Z"
     }
   ]
 }
