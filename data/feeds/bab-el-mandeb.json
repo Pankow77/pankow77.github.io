@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-18T08:32:32.637Z",
+  "last_fetch": "2026-12-18T09:05:26.980Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -113,6 +113,27 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-18T03:05:50.584Z"
+    },
+    {
+      "id": "rss_e2ccd345781a101f",
+      "timestamp": 1797534005000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "warning",
+      "intensity": 2,
+      "text_summary": "'Riyadh is safe, otherwise I wouldn't be here': Despite Houthi threat, life goes on in Saudi capital - Le Monde.fr",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi_gFBVV95cUxOeGs3NnV6YXY1UEVkVVY5aW5reTZZajV6WUhUWldzTjltSnRPbzZhdWdwYXRMS1Yxbko4RENwdkZvWVhzTkZFNWhGU3ZRRVVwZ2VYbDZvWmFHUWNnTTZNTFBBVW9vSUx1MUF5Z2ItR1A2ZERkVHU5TFVTRmF0aHNuSFVQMFpfZG9LWV9PSDFqQzJ5cW5FVHlGVnFqX1ZMTHI0RjBoNVVEdTczVEdYUE5XVW1QRVMwYW5OSk9hdVJXNWREc1JfYjNqTTZmVjVZN1VvUTU1dkFrUjhkRlVzTHlzeGFIXzNvQzZUTGJ0M3BpYUpSYlAzTFRuRWpqQ2NsZw?oc=5\" target=\"_blank\">'Riyadh is safe, otherwise I wouldn't be here': Despite Houthi threat, life goes on i",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOeGs3NnV6YXY1UEVkVVY5aW5reTZZajV6WUhUWldzTjltSnRPbzZhdWdwYXRMS1Yxbko4RENwdkZvWVhzTkZFNWhGU3ZRRVVwZ2VYbDZvWmFHUWNnTTZNTFBBVW9vSUx1MUF5Z2ItR1A2ZERkVHU5TFVTRmF0aHNuSFVQMFpfZG9LWV9PSDFqQzJ5cW5FVHlGVnFqX1ZMTHI0RjBoNVVEdTczVEdYUE5XVW1QRVMwYW5OSk9hdVJXNWREc1JfYjNqTTZmVjVZN1VvUTU1dkFrUjhkRlVzTHlzeGFIXzNvQzZUTGJ0M3BpYUpSYlAzTFRuRWpqQ2NsZw?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-18T09:05:25.648Z"
     },
     {
       "id": "rss_6df1efc419296b21",
@@ -10954,29 +10975,6 @@
       "confidence": 0.51,
       "source_weight": 0.85,
       "fetched_at": "2026-11-13T03:29:11.444Z"
-    },
-    {
-      "id": "rss_abde929302a4ce21",
-      "timestamp": 1794492868000,
-      "source": "OSINT",
-      "actor": "iran",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Middle East latest: Trump says US no longer needs Iran deal - The National",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPQUlUTHlPaTZjN0NQZnVxYWVlaGZhV3djV24xWWN1a1JTVk5Qc2FkSEI1Y21JZTF4M042WXRhUy1WVU1uSmlSTkNWRGRCbk1DX1N2MTJTTVRqZl9zNWM5ZkU1MkpvV3o5aWZmSERONTRvRzBJLVh0YmVRTGlKbE9HbG94Qkg?oc=5\" target=\"_blank\">Middle East latest: Trump says US no longer needs Iran deal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The National</font>",
-      "tags": [
-        "iran-proxy"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQUlUTHlPaTZjN0NQZnVxYWVlaGZhV3djV24xWWN1a1JTVk5Qc2FkSEI1Y21JZTF4M042WXRhUy1WVU1uSmlSTkNWRGRCbk1DX1N2MTJTTVRqZl9zNWM5ZkU1MkpvV3o5aWZmSERONTRvRzBJLVh0YmVRTGlKbE9HbG94Qkg?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-12T17:40:16.424Z"
     }
   ]
 }
