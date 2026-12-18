@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-18T06:07:55.787Z",
+  "last_fetch": "2026-12-18T06:38:46.520Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -113,6 +113,29 @@
       "confidence": 0.51,
       "source_weight": 0.85,
       "fetched_at": "2026-12-17T15:32:20.186Z"
+    },
+    {
+      "id": "rss_786667eaf00570f7",
+      "timestamp": 1797519379000,
+      "source": "OSINT",
+      "actor": "iran",
+      "action_type": "warning",
+      "intensity": 2,
+      "text_summary": "US Mission Saudi Arabia Issues Security Alert Citing Iranian and Houthi Attack Threats Across Middle East - Avi-Go",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFA0cV9xdGo1UF9aalJCcjJKNjl1R3QyZ3pndU9MNHhNNERfX09FWUFZdmpHb1o4OHVhdGxVb0h0WWJ5X3ZMYU50Y2ZoQU1vc0lRRjNLVlluYlhhd1FTaGpFSzRVSVNURVBQdnZqc0NTSjJtbjA?oc=5\" target=\"_blank\">US Mission Saudi Arabia Issues Security Alert Citing Iranian and Houthi Attack Threats Across Middle East</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Avi-Go</font>",
+      "tags": [
+        "iran-proxy"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0cV9xdGo1UF9aalJCcjJKNjl1R3QyZ3pndU9MNHhNNERfX09FWUFZdmpHb1o4OHVhdGxVb0h0WWJ5X3ZMYU50Y2ZoQU1vc0lRRjNLVlluYlhhd1FTaGpFSzRVSVNURVBQdnZqc0NTSjJtbjA?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-18T06:38:45.338Z"
     },
     {
       "id": "rss_5a19fbf599e4561d",
@@ -10954,27 +10977,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-13T21:04:25.481Z"
-    },
-    {
-      "id": "rss_ca114d0427070a40",
-      "timestamp": 1794474000000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Container lines drive sharp Bab el Mandeb traffic rebound despite renewed Houthi escalation - Kuehne+Nagel",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQUlNyXzNiNTJVNEFhMUhZb2Qxa0E0MGRQQjlOb2hoLUNqanlQc0pPMjJzeFBSY2NVNDc0SkE3WkpPeXdSbHg4RGU2TGdrQlp6SXFuS3phLUtQNnZCUF95YXdSYV9JMTE4SDJxZ3g5X2p6MWJwMXJoYTVtV2pWaFl6ZnhLZW1ocFNyN0djQw?oc=5\" target=\"_blank\">Container lines drive sharp Bab el Mandeb traffic rebound despite renewed Houthi escalation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kuehne+Nagel</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUlNyXzNiNTJVNEFhMUhZb2Qxa0E0MGRQQjlOb2hoLUNqanlQc0pPMjJzeFBSY2NVNDc0SkE3WkpPeXdSbHg4RGU2TGdrQlp6SXFuS3phLUtQNnZCUF95YXdSYV9JMTE4SDJxZ3g5X2p6MWJwMXJoYTVtV2pWaFl6ZnhLZW1ocFNyN0djQw?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-15T07:28:39.985Z"
     }
   ]
 }
