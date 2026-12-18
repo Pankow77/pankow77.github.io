@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-18T04:05:34.043Z",
+  "last_fetch": "2026-12-18T04:33:01.676Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -25,6 +25,27 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-18T04:05:32.757Z"
+    },
+    {
+      "id": "rss_83e3f45553e7fb48",
+      "timestamp": 1797549583000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Saudi economy reckons with impact of war as Houthis attack landmark towers - Daily Sun",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOc09WOG1KRlFKU3I3Vjg2YnhsVUZ2SDd2bjE1S3o2MUFJZkNPMXdjNjBnaDltNGc1aUZCcHVacVJ5bWNqbmg0Y0VWOFUwMkxwMnZ4VHE4dHRqQzFVeDJVbm9QNU5pMUdabUJ5NDVJb3BvVDJUN1FvUTNtZmpxSFNoWm1fNDViU05FRngycGlneGZCd1lMTUQxb1lHQ05qYTI0TG54clhfVU52MUc3ZEs5U1Bzbw?oc=5\" target=\"_blank\">Saudi economy reckons with impact of war as Houthis attack landmark towers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Sun</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc09WOG1KRlFKU3I3Vjg2YnhsVUZ2SDd2bjE1S3o2MUFJZkNPMXdjNjBnaDltNGc1aUZCcHVacVJ5bWNqbmg0Y0VWOFUwMkxwMnZ4VHE4dHRqQzFVeDJVbm9QNU5pMUdabUJ5NDVJb3BvVDJUN1FvUTNtZmpxSFNoWm1fNDViU05FRngycGlneGZCd1lMTUQxb1lHQ05qYTI0TG54clhfVU52MUc3ZEs5U1Bzbw?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-18T04:32:59.972Z"
     },
     {
       "id": "rss_1788367a16ba60ed",
@@ -10956,29 +10977,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-12T09:09:37.296Z"
-    },
-    {
-      "id": "rss_e498b4f3aab464ea",
-      "timestamp": 1794445156000,
-      "source": "OSINT",
-      "actor": "other",
-      "action_type": "defensive",
-      "intensity": 2,
-      "text_summary": "Saudi Arabia says debris from intercepted missiles falls in Mecca region - Deccan Herald",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPOThqR0JiN3JLYVRVUDFMSnR0eWlQQXphMUtyU2wyV3NsNEZtUTlleWlMVURCODNUTUZWZ2xKVmxwclpUUzFvMnkxR0FiemVremtQdmNuT1dwZ0Z5dmZpSHB2X09iV1NKMlpYNThSZWJWRWRFcmxkLVBjX1pQVkk3akhiTWloWHZ2YkhZRnlLNHl2X09xZDRYODllS1ByMXlpcUliQXNIRlAzWVZQNUhyZlVTZ1dwemN5VzJoMVVB?oc=5\" target=\"_blank\">Saudi Arabia says debris from intercepted missiles falls in Mecca region</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Deccan Herald</font>",
-      "tags": [
-        "missile"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOThqR0JiN3JLYVRVUDFMSnR0eWlQQXphMUtyU2wyV3NsNEZtUTlleWlMVURCODNUTUZWZ2xKVmxwclpUUzFvMnkxR0FiemVremtQdmNuT1dwZ0Z5dmZpSHB2X09iV1NKMlpYNThSZWJWRWRFcmxkLVBjX1pQVkk3akhiTWloWHZ2YkhZRnlLNHl2X09xZDRYODllS1ByMXlpcUliQXNIRlAzWVZQNUhyZlVTZ1dwemN5VzJoMVVB?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-12T01:37:47.442Z"
     }
   ]
 }
