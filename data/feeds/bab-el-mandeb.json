@@ -1,8 +1,32 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-18T11:32:29.818Z",
+  "last_fetch": "2026-12-18T12:06:33.807Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_13caebaede4f6305",
+      "timestamp": 1797593400000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Red Sea shipping: China and Yemen’s Houthis traded tanker passage for missile parts - Mereja",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiRkFVX3lxTFAwbkIzWFhTeTFRdlVWTjF3ZEktNXVoSkUyelJQWGdNN0VyOUp0U3pzcGVNenBNaWFRSmltN29IS2dhY0c3SWc?oc=5\" target=\"_blank\">Red Sea shipping: China and Yemen’s Houthis traded tanker passage for missile parts</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mereja</font>",
+      "tags": [
+        "missile",
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAwbkIzWFhTeTFRdlVWTjF3ZEktNXVoSkUyelJQWGdNN0VyOUp0U3pzcGVNenBNaWFRSmltN29IS2dhY0c3SWc?oc=5",
+      "feed_id": "gn-shipping-redsea",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-18T12:06:33.803Z"
+    },
     {
       "id": "rss_0dba67bb461e5861",
       "timestamp": 1797565560000,
@@ -10954,27 +10978,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-14T09:45:39.795Z"
-    },
-    {
-      "id": "rss_e57e1ec971ce37d5",
-      "timestamp": 1794514701000,
-      "source": "Reuters",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Yemen's Houthis say they attacked pumping station on Saudi Arabia's East-West oil pipeline - Reuters",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxPOHNyWUhKaHR2QmJXUjJ6S0xNdDZnZmpKRzJQak9SWVc3cmttUGVfbk13NzBZclpqNnp5N1JFc0JYakw2Wl9hV3BYdm1mMnJQR3BKRFI2Zzh3cVRhTFFxejBSVWtTMkt2WTRGRUxFSkVocF83aFlIOU10Vk11d29TRERPcnFVWHRJYktFOUlGU0x4c0Q0UWVtT3JkUE91ZVNPQ09NTnhaMGxJajZxQnkwWTFvTzN4WnNpMTBYalNZOHFZdnUtX1VHeUVR?oc=5\" target=\"_blank\">Yemen's Houthis say they attacked pumping station on Saudi Arabia's East-West oil pipeline</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOHNyWUhKaHR2QmJXUjJ6S0xNdDZnZmpKRzJQak9SWVc3cmttUGVfbk13NzBZclpqNnp5N1JFc0JYakw2Wl9hV3BYdm1mMnJQR3BKRFI2Zzh3cVRhTFFxejBSVWtTMkt2WTRGRUxFSkVocF83aFlIOU10Vk11d29TRERPcnFVWHRJYktFOUlGU0x4c0Q0UWVtT3JkUE91ZVNPQ09NTnhaMGxJajZxQnkwWTFvTzN4WnNpMTBYalNZOHFZdnUtX1VHeUVR?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.51,
-      "source_weight": 0.85,
-      "fetched_at": "2026-11-13T03:29:11.444Z"
     }
   ]
 }
