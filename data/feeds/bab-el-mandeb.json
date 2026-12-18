@@ -1,8 +1,54 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-18T02:32:32.411Z",
+  "last_fetch": "2026-12-18T03:05:50.590Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_1788367a16ba60ed",
+      "timestamp": 1797536904000,
+      "source": "OSINT",
+      "actor": "other",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "2 Indians among 4 missing as ship sinks in Gulf of Aden - The Tribune",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPd3NuR3FRbDctT3hlM0dZaDNmZURfaFFlYVpBenc4VlFrelRNQzBMbERPV2w3R1hkcVN5R0xwODV0REZZc3RCM0lBOHA3MlV3M19PcVA3bVkwWms1MlNHQjZuM1p1bk5kM0Q2a2F0N1JKU3F3ai0zdFlFSXBuNEZYcS01ZWlrTDJYTHdRdUc0RnE5Q1FmR3JWMFkxWHTSAaABQVVfeXFMT3NPLWhYa1VkZFZFb1NEZkJXODVtSHhXWkdxR0FNdFhYV3hDdzFHVEhmaGJlSk92bDNBVy04WkpVbkU5OXZkaE1feXhhZGRLT0Q0ZXNRZGN6Q0FiTG50bml4TEs1dFdYWWd6WnRDdzdLOFhVMXRBOXkzS2VRa3d1LWM4NkQ1eFRsWmp1aGg0S2ZwSlhaTmZQbkM1U19SOWpPbw?oc=5\" target=\"_blan",
+      "tags": [
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd3NuR3FRbDctT3hlM0dZaDNmZURfaFFlYVpBenc4VlFrelRNQzBMbERPV2w3R1hkcVN5R0xwODV0REZZc3RCM0lBOHA3MlV3M19PcVA3bVkwWms1MlNHQjZuM1p1bk5kM0Q2a2F0N1JKU3F3ai0zdFlFSXBuNEZYcS01ZWlrTDJYTHdRdUc0RnE5Q1FmR3JWMFkxWHTSAaABQVVfeXFMT3NPLWhYa1VkZFZFb1NEZkJXODVtSHhXWkdxR0FNdFhYV3hDdzFHVEhmaGJlSk92bDNBVy04WkpVbkU5OXZkaE1feXhhZGRLT0Q0ZXNRZGN6Q0FiTG50bml4TEs1dFdYWWd6WnRDdzdLOFhVMXRBOXkzS2VRa3d1LWM4NkQ1eFRsWmp1aGg0S2ZwSlhaTmZQbkM1U19SOWpPbw?oc=5",
+      "feed_id": "gn-shipping-redsea",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-18T03:05:50.585Z"
+    },
+    {
+      "id": "rss_aa9274ab2724ee99",
+      "timestamp": 1797536220000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "China sought safe transit from Houthis for Red Sea oil shipments: Report - Middle East Eye",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQX3UwWFRDQW9yQjVOMVJLQU1WRDEzNlBmYzVYV1lvTWdrb05INmdWejVOT3BwLS05SUMxNUdZM2lKc2l3NUxvTTZldXVtNFc2OHpFbExxUmE4aDQzX3JTQ3EwUko5eFg2SVZlb2dfbGozcU9JNjQ3b3lhRVdqQzltVEFWaEhDRHlRYlhpX0tSVURBWlduRWxjVlhBWHc0QQ?oc=5\" target=\"_blank\">China sought safe transit from Houthis for Red Sea oil shipments: Report</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Middle East Eye</font>",
+      "tags": [
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX3UwWFRDQW9yQjVOMVJLQU1WRDEzNlBmYzVYV1lvTWdrb05INmdWejVOT3BwLS05SUMxNUdZM2lKc2l3NUxvTTZldXVtNFc2OHpFbExxUmE4aDQzX3JTQ3EwUko5eFg2SVZlb2dfbGozcU9JNjQ3b3lhRVdqQzltVEFWaEhDRHlRYlhpX0tSVURBWlduRWxjVlhBWHc0QQ?oc=5",
+      "feed_id": "gn-shipping-redsea",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-18T03:05:50.584Z"
+    },
     {
       "id": "rss_6df1efc419296b21",
       "timestamp": 1797519397000,
@@ -178,6 +224,29 @@
       "confidence": 0.48,
       "source_weight": 0.8,
       "fetched_at": "2026-12-17T14:04:11.772Z"
+    },
+    {
+      "id": "rss_0b026ac84f88790c",
+      "timestamp": 1797502320000,
+      "source": "OSINT",
+      "actor": "other",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Attack sinks tanker in Gulf of Aden, 2 Indians missing - The Indian Express",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxQc19HUHFEMjdWZEhfc2ZpQnF2RFpVWG0yWi1TcjlvWEp5TURaVmY2dGw2TTJiZmtObWkwVm9SME50VGVHYTVZckZkbWJmNWhybmlrc0k0LW1rZi1PUG1FZEUwVXktN2M0X2FWWk1nX0FiTk0tRWlKc1AwaWN1NE5oQTA3LTdzSXlMeWY1YktjY0MzNmtmN291ajVsbmU2c1lITVFtY000UnlJbUlFeXd2eTltSm43R1gweHc0TkwxTVByUzZEU0o40gHOAUFVX3lxTFAtb2txdGw4SVREQ1ZERGdaelNvZkdKaHFXRUpoSWhJMHZPQ1VJY3dReUc0NC0yc1l5anNmMkQzX1k4Ql9leW16TGVNVEJzYzJFX0h6clVBZWtSS01hZUlra2VueEZGZWw5SGpZYW11X2RNSXhScGtXQ1hhWXk0RW9nS3Z0eF",
+      "tags": [
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc19HUHFEMjdWZEhfc2ZpQnF2RFpVWG0yWi1TcjlvWEp5TURaVmY2dGw2TTJiZmtObWkwVm9SME50VGVHYTVZckZkbWJmNWhybmlrc0k0LW1rZi1PUG1FZEUwVXktN2M0X2FWWk1nX0FiTk0tRWlKc1AwaWN1NE5oQTA3LTdzSXlMeWY1YktjY0MzNmtmN291ajVsbmU2c1lITVFtY000UnlJbUlFeXd2eTltSm43R1gweHc0TkwxTVByUzZEU0o40gHOAUFVX3lxTFAtb2txdGw4SVREQ1ZERGdaelNvZkdKaHFXRUpoSWhJMHZPQ1VJY3dReUc0NC0yc1l5anNmMkQzX1k4Ql9leW16TGVNVEJzYzJFX0h6clVBZWtSS01hZUlra2VueEZGZWw5SGpZYW11X2RNSXhScGtXQ1hhWXk0RW9nS3Z0eFR0eUZtZTJPWUc0Y2JrRnFhUjdtaEtnWHgyTU5MazV0NXFGMGRCa3RKaUliV0JnR2l4WDNUaGR5Unh2Q0RIUjdHSTdpZkgxNS1R?oc=5",
+      "feed_id": "gn-shipping-redsea",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-18T03:05:50.585Z"
     },
     {
       "id": "rss_785ba06b989cf1d3",
@@ -10911,76 +10980,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-12T01:37:47.441Z"
-    },
-    {
-      "id": "rss_bd700543ee564562",
-      "timestamp": 1794430671000,
-      "source": "Reuters",
-      "actor": "houthi",
-      "action_type": "defensive",
-      "intensity": 2,
-      "text_summary": "Saudi Arabia intercepts Houthi missiles, drones; group denies targeting Mecca - Reuters",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxNa0VablB0SWViZWpCRFg4bC0yX2ZTM19HNmFFVUdqVVlwbWRuRjdpSnNXZ3liU04zeTYyZWJPSlhLeEVRTUlMS0N2SnlPdEpINzVHUTJjRXJjd3RKdEZMLS14czdZSlpjcWlJWm95bFpTNHgxblNSVlFyLWhsQ0JncVFZRGRmQ0p6cDZQRGRtNlh6LWxnVXlLRkJyelFzdTFoM285d2tQZTJvS1BkYkRzLVZwUERKc2pHbVBqOUZDSmFRbGJ4TmpmQVExbnEzOTQ?oc=5\" target=\"_blank\">Saudi Arabia intercepts Houthi missiles, drones; group denies targeting Mecca</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "tags": [
-        "missile",
-        "drone"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNa0VablB0SWViZWpCRFg4bC0yX2ZTM19HNmFFVUdqVVlwbWRuRjdpSnNXZ3liU04zeTYyZWJPSlhLeEVRTUlMS0N2SnlPdEpINzVHUTJjRXJjd3RKdEZMLS14czdZSlpjcWlJWm95bFpTNHgxblNSVlFyLWhsQ0JncVFZRGRmQ0p6cDZQRGRtNlh6LWxnVXlLRkJyelFzdTFoM285d2tQZTJvS1BkYkRzLVZwUERKc2pHbVBqOUZDSmFRbGJ4TmpmQVExbnEzOTQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.51,
-      "source_weight": 0.85,
-      "fetched_at": "2026-11-12T01:37:47.440Z"
-    },
-    {
-      "id": "rss_c18bab0a5ab87a85",
-      "timestamp": 1794423387000,
-      "source": "OSINT",
-      "actor": "iran",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Middle East latest: Iran warns of domestic gas shortages from war this winter - The National",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOX1E2VFlpWERDcU1PanZ2RkFFbXN6OFJvZ2ljaUdxVjAzemJXZFlRcTFpMEZyc1FBWE9zQ1JWUy1kUHBpdHZYM2xUbDVWUHRiUEZLRjBFWGtYMUFYeExqQzdXa2lqbWl0clBvLVRXZGZqRzZ2Uk00WmlGT1hnSEZBdWFOa1ljT045RUthemFUcDhjdm1EODNtNDUtdW5SOWxpeFZPMQ?oc=5\" target=\"_blank\">Middle East latest: Iran warns of domestic gas shortages from war this winter</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The National</font>",
-      "tags": [
-        "iran-proxy"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX1E2VFlpWERDcU1PanZ2RkFFbXN6OFJvZ2ljaUdxVjAzemJXZFlRcTFpMEZyc1FBWE9zQ1JWUy1kUHBpdHZYM2xUbDVWUHRiUEZLRjBFWGtYMUFYeExqQzdXa2lqbWl0clBvLVRXZGZqRzZ2Uk00WmlGT1hnSEZBdWFOa1ljT045RUthemFUcDhjdm1EODNtNDUtdW5SOWxpeFZPMQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-11T19:29:38.886Z"
-    },
-    {
-      "id": "rss_60d1562882032384",
-      "timestamp": 1794409620000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "defensive",
-      "intensity": 2,
-      "text_summary": "Saudi air defences intercept Houthi cruise missiles launched toward Riyadh - Middle East Eye",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxPS3l2UFJMU2VNbFVKZFNyckZZNTFUOEVHcXJmTXFkaHN1djZzb3RKM1hma0RQUDU4MjNtNDl1NmkzVVBOc0wzbjZRXzVlUU1KTW5CUmZ0aDQtLXU3VXBhd2ZzcWZ5aUhfSkJDdl9WRnlGSElsUjNoYnlzWXIzeFdRaE9MOTdjZG55VUVOTThQSFpyaXhXNWYtSk9pVmtpRjVhUHFtLU5wWDg1MU02cmxuSEZUdndBU0dSMVVmcU9maVhSdw?oc=5\" target=\"_blank\">Saudi air defences intercept Houthi cruise missiles launched toward Riyadh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Middle East Eye</font>",
-      "tags": [
-        "missile"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPS3l2UFJMU2VNbFVKZFNyckZZNTFUOEVHcXJmTXFkaHN1djZzb3RKM1hma0RQUDU4MjNtNDl1NmkzVVBOc0wzbjZRXzVlUU1KTW5CUmZ0aDQtLXU3VXBhd2ZzcWZ5aUhfSkJDdl9WRnlGSElsUjNoYnlzWXIzeFdRaE9MOTdjZG55VUVOTThQSFpyaXhXNWYtSk9pVmtpRjVhUHFtLU5wWDg1MU02cmxuSEZUdndBU0dSMVVmcU9maVhSdw?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-11T19:29:38.885Z"
     }
   ]
 }
