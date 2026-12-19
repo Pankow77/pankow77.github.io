@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-19T07:32:28.056Z",
+  "last_fetch": "2026-12-19T08:05:33.016Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_f327d2164373692d",
+      "timestamp": 1797665350000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Houthis attack second power facility in Saudi Arabia’s Jazan region - www.daily-sun.com",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZGhnN2pYS0RuU2RseHhGdmMwcW9WcFEzRTl3Qkphd2V5OVQ4TjZ6R2xfTHVtU3ZkQlUzRUxQUjhKallXb0h5UGY1M0hwRHFoT0tyX0R1MUg3WWlwTDdMT28yR3o2TllmNDVaaUJoVW10clFfU1FIajZCLXdXUXZpUm54OVJwc19vVWxjblF1ei1qLTgtYmdfQktvNEw4bEh4aTZBdVN0b254Zw?oc=5\" target=\"_blank\">Houthis attack second power facility in Saudi Arabia’s Jazan region</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.daily-sun.com</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZGhnN2pYS0RuU2RseHhGdmMwcW9WcFEzRTl3Qkphd2V5OVQ4TjZ6R2xfTHVtU3ZkQlUzRUxQUjhKallXb0h5UGY1M0hwRHFoT0tyX0R1MUg3WWlwTDdMT28yR3o2TllmNDVaaUJoVW10clFfU1FIajZCLXdXUXZpUm54OVJwc19vVWxjblF1ei1qLTgtYmdfQktvNEw4bEh4aTZBdVN0b254Zw?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-19T08:05:31.693Z"
+    },
     {
       "id": "rss_74f106d17256e302",
       "timestamp": 1797641833000,
@@ -10958,29 +10979,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-14T02:34:14.889Z"
-    },
-    {
-      "id": "rss_9beeccd263a657e4",
-      "timestamp": 1794560331000,
-      "source": "OSINT",
-      "actor": "iran",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Iran Update, November 12, 2026 - Institute for the Study of War",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxOdHcyZlo4SkRZcEItV1JzVnRmZDdSTGJTTkRLNzJ4WldhZFlKVUtzc0xOOVlnOE00QjVsR3hkRjZsOGlJemJqLUpJdjItRUFjc0tvbTVPdE10M3VqRXdxYVR2ck5vWHZZTVB6UkczZVR5bnBPdVgxZllUbUIzYWIxcVNZcTRBUQ?oc=5\" target=\"_blank\">Iran Update, November 12, 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Institute for the Study of War</font>",
-      "tags": [
-        "iran-proxy"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdHcyZlo4SkRZcEItV1JzVnRmZDdSTGJTTkRLNzJ4WldhZFlKVUtzc0xOOVlnOE00QjVsR3hkRjZsOGlJemJqLUpJdjItRUFjc0tvbTVPdE10M3VqRXdxYVR2ck5vWHZZTVB6UkczZVR5bnBPdVgxZllUbUIzYWIxcVNZcTRBUQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-15T07:28:39.984Z"
     }
   ]
 }
