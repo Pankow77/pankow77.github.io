@@ -1,8 +1,31 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-19T02:05:28.462Z",
+  "last_fetch": "2026-12-19T02:32:45.314Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_d1e330c6479fe65e",
+      "timestamp": 1797620834000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Houthis attack electricity distribution station in Saudi Arabia’s Jazan: Coalition - Anadolu Ajansı",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQaUNFWGJfaXBwdHlzMW9BaDF0X3EwTVJTYXRqWDdVWXFSbW9OelJnVnJwZG9DcXJpNHFvSXNTaTVfTkdQb1diOVZhSXJUcEdXbTJ4SFlBN0ZQX3VTV0VieUxIU3pUYWRmck1sM29lb2NLRHdtbWROSmswaTM0THI5eUM4cDhGYTN1TF9NUU40N1hKZnd1NW02MlJqSzBZWWptcWhSSXNGXzFCUWg3V0djVXFnN2tyQnNNaGNRbkhtZw?oc=5\" target=\"_blank\">Houthis attack electricity distribution station in Saudi Arabia’s Jazan: Coalition</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anadolu Ajansı</font>",
+      "tags": [
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaUNFWGJfaXBwdHlzMW9BaDF0X3EwTVJTYXRqWDdVWXFSbW9OelJnVnJwZG9DcXJpNHFvSXNTaTVfTkdQb1diOVZhSXJUcEdXbTJ4SFlBN0ZQX3VTV0VieUxIU3pUYWRmck1sM29lb2NLRHdtbWROSmswaTM0THI5eUM4cDhGYTN1TF9NUU40N1hKZnd1NW02MlJqSzBZWWptcWhSSXNGXzFCUWg3V0djVXFnN2tyQnNNaGNRbkhtZw?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-19T02:32:43.688Z"
+    },
     {
       "id": "rss_13caebaede4f6305",
       "timestamp": 1797593400000,
@@ -10954,29 +10977,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-13T03:29:11.445Z"
-    },
-    {
-      "id": "rss_48ab0a8ceb84ddb7",
-      "timestamp": 1794535497000,
-      "source": "OSINT",
-      "actor": "iran",
-      "action_type": "warning",
-      "intensity": 4,
-      "text_summary": "Iran Update: November 12, 2026 - Critical Threats",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE5Wc1N0QWJiVExEeE1taFJSXy1mUTJIUVJuRTM0ZVRQdGJtLVR3d3dsWVB0OWlrR204VFZDQWJkRzFSRmw2OTFtYVlOOXFfd0RTMWFqRmc0YUxsNmFlS3pTVHR5SjFNcFRQTVZvS2lvcE1JR013S1VhOA?oc=5\" target=\"_blank\">Iran Update: November 12, 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Critical Threats</font>",
-      "tags": [
-        "iran-proxy"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Wc1N0QWJiVExEeE1taFJSXy1mUTJIUVJuRTM0ZVRQdGJtLVR3d3dsWVB0OWlrR204VFZDQWJkRzFSRmw2OTFtYVlOOXFfd0RTMWFqRmc0YUxsNmFlS3pTVHR5SjFNcFRQTVZvS2lvcE1JR013S1VhOA?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-13T11:26:21.892Z"
     }
   ]
 }
