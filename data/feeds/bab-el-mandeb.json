@@ -1,8 +1,31 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-19T07:04:26.549Z",
+  "last_fetch": "2026-12-19T07:32:28.056Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_74f106d17256e302",
+      "timestamp": 1797641833000,
+      "source": "OSINT",
+      "actor": "other",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Eight nations call for end to attacks on shipping in Black Sea, Hormuz and Red Sea - Arab News PK",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQekJ5RHY3N1FUelVJaExYZHNPTGxkUHhJcklsWmFkX0JvclItazk0YmkxdDl3VS1tUG16UDkzaXE1Y0F1YTRvclpVbXl3ZmNUZUdGM3BEUXR2RWp3VWstLXNhbGZVajJqVnRKaGM5ZFY0XzM2LVFFZzIzanZWbmk0bGE1S29EZk9QeHd0UXhqNWVvM3pLR0RLNmJYMWdrVTg2ZVJOWFRSMEZOLUtzZmlwd2JSel9TQ0FOWmNPa3hhMA?oc=5\" target=\"_blank\">Eight nations call for end to attacks on shipping in Black Sea, Hormuz and Red Sea</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Arab News PK</font>",
+      "tags": [
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQekJ5RHY3N1FUelVJaExYZHNPTGxkUHhJcklsWmFkX0JvclItazk0YmkxdDl3VS1tUG16UDkzaXE1Y0F1YTRvclpVbXl3ZmNUZUdGM3BEUXR2RWp3VWstLXNhbGZVajJqVnRKaGM5ZFY0XzM2LVFFZzIzanZWbmk0bGE1S29EZk9QeHd0UXhqNWVvM3pLR0RLNmJYMWdrVTg2ZVJOWFRSMEZOLUtzZmlwd2JSel9TQ0FOWmNPa3hhMA?oc=5",
+      "feed_id": "gn-shipping-redsea",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-19T07:32:28.051Z"
+    },
     {
       "id": "rss_72c2287fc1d7f605",
       "timestamp": 1797629400000,
@@ -70,6 +93,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-18T12:06:33.803Z"
+    },
+    {
+      "id": "rss_d20cf0ee31980e1c",
+      "timestamp": 1797592177000,
+      "source": "OSINT",
+      "actor": "other",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Saudi-linked tanker burns in Gulf of Aden, Indians feared missing - The Siasat Daily",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQOXFENUxEaEJsZ3VPTTA0ZGp1VzlCMXM5TjJlOFlkWVZ6dDRZREdpeFNFVVlORV9nYmFxOUFzTFlLdWtNNDZkOVREdTg0SDVCQ2lsZDRvRk5PSVEySnJZQ2F6OXJQc1NieHlXa05qdWNnTzRyTnU2UkRvLU96SVRuX2dzZGN1Yzd6QVB2bjJtMmMzcUlxMm1JVmN4cHLSAaIBQVVfeXFMT2NLb0dFZXQwdVlzOVpVbERMVGFfMnJ3MENLeFl4MnB2V0REYk9iMXkxYXNJTnpLRjBBWkZtcDhKTTBra2Q2b1J1ZWVDMk0waG5fVjdCMUFfMUNOVjB5TEFFN3YtSGpSWFd0REdzcS1LR1d4OWxNVnJJNDVMVDdBRk5HWjBsbWRiMm9vbk9mV2ZyZlotMU13LUlwdHd0am5kX3JR?oc=5\" target=\"_bl",
+      "tags": [
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOXFENUxEaEJsZ3VPTTA0ZGp1VzlCMXM5TjJlOFlkWVZ6dDRZREdpeFNFVVlORV9nYmFxOUFzTFlLdWtNNDZkOVREdTg0SDVCQ2lsZDRvRk5PSVEySnJZQ2F6OXJQc1NieHlXa05qdWNnTzRyTnU2UkRvLU96SVRuX2dzZGN1Yzd6QVB2bjJtMmMzcUlxMm1JVmN4cHLSAaIBQVVfeXFMT2NLb0dFZXQwdVlzOVpVbERMVGFfMnJ3MENLeFl4MnB2V0REYk9iMXkxYXNJTnpLRjBBWkZtcDhKTTBra2Q2b1J1ZWVDMk0waG5fVjdCMUFfMUNOVjB5TEFFN3YtSGpSWFd0REdzcS1LR1d4OWxNVnJJNDVMVDdBRk5HWjBsbWRiMm9vbk9mV2ZyZlotMU13LUlwdHd0am5kX3JR?oc=5",
+      "feed_id": "gn-shipping-redsea",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-19T07:32:28.052Z"
     },
     {
       "id": "rss_d5f569d69b2f1d70",
@@ -10935,48 +10981,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-15T07:28:39.984Z"
-    },
-    {
-      "id": "rss_9e52b317858b0215",
-      "timestamp": 1794551510000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Saudi oil production holds up despite rising Houthi attacks - Arabian Gulf Business Insight | AGBI",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQRFkxTFM2NGtsUUkwZG5HaldzZ1BwVk84cG9TRHFyVjN3WEt4bWRfMU51RzMxUnlDOWx3WmJVZGVHLXFud2wyc1l1YkhtTFg5TW5kTzV5d25RMXpCaUk0Qm1aeDhBem52S2sxdUYteC1hUjgzS1gyS0pHcVcySXZCSExNN1BIR2djOGljSTNxSnpBQndsdmRUSEVDdHR4NWtXTUptSmNIbG1FTGZoM3E0?oc=5\" target=\"_blank\">Saudi oil production holds up despite rising Houthi attacks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Arabian Gulf Business Insight | AGBI</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRFkxTFM2NGtsUUkwZG5HaldzZ1BwVk84cG9TRHFyVjN3WEt4bWRfMU51RzMxUnlDOWx3WmJVZGVHLXFud2wyc1l1YkhtTFg5TW5kTzV5d25RMXpCaUk0Qm1aeDhBem52S2sxdUYteC1hUjgzS1gyS0pHcVcySXZCSExNN1BIR2djOGljSTNxSnpBQndsdmRUSEVDdHR4NWtXTUptSmNIbG1FTGZoM3E0?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-13T11:26:21.892Z"
-    },
-    {
-      "id": "rss_d3028a5445f2ccbf",
-      "timestamp": 1794548837000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Houthi attack fears force U.S. team to abandon Qatar U-17 FIFA World Cup - Peoples Gazette Nigeria",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOV3draGhwNXhjYmpBcnF6emZqd3RObVN5WlBvNEV4WFkzYmhnREp2SG92UWlSNkdkcTYyWXZacDlIRTFxV2RxUmF2MGs5UEJmbWZGeTFuSTI1YWNQT25IODdlSzBLRExJcTBvR3JvMjZsWFZkTHllbG5TbzNJb0h6WWdJMEhVYW9qRTRSVXIxMnFiTmxjQ2lrQVQ3cw?oc=5\" target=\"_blank\">Houthi attack fears force U.S. team to abandon Qatar U-17 FIFA World Cup</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Peoples Gazette Nigeria</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV3draGhwNXhjYmpBcnF6emZqd3RObVN5WlBvNEV4WFkzYmhnREp2SG92UWlSNkdkcTYyWXZacDlIRTFxV2RxUmF2MGs5UEJmbWZGeTFuSTI1YWNQT25IODdlSzBLRExJcTBvR3JvMjZsWFZkTHllbG5TbzNJb0h6WWdJMEhVYW9qRTRSVXIxMnFiTmxjQ2lrQVQ3cw?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-13T11:26:21.892Z"
     }
   ]
 }
