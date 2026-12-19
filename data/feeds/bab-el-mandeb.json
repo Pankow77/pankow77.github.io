@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-19T11:32:32.705Z",
+  "last_fetch": "2026-12-19T12:05:48.035Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -90,6 +90,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-19T02:32:43.688Z"
+    },
+    {
+      "id": "rss_d50630db5cfae51b",
+      "timestamp": 1797620400000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Houthis attacked power distribution station in Jazan, Saudi-led coalition says - Al Arabiya English",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPNnp2aVV5RTFuM3lyc0xFQndHWjJNSi1NX3FwVk5nX0tlVEVDT0FRMFdZNGZTcDRUaXBJVFBqUmlVUUkzRzk0YmZUMUhpU0JGZ1BDbHUzeFZMZVJOZDFMaUNpUmE4bkVjN3Z5d1FuYlRDREVvQjZxR0o3eVNFY2J1MEdwaFRxanA4ZVZlWm5WVE45SmR6MHRyU2hjeW82NnpIRHg2Zk5TTUM1dDZmRUdqekdDMnpHSUpIU19VeWJKbHBlTzJUSDd5YjB6cHRUQmvSAdQBQVVfeXFMTVpUNzVxclc0QlZZSVoyWUh0XzI2dllLa19wNjhaYmRmcmZLeFkxYkJWM20wZFVtV3JMY2Y5OXlKX0RKMjVoODN1RndmZzlMX3NYckVBQ3ZFMndpMDJGekZxVHdfV213QmJlQlJOSXAxb0FUNVlZaE5Qdlk5VG",
+      "tags": [
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNnp2aVV5RTFuM3lyc0xFQndHWjJNSi1NX3FwVk5nX0tlVEVDT0FRMFdZNGZTcDRUaXBJVFBqUmlVUUkzRzk0YmZUMUhpU0JGZ1BDbHUzeFZMZVJOZDFMaUNpUmE4bkVjN3Z5d1FuYlRDREVvQjZxR0o3eVNFY2J1MEdwaFRxanA4ZVZlWm5WVE45SmR6MHRyU2hjeW82NnpIRHg2Zk5TTUM1dDZmRUdqekdDMnpHSUpIU19VeWJKbHBlTzJUSDd5YjB6cHRUQmvSAdQBQVVfeXFMTVpUNzVxclc0QlZZSVoyWUh0XzI2dllLa19wNjhaYmRmcmZLeFkxYkJWM20wZFVtV3JMY2Y5OXlKX0RKMjVoODN1RndmZzlMX3NYckVBQ3ZFMndpMDJGekZxVHdfV213QmJlQlJOSXAxb0FUNVlZaE5Qdlk5VGQ1clZudUtPb3NXekk2NDNxVmRfY28zZEMzTHBYOF9SbnBlZld0MXEwcVRpMmVxcUNCY0FoUHN4OW1aTXd0bFBzUUluWFliSklVWmtHS1BZUzZxeTZLdmI?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-19T12:05:46.683Z"
     },
     {
       "id": "rss_13caebaede4f6305",
@@ -10955,30 +10978,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-13T18:38:50.274Z"
-    },
-    {
-      "id": "rss_a2de37127baf6015",
-      "timestamp": 1794561063000,
-      "source": "OSINT",
-      "actor": "iran",
-      "action_type": "defensive",
-      "intensity": 2,
-      "text_summary": "Middle East latest: US says it shot down Iranian drones launched toward Bahrain - The National",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPbHpya1kzWkI5N2YyUmx5cl9nOGJWV1lldzUyN0ZqcVRyQW11LW00TVRJQjA4d2ExS1VGWXduYmxPZjBOclZXamg1TWFHZ3FnSHpDcXRrd3RwUE5mQjhVYWhQdGsxcFBVaXpfdmJmcDc3T052cHFvUGN1RUJqZ1NiZ01WNFFIam1KZlFtRDRJMDRVclRJTmU4?oc=5\" target=\"_blank\">Middle East latest: US says it shot down Iranian drones launched toward Bahrain</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The National</font>",
-      "tags": [
-        "iran-proxy",
-        "drone"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbHpya1kzWkI5N2YyUmx5cl9nOGJWV1lldzUyN0ZqcVRyQW11LW00TVRJQjA4d2ExS1VGWXduYmxPZjBOclZXamg1TWFHZ3FnSHpDcXRrd3RwUE5mQjhVYWhQdGsxcFBVaXpfdmJmcDc3T052cHFvUGN1RUJqZ1NiZ01WNFFIam1KZlFtRDRJMDRVclRJTmU4?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-14T02:34:14.889Z"
     }
   ]
 }
