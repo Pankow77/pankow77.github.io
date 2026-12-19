@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-19T18:32:35.004Z",
+  "last_fetch": "2026-12-19T19:03:39.310Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_342568fc546fc424",
+      "timestamp": 1797705746000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Arab Parliament Condemns Houthi Attack on Saudi Energy Infrastructure - وكالة خبر للأنباء",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VSXdRb0pnSUhGcGhlY1MtV1VGWkE5U3RNRkhqbWoyZS1pMTZSYlN6OVVrMGJDMFF4WEVpMUxqeVpRcmV4dFdGMnJITGxBSmc2MGN2U2lxOA?oc=5\" target=\"_blank\">Arab Parliament Condemns Houthi Attack on Saudi Energy Infrastructure</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">وكالة خبر للأنباء</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VSXdRb0pnSUhGcGhlY1MtV1VGWkE5U3RNRkhqbWoyZS1pMTZSYlN6OVVrMGJDMFF4WEVpMUxqeVpRcmV4dFdGMnJITGxBSmc2MGN2U2lxOA?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-19T19:03:38.036Z"
+    },
     {
       "id": "rss_4e74d7131f78c292",
       "timestamp": 1797695994000,
@@ -10953,27 +10974,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-14T16:19:32.826Z"
-    },
-    {
-      "id": "rss_62e4e5436524a696",
-      "timestamp": 1794648328000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "defensive",
-      "intensity": 2,
-      "text_summary": "Yemen government-aligned forces say they repelled Houthi attack in Lahij — Anadolu Agency - UA.NEWS",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLWx1Nm9kb0tQSHpYcUlXdUVWQVdsYlJxR1l3aWJkVVpVaV9BZTZBZXF5NVVrX0JRbmk1bXZWc2pmZ2FmWWctRnFSb1NLNkFFWkV4Um9ldlIwaEpuUWZaWkd4ck1LRjZZX1dfSmZuUVd0c0V5WjRMYWtiZmVLM0hfeGJ5NnE0U085aERJeGU4Tmtpa1ZYd0RVSi1GM21GMHBTZHVrQnk0RjZDWnV0R0ZPeFJGQksxNVdtbUtWUWRxeDJqdW8?oc=5\" target=\"_blank\">Yemen government-aligned forces say they repelled Houthi attack in Lahij — Anadolu Agency</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UA.NEWS</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLWx1Nm9kb0tQSHpYcUlXdUVWQVdsYlJxR1l3aWJkVVpVaV9BZTZBZXF5NVVrX0JRbmk1bXZWc2pmZ2FmWWctRnFSb1NLNkFFWkV4Um9ldlIwaEpuUWZaWkd4ck1LRjZZX1dfSmZuUVd0c0V5WjRMYWtiZmVLM0hfeGJ5NnE0U085aERJeGU4Tmtpa1ZYd0RVSi1GM21GMHBTZHVrQnk0RjZDWnV0R0ZPeFJGQksxNVdtbUtWUWRxeDJqdW8?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-14T09:45:39.795Z"
     }
   ]
 }
