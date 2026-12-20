@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-20T16:35:55.352Z",
+  "last_fetch": "2026-12-20T17:05:42.393Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -73,6 +73,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-20T14:06:40.767Z"
+    },
+    {
+      "id": "rss_d6340a85ace5b6a4",
+      "timestamp": 1797771995000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 3,
+      "text_summary": "Saudi coalition reports Houthi attack on Jeddah liquefied petroleum gas firm; Yemen group says 4 killed in Saudi strikes - The Times of Israel",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi-AFBVV95cUxPbnhBQVVCc25FM1YtVW9XejJEVWJncVpEdzdDdVJKaGdHd0RHMDBtaFUzX1dhbHNqNDNtdnVZUkF4LVR4Q2NqSElMU184S1RvRWhjaDJLZVdCNTdPV01zLXIxemE5dnZTNUNRTUNGeF9KVnd1UG5RazkwcUtYUmdsc01kQzREd2dNdjdJcGhidnQ1dkxvbzdIcW5vdkRMN295QTV5bGdzNEx5czBiOHJDYTlfUnp5VzRKU0xNeTA5cmhLNlZvdFdqdWtVNEpNT2QwLVpyWEt0QXlnZ1gtQlVPR3RLMk1NcE54NU5Fbi1STVNFbkJFYkxWaA?oc=5\" target=\"_blank\">Saudi coalition reports Houthi attack on Jeddah liquefied petroleum gas firm; Yemen group say",
+      "tags": [
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPbnhBQVVCc25FM1YtVW9XejJEVWJncVpEdzdDdVJKaGdHd0RHMDBtaFUzX1dhbHNqNDNtdnVZUkF4LVR4Q2NqSElMU184S1RvRWhjaDJLZVdCNTdPV01zLXIxemE5dnZTNUNRTUNGeF9KVnd1UG5RazkwcUtYUmdsc01kQzREd2dNdjdJcGhidnQ1dkxvbzdIcW5vdkRMN295QTV5bGdzNEx5czBiOHJDYTlfUnp5VzRKU0xNeTA5cmhLNlZvdFdqdWtVNEpNT2QwLVpyWEt0QXlnZ1gtQlVPR3RLMk1NcE54NU5Fbi1STVNFbkJFYkxWaA?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-20T17:05:41.154Z"
     },
     {
       "id": "rss_9494b458cad0132c",
@@ -10959,27 +10982,6 @@
       "origin": "rss",
       "confidence": 0.3,
       "source_weight": 0.5,
-      "fetched_at": "2026-11-15T14:55:16.937Z"
-    },
-    {
-      "id": "rss_fb35151232e4211e",
-      "timestamp": 1794749098000,
-      "source": "Reuters",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Yemeni government force retreats from strait in major setback in war against Houthis - Reuters",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQVW9oR0pfVGQ2U3NYTWdTRktiZ1Z4TUFnb0UyUHJ0MTJ0ejVtQU12anZRTDg1ZmQ1cGlaS3VaUWYtM3MzdlBEcVRnVVZ1T2RONmtzMVg2SFRHeWRGQXVHb01WR1NCd1pwNXo3R0c3dWRwTHlaSXFYWlctYjhSWlVWb3BXSGNqdEdlMERpYVNQaEVfRUpmRFhWSURlcVFhNmNMekNlMy1XbDNEZVphNDJEQlA4T0pkYmFQZjlHdlBFaEtfYnpBRTE3X0E1elZXQQ?oc=5\" target=\"_blank\">Yemeni government force retreats from strait in major setback in war against Houthis</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVW9oR0pfVGQ2U3NYTWdTRktiZ1Z4TUFnb0UyUHJ0MTJ0ejVtQU12anZRTDg1ZmQ1cGlaS3VaUWYtM3MzdlBEcVRnVVZ1T2RONmtzMVg2SFRHeWRGQXVHb01WR1NCd1pwNXo3R0c3dWRwTHlaSXFYWlctYjhSWlVWb3BXSGNqdEdlMERpYVNQaEVfRUpmRFhWSURlcVFhNmNMekNlMy1XbDNEZVphNDJEQlA4T0pkYmFQZjlHdlBFaEtfYnpBRTE3X0E1elZXQQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.51,
-      "source_weight": 0.85,
       "fetched_at": "2026-11-15T14:55:16.937Z"
     }
   ]
