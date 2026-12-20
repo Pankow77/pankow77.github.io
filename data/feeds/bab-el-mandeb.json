@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-20T01:04:52.788Z",
+  "last_fetch": "2026-12-20T01:33:59.001Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_f95a03a4912dd81d",
+      "timestamp": 1797707508000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Qatar condemns Houthi attack on Saudi power distribution station - https://www.newsage.in/",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFAxNTdLd29sOVV6bGFrSXhid25KcXJGR1lxUkxFc0ZFb21LaVdtZkJlSFpsMVduRVdxVXgyb2tDb210NTl3UUhVeW5Ka19hdjQ0RTB3ZU4xSy1abHVGSFNsbmR4LWtmV0JIb0RxX2xtOEl3d1RrM0FNZnQwWQ?oc=5\" target=\"_blank\">Qatar condemns Houthi attack on Saudi power distribution station</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://www.newsage.in/</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxNTdLd29sOVV6bGFrSXhid25KcXJGR1lxUkxFc0ZFb21LaVdtZkJlSFpsMVduRVdxVXgyb2tDb210NTl3UUhVeW5Ka19hdjQ0RTB3ZU4xSy1abHVGSFNsbmR4LWtmV0JIb0RxX2xtOEl3d1RrM0FNZnQwWQ?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-20T01:33:57.622Z"
+    },
     {
       "id": "rss_342568fc546fc424",
       "timestamp": 1797705746000,
@@ -10948,27 +10969,6 @@
         "geo"
       ],
       "article_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUeTJZMHBKMTBlVFdiNi12OUlLc1ZLa2hWOVZLME9iR3dsQlhfbTl2Wk1jUWFNRjN4clFUa09PSVctWV8xYU5kS2VXaVp3UDdycV9COVRXWkNoQQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-14T16:19:32.826Z"
-    },
-    {
-      "id": "rss_2a48d03b25fa51b4",
-      "timestamp": 1794653700000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Yemen’s government-aligned forces repel Houthi attack as fighting has displaced over 340,000 people - Middle East Monitor",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNjNQN2x2ejV0WUg4dXowRG9MZHltQjJEbGcxWFB0ekhRR0R6bTNENWhqVnJCUnBpWmlEbFpldUF4dnhJTXdUb1Jqa20tX1RJUVRTWGp3ZVBST3hWbl90UThCNExnRS1UXzFMWjY5dldJaDF2c0hfSzAyR1N5QlNUU0ExbTh5ZWdvSkZRcm9HQk5vOW82T2R4cjFtd20wV0t6bFF2ZVpwd2JWa1VIaTVxZVFDekFGbldaYlk4Q3NwazU2UG5lcXlPcFNDQlRkQjhpODBqNktiVnXSAd4BQVVfeXFMTnNEcHBmall0NFJwRFVwUGFrOWVUU040WG4xU2hieFVpdEFwcmt3ZkFRODJCMWNtMS0wNHY5M3NaTWY3ZnZ6NU41cE91aTBLbDdBdlNwU1pQSTFXazJUR2dSaDVoZm9fWGxtUVUyZDhFZUx2OH",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNjNQN2x2ejV0WUg4dXowRG9MZHltQjJEbGcxWFB0ekhRR0R6bTNENWhqVnJCUnBpWmlEbFpldUF4dnhJTXdUb1Jqa20tX1RJUVRTWGp3ZVBST3hWbl90UThCNExnRS1UXzFMWjY5dldJaDF2c0hfSzAyR1N5QlNUU0ExbTh5ZWdvSkZRcm9HQk5vOW82T2R4cjFtd20wV0t6bFF2ZVpwd2JWa1VIaTVxZVFDekFGbldaYlk4Q3NwazU2UG5lcXlPcFNDQlRkQjhpODBqNktiVnXSAd4BQVVfeXFMTnNEcHBmall0NFJwRFVwUGFrOWVUU040WG4xU2hieFVpdEFwcmt3ZkFRODJCMWNtMS0wNHY5M3NaTWY3ZnZ6NU41cE91aTBLbDdBdlNwU1pQSTFXazJUR2dSaDVoZm9fWGxtUVUyZDhFZUx2OHJvVENQMnhIampFa0pVODhwQ2t4WTFhRWNwQzZ3T3RnU1dLcGhCLXJGeC0xd2IwYUZLY2dBVzZlQl9HRXAyMGFFeWdmaU9JNV9IZWZLRmJwd0YzRlN3UnBYN2MxdU0zdEdJSVVBNFh6Q2hB?oc=5",
       "feed_id": "gn-redsea-houthi",
       "origin": "rss",
       "confidence": 0.3,
