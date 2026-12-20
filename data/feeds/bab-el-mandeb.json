@@ -1,8 +1,55 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-20T08:05:42.741Z",
+  "last_fetch": "2026-12-20T08:32:24.850Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_75b13cba1fda0ea2",
+      "timestamp": 1797755091000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 3,
+      "text_summary": "Saudi Arabia reports Houthi drone attack on Jeddah gas company - Latest news from Azerbaijan",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX1ZFN2JEODZXZzFIa2M2RVZFaFVmWF9mRW8xY3pxZnpVcWp0Mm1ud2Fpb3pYVjhicXJVRlhxUmx1U1hyQmVybjlEejFUVkFFaVdGYlplNFZYTzUxUHZlcTE1VnVGWmdneEE2cjBnZ3lSQnlHOE4wN2xFX3p6dlhrenFiRjZOaGNQbGhR?oc=5\" target=\"_blank\">Saudi Arabia reports Houthi drone attack on Jeddah gas company</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Latest news from Azerbaijan</font>",
+      "tags": [
+        "drone"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX1ZFN2JEODZXZzFIa2M2RVZFaFVmWF9mRW8xY3pxZnpVcWp0Mm1ud2Fpb3pYVjhicXJVRlhxUmx1U1hyQmVybjlEejFUVkFFaVdGYlplNFZYTzUxUHZlcTE1VnVGWmdneEE2cjBnZ3lSQnlHOE4wN2xFX3p6dlhrenFiRjZOaGNQbGhR?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-20T08:32:23.517Z"
+    },
+    {
+      "id": "rss_f8d3e2ffa68e0a15",
+      "timestamp": 1797754409000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Houthi drone targets gas facility in Jeddah: Saudi-led coalition - Anadolu Ajansı",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOW9COFFIVEE0OXdONnhXelkzdmRfVEdNWElXX3I1NmlXcUgwczZzajZsRENWX0JmMm01dWtHeHRzNjduNHhUVFg0Ym5MemVTOHdvVUhGZ0w5VUxtUzBOeXJrQjIza05VQllJQW9Xcm9YNU1ybzZGRjNUZzJLNkRwRENFWWlYZHNzbXZuczZMeXU0b0RfRXlpcm96eFhUdmZ3MVlMd3JPRWk?oc=5\" target=\"_blank\">Houthi drone targets gas facility in Jeddah: Saudi-led coalition</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anadolu Ajansı</font>",
+      "tags": [
+        "drone",
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOW9COFFIVEE0OXdONnhXelkzdmRfVEdNWElXX3I1NmlXcUgwczZzajZsRENWX0JmMm01dWtHeHRzNjduNHhUVFg0Ym5MemVTOHdvVUhGZ0w5VUxtUzBOeXJrQjIza05VQllJQW9Xcm9YNU1ybzZGRjNUZzJLNkRwRENFWWlYZHNzbXZuczZMeXU0b0RfRXlpcm96eFhUdmZ3MVlMd3JPRWk?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-20T08:32:23.516Z"
+    },
     {
       "id": "rss_1bf53b26565b9c7d",
       "timestamp": 1797751672000,
@@ -10919,56 +10966,6 @@
       "origin": "rss",
       "confidence": 0.3,
       "source_weight": 0.5,
-      "fetched_at": "2026-11-15T07:28:39.984Z"
-    },
-    {
-      "id": "rss_77531c582c9efab0",
-      "timestamp": 1794713698000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "defensive",
-      "intensity": 2,
-      "text_summary": "Coalition forces intercept 2 Houthi missiles targeting Riyadh, 3 drones in Eastern Province - Arab News",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRk4wb1hxcTQ5WURyQV95RXBoUDZ3SGkwOTBfeFNIMXA0Zms2NzIxQkk1ckRPSkZEVFpIem5pWTF4U05Lb1hDcm1yQTE4S2d2NGdac1BzRmJxUHNqblBWbFBvYUx6Q3ZBQW5ISUxaRUJxOWxJQU1CbTE0bXBuWEdISmZoc0tOMXVnZnNyUzRXaHVJZ3pFTkU1WUp2RmJjbHVjWlF2TGl6U3NRNGprX1ZDVXR3UXpmSnNsT2JQRDBHMlVobDdwN0lBZTNXbjZfWFFLZ1E?oc=5\" target=\"_blank\">Coalition forces intercept 2 Houthi missiles targeting Riyadh, 3 drones in Eastern Province</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Arab News</font",
-      "tags": [
-        "missile",
-        "drone",
-        "coalition"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRk4wb1hxcTQ5WURyQV95RXBoUDZ3SGkwOTBfeFNIMXA0Zms2NzIxQkk1ckRPSkZEVFpIem5pWTF4U05Lb1hDcm1yQTE4S2d2NGdac1BzRmJxUHNqblBWbFBvYUx6Q3ZBQW5ISUxaRUJxOWxJQU1CbTE0bXBuWEdISmZoc0tOMXVnZnNyUzRXaHVJZ3pFTkU1WUp2RmJjbHVjWlF2TGl6U3NRNGprX1ZDVXR3UXpmSnNsT2JQRDBHMlVobDdwN0lBZTNXbjZfWFFLZ1E?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-15T07:28:39.985Z"
-    },
-    {
-      "id": "rss_38bc5471612a8c94",
-      "timestamp": 1794711480000,
-      "source": "Reuters",
-      "actor": "other",
-      "action_type": "defensive",
-      "intensity": 2,
-      "text_summary": "Saudi-led coalition intercepts missiles towards Riyadh, drones in Eastern Province - Reuters",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxOemlqVE1TdmREQ0t3TjczWnBWVGZ3TkxTc0ZPVC1fZFlrUDJCZC1KV0liZGdUTHBXZEZpWG9SNkJJSlBYSjVPbE1aUnNtWHl2eE1FbzlURGRwckdIT3R2NG9rVm1oX1V0VEZoWmYxM1dSbmhNc1BidnFLX19YRVU3Q2tzR1F5Vk1QX3dDNXVCeXZ6bmVES0lZNTBlR3E0Z1hJcXFyYXpMam80TGRWbURod1NsUXBwZldjdHFVejFwaWtmVmo3ZWYzYW5QMzk?oc=5\" target=\"_blank\">Saudi-led coalition intercepts missiles towards Riyadh, drones in Eastern Province</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "tags": [
-        "missile",
-        "drone",
-        "coalition"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOemlqVE1TdmREQ0t3TjczWnBWVGZ3TkxTc0ZPVC1fZFlrUDJCZC1KV0liZGdUTHBXZEZpWG9SNkJJSlBYSjVPbE1aUnNtWHl2eE1FbzlURGRwckdIT3R2NG9rVm1oX1V0VEZoWmYxM1dSbmhNc1BidnFLX19YRVU3Q2tzR1F5Vk1QX3dDNXVCeXZ6bmVES0lZNTBlR3E0Z1hJcXFyYXpMam80TGRWbURod1NsUXBwZldjdHFVejFwaWtmVmo3ZWYzYW5QMzk?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.51,
-      "source_weight": 0.85,
       "fetched_at": "2026-11-15T07:28:39.984Z"
     }
   ]
