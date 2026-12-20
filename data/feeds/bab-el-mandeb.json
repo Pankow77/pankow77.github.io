@@ -1,8 +1,32 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-20T19:32:36.185Z",
+  "last_fetch": "2026-12-20T20:05:15.106Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_0c0a6150279d2177",
+      "timestamp": 1797795180000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Jeddah Gas Facility Hit by Houthi Drone as Saudi Coalition Warns - ClashReport",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQkVxRWZocTNnQXN1MHBUenhUMlA2RTZmTHNudHlrdlVmRGxiRXlDTTJrc0FDUmZXTlZQQ0FROHpSVHlXbTYxTEEtZV9OY3VsYkc2blh1SkEtNVZGRnUzTXR4WU12TEZQX0hmNXAwN3NhdGszSEJEbGExRi1CbU03cE11d0lEY2QzMHB5MzZicl9wbDI2NkxRcHRoRjZ1SlFfVS1kTUhNNnJsdlBNM3dEbXJ4LWlQQnY0ZHZZMXlHak0?oc=5\" target=\"_blank\">Jeddah Gas Facility Hit by Houthi Drone as Saudi Coalition Warns</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ClashReport</font>",
+      "tags": [
+        "drone",
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQkVxRWZocTNnQXN1MHBUenhUMlA2RTZmTHNudHlrdlVmRGxiRXlDTTJrc0FDUmZXTlZQQ0FROHpSVHlXbTYxTEEtZV9OY3VsYkc2blh1SkEtNVZGRnUzTXR4WU12TEZQX0hmNXAwN3NhdGszSEJEbGExRi1CbU03cE11d0lEY2QzMHB5MzZicl9wbDI2NkxRcHRoRjZ1SlFfVS1kTUhNNnJsdlBNM3dEbXJ4LWlQQnY0ZHZZMXlHak0?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-20T20:05:13.814Z"
+    },
     {
       "id": "rss_7375c49eed07ab3e",
       "timestamp": 1797777297000,
@@ -10962,27 +10986,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-15T20:05:52.846Z"
-    },
-    {
-      "id": "rss_da5c7230a2bb93ea",
-      "timestamp": 1794750953000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Southern Yemeni Forces Withdraw From Dhubab Near Bab el-Mandeb - https://houseofsaud.com/",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5YaUVNdGFUY2ZrSVhtbVVaSU5fWGNfb0ZNYU5JUzM0aTJhRFA4MkVWQWZOWE9abVJZZnhBQzJ4UXRpZnRPUXk5NTN4d29ua3RreHlHeXJPbG1ESm1yQ1M1bUs0dXMtcXZ0NDQwYndpOA?oc=5\" target=\"_blank\">Southern Yemeni Forces Withdraw From Dhubab Near Bab el-Mandeb</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://houseofsaud.com/</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YaUVNdGFUY2ZrSVhtbVVaSU5fWGNfb0ZNYU5JUzM0aTJhRFA4MkVWQWZOWE9abVJZZnhBQzJ4UXRpZnRPUXk5NTN4d29ua3RreHlHeXJPbG1ESm1yQ1M1bUs0dXMtcXZ0NDQwYndpOA?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-15T14:55:16.937Z"
     }
   ]
 }
