@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-20T02:06:37.450Z",
+  "last_fetch": "2026-12-20T02:32:44.175Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -23,6 +23,27 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-20T02:06:36.036Z"
+    },
+    {
+      "id": "rss_68d82b8a28b092d5",
+      "timestamp": 1797728882000,
+      "source": "OSINT",
+      "actor": "other",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Bab al-Mandab Strait: The Red Sea Chokepoint Explained - The Defense Post",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQTWtkMS1EZXNRbHZpZnN2dXU3SWJXODc2ZGVZN2NQdWRYMXY1ZmRDYWN0eXAtZUIzT3REaVM5MzAyeEZHYUdrbHZDQVFNRjB3NnBWNGppR3NQck1sYUgxMmlXT29yNm9MQ3VBcW8zdEd1QmNuUEptYlF6ZGkxMFA4M3ItVzZGQWxaYTdPVHNlQWJUUF9IZndv?oc=5\" target=\"_blank\">Bab al-Mandab Strait: The Red Sea Chokepoint Explained</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Defense Post</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTWtkMS1EZXNRbHZpZnN2dXU3SWJXODc2ZGVZN2NQdWRYMXY1ZmRDYWN0eXAtZUIzT3REaVM5MzAyeEZHYUdrbHZDQVFNRjB3NnBWNGppR3NQck1sYUgxMmlXT29yNm9MQ3VBcW8zdEd1QmNuUEptYlF6ZGkxMFA4M3ItVzZGQWxaYTdPVHNlQWJUUF9IZndv?oc=5",
+      "feed_id": "gn-shipping-redsea",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-20T02:32:44.169Z"
     },
     {
       "id": "rss_f95a03a4912dd81d",
@@ -10953,27 +10974,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-14T20:51:10.845Z"
-    },
-    {
-      "id": "rss_ffe5a54b2cc5f287",
-      "timestamp": 1794674497000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "warning",
-      "intensity": 2,
-      "text_summary": "US warns Americans in Saudi Arabia of Houthi attack threat - Operativ Məlumat Mərkəzi",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPZWNTUzhRV2F1N08wZnFvaGktY2lnekFXQjBOMXhHLUJRalUyQVpSN1RETFNUMlVWTGd1OTBYS0twSzhFRzhhWHBaZXlkMDQ4dTZkX1JpQ0ZrUjQzZXAxSktEZUlEdFZWdWNZV29sbFRvb3ppTFFsVFBhelVHOEd0TmF6X1VCSktPeDNvckR0b09rREpPTGotMlln?oc=5\" target=\"_blank\">US warns Americans in Saudi Arabia of Houthi attack threat</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Operativ Məlumat Mərkəzi</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZWNTUzhRV2F1N08wZnFvaGktY2lnekFXQjBOMXhHLUJRalUyQVpSN1RETFNUMlVWTGd1OTBYS0twSzhFRzhhWHBaZXlkMDQ4dTZkX1JpQ0ZrUjQzZXAxSktEZUlEdFZWdWNZV29sbFRvb3ppTFFsVFBhelVHOEd0TmF6X1VCSktPeDNvckR0b09rREpPTGotMlln?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-14T20:51:10.846Z"
     }
   ]
 }
