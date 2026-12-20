@@ -1,8 +1,32 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-20T14:06:42.284Z",
+  "last_fetch": "2026-12-20T14:32:47.812Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_665a4d376d07ae20",
+      "timestamp": 1797775304000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Houthi drone strikes Jeddah gas company as Saudi-led coalition reports attack - PrimeXBT",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNZDdub0owNHJmTk16U3BPbEQ3MTRFTllhZkl5cEVZb3Npak1OanVKYlM3VE1JWGhBVVdjNklmYi1UME40NzhyLS0zZGlRQjZySFR1b3JJZGRmREVSQnpkdzlTbGcwTlpHM2J6TlVmQTFxQ3lDSjVqbUd0MFM1WWU5bEdhaEhXejVEZ0ZHRktSd09vT3FDZ1doZmxzbWRpRVJoTXQ1cnBMRQ?oc=5\" target=\"_blank\">Houthi drone strikes Jeddah gas company as Saudi-led coalition reports attack</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PrimeXBT</font>",
+      "tags": [
+        "drone",
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZDdub0owNHJmTk16U3BPbEQ3MTRFTllhZkl5cEVZb3Npak1OanVKYlM3VE1JWGhBVVdjNklmYi1UME40NzhyLS0zZGlRQjZySFR1b3JJZGRmREVSQnpkdzlTbGcwTlpHM2J6TlVmQTFxQ3lDSjVqbUd0MFM1WWU5bEdhaEhXejVEZ0ZHRktSd09vT3FDZ1doZmxzbWRpRVJoTXQ1cnBMRQ?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-20T14:32:46.584Z"
+    },
     {
       "id": "rss_2aa143a36634d174",
       "timestamp": 1797773984000,
@@ -10956,29 +10980,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-15T14:55:16.937Z"
-    },
-    {
-      "id": "rss_9c1c3d0a84f7b5ac",
-      "timestamp": 1794744478000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 2,
-      "text_summary": "Saudi intercepts missiles as Houthis widen strikes on kingdom - The Arab Weekly",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU3JtLU1MZ3l4TmRCTmdsV183S2oxT0dVNXVwbmZkVEktZkdkeUh1QmJ4YU45U1h3dkxjaXVPeXN0ZGpJSzY3MFJROU5oOTl5azlFSUJfamVnNExkVXNBdm01VVEtdVFHdkJ0MDVvbFZVajZvaW5ZdW1JWXNESGJQOWc0WXRMTGZZ?oc=5\" target=\"_blank\">Saudi intercepts missiles as Houthis widen strikes on kingdom</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Arab Weekly</font>",
-      "tags": [
-        "missile"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU3JtLU1MZ3l4TmRCTmdsV183S2oxT0dVNXVwbmZkVEktZkdkeUh1QmJ4YU45U1h3dkxjaXVPeXN0ZGpJSzY3MFJROU5oOTl5azlFSUJfamVnNExkVXNBdm01VVEtdVFHdkJ0MDVvbFZVajZvaW5ZdW1JWXNESGJQOWc0WXRMTGZZ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-16T00:08:01.927Z"
     }
   ]
 }
