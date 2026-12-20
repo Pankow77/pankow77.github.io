@@ -1,8 +1,32 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-20T14:32:47.812Z",
+  "last_fetch": "2026-12-20T15:03:56.427Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_7375c49eed07ab3e",
+      "timestamp": 1797777297000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Houthi drone hits Khazeen Gas site in Jeddah, coalition says - Marine Link",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFNMTFlEZ0cwTmxKbjV1NXozNFUyUGwyWXBaMVNva1FhOXAwRWlZMWFWN1paTjc1R1ItT1haTmR3M1ZxanZZSllodHpfNlM4VW14MVNneTkwUm1MaGtjZmMxOEY2M3BuLVFGVWFVbEhROXcySHZYeTg4Qlg4OHB4dlV0SXVyV0UwWDhDOHNXUEtqMktxUWJLVFdaV205TmVFdFBMWUZNdw?oc=5\" target=\"_blank\">Houthi drone hits Khazeen Gas site in Jeddah, coalition says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Marine Link</font>",
+      "tags": [
+        "drone",
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFNMTFlEZ0cwTmxKbjV1NXozNFUyUGwyWXBaMVNva1FhOXAwRWlZMWFWN1paTjc1R1ItT1haTmR3M1ZxanZZSllodHpfNlM4VW14MVNneTkwUm1MaGtjZmMxOEY2M3BuLVFGVWFVbEhROXcySHZYeTg4Qlg4OHB4dlV0SXVyV0UwWDhDOHNXUEtqMktxUWJLVFdaV205TmVFdFBMWUZNdw?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-20T15:03:54.990Z"
+    },
     {
       "id": "rss_665a4d376d07ae20",
       "timestamp": 1797775304000,
@@ -10956,29 +10980,6 @@
       "origin": "rss",
       "confidence": 0.51,
       "source_weight": 0.85,
-      "fetched_at": "2026-11-15T14:55:16.937Z"
-    },
-    {
-      "id": "rss_0347473c6d53c2e6",
-      "timestamp": 1794748152000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "5 killed in Houthi missile attack on checkpoint near Yemen’s Aden - The Times of Israel",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNMnpuczY2ekhLTUFHSjNFclVfa09zQ0ZVUVJZV2RSY0xPZXZ2dlhIZUJtZ2JsQTZ6SEJJZWpMY1FoaVh0NkVEaC1nU3g0NW1qXy1rUEROc09FR19QS2Iza0ZVSVRHeDZOcl81UGw3WTY2VFdzS0hmcW5lMjVhZnNITk96WHpDVW9TU1BoVldJOVdIa2NQczdUTTdlZE5VS0tNeUdzbjcyaE8wSUV3Z2Jj?oc=5\" target=\"_blank\">5 killed in Houthi missile attack on checkpoint near Yemen’s Aden</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Times of Israel</font>",
-      "tags": [
-        "missile"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMnpuczY2ekhLTUFHSjNFclVfa09zQ0ZVUVJZV2RSY0xPZXZ2dlhIZUJtZ2JsQTZ6SEJJZWpMY1FoaVh0NkVEaC1nU3g0NW1qXy1rUEROc09FR19QS2Iza0ZVSVRHeDZOcl81UGw3WTY2VFdzS0hmcW5lMjVhZnNITk96WHpDVW9TU1BoVldJOVdIa2NQczdUTTdlZE5VS0tNeUdzbjcyaE8wSUV3Z2Jj?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
       "fetched_at": "2026-11-15T14:55:16.937Z"
     }
   ]
