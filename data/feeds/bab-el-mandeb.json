@@ -1,8 +1,32 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-20T09:04:20.622Z",
+  "last_fetch": "2026-12-20T09:32:26.419Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_ee5f9598ab9408dc",
+      "timestamp": 1797757257000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Saudi-led coalition says Houthi drone struck gas company in Red Sea city of Jeddah - The Jerusalem Post",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xeU9nUWFBc052VGxWaXlualZHOFRjSEJ1TmVwbzZtWWZhaTJNSGxGVlJjd190R1dXVDVwMDJjQlRLSUZHUEZxbWRpbzZiLWxvMTBuTHA3N1g0NlRt?oc=5\" target=\"_blank\">Saudi-led coalition says Houthi drone struck gas company in Red Sea city of Jeddah</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Jerusalem Post</font>",
+      "tags": [
+        "drone",
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xeU9nUWFBc052VGxWaXlualZHOFRjSEJ1TmVwbzZtWWZhaTJNSGxGVlJjd190R1dXVDVwMDJjQlRLSUZHUEZxbWRpbzZiLWxvMTBuTHA3N1g0NlRt?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-20T09:32:25.028Z"
+    },
     {
       "id": "rss_da126b4439d4d35a",
       "timestamp": 1797756800000,
@@ -10944,27 +10968,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-15T14:55:16.938Z"
-    },
-    {
-      "id": "rss_a4efddfb77f3818b",
-      "timestamp": 1794725658000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "warning",
-      "intensity": 2,
-      "text_summary": "US warns Americans in Saudi Arabia of Houthi attack threat - Yeni Safak English",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNYVdfM2Y1QXI4MXF1clNJajdBeTBUTlVBNGE3cWZXOE9hNzhVdlpaYjJZa1VSTGt6T3ZEZ3pJQVBQSVF3WmEtRlV2Q3JycDhIVXh3QVItWUlQQUQ5a0pTamVuM3dsRUNTQ21NWERCSFhRMktjT2RYbThIQUZzYnpqX2hobmV0QlhiUU05QkRaLW4xdTE0WUZIbnloNzZ0dw?oc=5\" target=\"_blank\">US warns Americans in Saudi Arabia of Houthi attack threat</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yeni Safak English</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYVdfM2Y1QXI4MXF1clNJajdBeTBUTlVBNGE3cWZXOE9hNzhVdlpaYjJZa1VSTGt6T3ZEZ3pJQVBQSVF3WmEtRlV2Q3JycDhIVXh3QVItWUlQQUQ5a0pTamVuM3dsRUNTQ21NWERCSFhRMktjT2RYbThIQUZzYnpqX2hobmV0QlhiUU05QkRaLW4xdTE0WUZIbnloNzZ0dw?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-15T07:28:39.984Z"
     }
   ]
 }
