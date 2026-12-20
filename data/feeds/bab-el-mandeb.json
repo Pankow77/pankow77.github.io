@@ -1,8 +1,31 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-20T08:32:24.850Z",
+  "last_fetch": "2026-12-20T09:04:20.622Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_da126b4439d4d35a",
+      "timestamp": 1797756800000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Houthi drone strikes gas facility in Saudi Arabia's Jeddah - Middle East Online",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQcXN5QUh5U1hxdkNRdWtYeU1vMWNsd192OG9BUHZwdkFtZHVGdTY2dnF1aG5wcS1STnlwRWxkZU1jbDlKUmRtV2cxeG01cXNLN1FwUmdEaWpHR0hjMnVmaWp6Vm4xdFBncEU0V0JGRkxXVFRkNTVWRFFfRlRSbk10RVc2RnlwN1NESkU5NEp5OUNZdw?oc=5\" target=\"_blank\">Houthi drone strikes gas facility in Saudi Arabia's Jeddah</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Middle East Online</font>",
+      "tags": [
+        "drone"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcXN5QUh5U1hxdkNRdWtYeU1vMWNsd192OG9BUHZwdkFtZHVGdTY2dnF1aG5wcS1STnlwRWxkZU1jbDlKUmRtV2cxeG01cXNLN1FwUmdEaWpHR0hjMnVmaWp6Vm4xdFBncEU0V0JGRkxXVFRkNTVWRFFfRlRSbk10RVc2RnlwN1NESkU5NEp5OUNZdw?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-20T09:04:19.234Z"
+    },
     {
       "id": "rss_75b13cba1fda0ea2",
       "timestamp": 1797755091000,
@@ -49,6 +72,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-20T08:32:23.516Z"
+    },
+    {
+      "id": "rss_d78f1b977ada2989",
+      "timestamp": 1797753741000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Saudi coalition reports Houthi attack on Jeddah LPG firm - Gulf Today",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNM1loY05nS0NRTThOSnowTlpYRXIwUXZ0OUFFTTFDZEx4bFU0X2xodmhYNHVDbFYtNjdKMnIxaF9SS2RjVHcxSEpkR1ozU0pGWU44N3diQXF1cmhSTGsyOG1SbG4tSWQyVEx5WDRnUDZIQi1HbEdvT1VyVThudjV3SE42SFgxLV9ac0tnWTdnUFpKLUhnbVhsVXpDRUFjZw?oc=5\" target=\"_blank\">Saudi coalition reports Houthi attack on Jeddah LPG firm</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gulf Today</font>",
+      "tags": [
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM1loY05nS0NRTThOSnowTlpYRXIwUXZ0OUFFTTFDZEx4bFU0X2xodmhYNHVDbFYtNjdKMnIxaF9SS2RjVHcxSEpkR1ozU0pGWU44N3diQXF1cmhSTGsyOG1SbG4tSWQyVEx5WDRnUDZIQi1HbEdvT1VyVThudjV3SE42SFgxLV9ac0tnWTdnUFpKLUhnbVhsVXpDRUFjZw?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-20T09:04:19.234Z"
     },
     {
       "id": "rss_1bf53b26565b9c7d",
@@ -10914,54 +10960,6 @@
         "geo"
       ],
       "article_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYVdfM2Y1QXI4MXF1clNJajdBeTBUTlVBNGE3cWZXOE9hNzhVdlpaYjJZa1VSTGt6T3ZEZ3pJQVBQSVF3WmEtRlV2Q3JycDhIVXh3QVItWUlQQUQ5a0pTamVuM3dsRUNTQ21NWERCSFhRMktjT2RYbThIQUZzYnpqX2hobmV0QlhiUU05QkRaLW4xdTE0WUZIbnloNzZ0dw?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-15T07:28:39.984Z"
-    },
-    {
-      "id": "rss_752a844704ad1058",
-      "timestamp": 1794723486000,
-      "source": "Al Jazeera",
-      "actor": "houthi",
-      "action_type": "defensive",
-      "intensity": 2,
-      "text_summary": "Saudi-led coalition intercepts suspected Houthi missiles and drones - Al Jazeera",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWGo3OGMxN1ZNYy1FT1NCeF9OVHEyVjJjTlpJVzJHV2Ezamt3MFJkMDc0aUJlLUp3alBQZ200M2VRNWp3NXNkSllocERrOGxWUVBZNEp5VHkxVHJqcFVGeExLUWk5c2QxbHJsWVZIQnp1RFhULXktVHJQb3Nja3dWcFpkTWNZM1JhUGd3MUdSREpCYlJTSGw3TUl5UFFoR0tqWWxyTTdSZk96Z9IBrwFBVV95cUxOYlBrSExJX0JtT1R4MTlVUzVLVFFlZUllUFZmR29fNnNidkEwaFF3SEpkRDdKTDhsWUlTYURSdHBRd1E2V0pKZGRfbWpLS2hiZlEzUTc0SW1wT0JxMzRaMDlicVVQcXVJeGtRcGl1Y2hodkZ6cC15R095ckpuUU81RUJTd3FwSG5qNTRyN1piRlJPWF9rcjVKTnJwNldseVYyQ0",
-      "tags": [
-        "missile",
-        "drone",
-        "coalition"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWGo3OGMxN1ZNYy1FT1NCeF9OVHEyVjJjTlpJVzJHV2Ezamt3MFJkMDc0aUJlLUp3alBQZ200M2VRNWp3NXNkSllocERrOGxWUVBZNEp5VHkxVHJqcFVGeExLUWk5c2QxbHJsWVZIQnp1RFhULXktVHJQb3Nja3dWcFpkTWNZM1JhUGd3MUdSREpCYlJTSGw3TUl5UFFoR0tqWWxyTTdSZk96Z9IBrwFBVV95cUxOYlBrSExJX0JtT1R4MTlVUzVLVFFlZUllUFZmR29fNnNidkEwaFF3SEpkRDdKTDhsWUlTYURSdHBRd1E2V0pKZGRfbWpLS2hiZlEzUTc0SW1wT0JxMzRaMDlicVVQcXVJeGtRcGl1Y2hodkZ6cC15R095ckpuUU81RUJTd3FwSG5qNTRyN1piRlJPWF9rcjVKTnJwNldseVYyQ0VMYjdDcnZPRXljclo0?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.48,
-      "source_weight": 0.8,
-      "fetched_at": "2026-11-15T14:55:16.936Z"
-    },
-    {
-      "id": "rss_32a08df7ada105d7",
-      "timestamp": 1794718286000,
-      "source": "OSINT",
-      "actor": "iran",
-      "action_type": "claim",
-      "intensity": 2,
-      "text_summary": "Middle East latest: Bahrain issues nationwide threat alert amid Iran attack claims - The National",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQRWFZVVhzUDVtSFIwNTY3QjZWN2NIRzJXVmdMWEc4ZEtKQlpQb1NBZ2VnUGxtaFZtc1IyLUZ0ZGFXZUtaUEVsd1lSNG1vSmF0Sy1KRndMcDdSYTdYaWI0ZXowSEwzLUhRN0ZKTVlhZ2ZiT2M1RTRwMEF4dEJQVGY4aExtUnF5T1RQLTlOMHdsLTVUblN2QUN1SXhmZ3hjZWV1?oc=5\" target=\"_blank\">Middle East latest: Bahrain issues nationwide threat alert amid Iran attack claims</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The National</font>",
-      "tags": [
-        "iran-proxy"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRWFZVVhzUDVtSFIwNTY3QjZWN2NIRzJXVmdMWEc4ZEtKQlpQb1NBZ2VnUGxtaFZtc1IyLUZ0ZGFXZUtaUEVsd1lSNG1vSmF0Sy1KRndMcDdSYTdYaWI0ZXowSEwzLUhRN0ZKTVlhZ2ZiT2M1RTRwMEF4dEJQVGY4aExtUnF5T1RQLTlOMHdsLTVUblN2QUN1SXhmZ3hjZWV1?oc=5",
       "feed_id": "gn-redsea-houthi",
       "origin": "rss",
       "confidence": 0.3,
