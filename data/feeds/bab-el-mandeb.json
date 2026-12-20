@@ -1,8 +1,53 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-20T07:04:46.417Z",
+  "last_fetch": "2026-12-20T07:32:33.861Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_1bf53b26565b9c7d",
+      "timestamp": 1797751672000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Coalition: Houthi Drone Attack Targets Gas Company in Jeddah - ASHARQ AL-AWSAT English",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOdjY2ZUVFeGpTc2tlNjdIejVtYVlCbndPNWlqS3VxSjVYMGh0SjZrM2VwWnRpOGM0dzk3ZnZEQ0tFclJ0Q1BYVy00dURIM25wczk2ZEJpQmREeE5MQXROOWZjam1EXzdfV2xlTVE1c1RtdHA2Zmd6WE5sb3pKcXJZV0pYMjlucE5WWDdmOG1GUUtqV25DZDQ4UXd5VnI?oc=5\" target=\"_blank\">Coalition: Houthi Drone Attack Targets Gas Company in Jeddah</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ASHARQ AL-AWSAT English</font>",
+      "tags": [
+        "drone",
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdjY2ZUVFeGpTc2tlNjdIejVtYVlCbndPNWlqS3VxSjVYMGh0SjZrM2VwWnRpOGM0dzk3ZnZEQ0tFclJ0Q1BYVy00dURIM25wczk2ZEJpQmREeE5MQXROOWZjam1EXzdfV2xlTVE1c1RtdHA2Zmd6WE5sb3pKcXJZV0pYMjlucE5WWDdmOG1GUUtqV25DZDQ4UXd5VnI?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-20T07:32:32.627Z"
+    },
+    {
+      "id": "rss_437128a19babb435",
+      "timestamp": 1797751521000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "warning",
+      "intensity": 3,
+      "text_summary": "Houthis threaten to target Saudi Red Sea ports after reported attack on Ras Isa Port - Telangana Today",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOc2Y3WnpMLVNSQjJBZ2ExRExEQkMyMkVKSnJOaWVRX19sZkt0bUJVYlc1U1FZUTRTOUJHdkU1Q3RtWU96WDNPNVZXWG04ZEdDZndIM09NLTNHS1E2QkJqMU1YVExYZlBYdFlCbGRxcGtYN1k0RVE1eXdVZGZmZzVjNzZLQWhjd0ttR3U1d0FOQmNlSnNaMWNHNmNYdnZKSUVJOXdpbVVuVC1BVXJ4UE5lbg?oc=5\" target=\"_blank\">Houthis threaten to target Saudi Red Sea ports after reported attack on Ras Isa Port</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Telangana Today</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc2Y3WnpMLVNSQjJBZ2ExRExEQkMyMkVKSnJOaWVRX19sZkt0bUJVYlc1U1FZUTRTOUJHdkU1Q3RtWU96WDNPNVZXWG04ZEdDZndIM09NLTNHS1E2QkJqMU1YVExYZlBYdFlCbGRxcGtYN1k0RVE1eXdVZGZmZzVjNzZLQWhjd0ttR3U1d0FOQmNlSnNaMWNHNmNYdnZKSUVJOXdpbVVuVC1BVXJ4UE5lbg?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-20T07:32:32.627Z"
+    },
     {
       "id": "rss_95910706bce4e026",
       "timestamp": 1797745517000,
@@ -10925,53 +10970,6 @@
       "confidence": 0.51,
       "source_weight": 0.85,
       "fetched_at": "2026-11-15T07:28:39.984Z"
-    },
-    {
-      "id": "rss_4bd0809cecfd1d6f",
-      "timestamp": 1794710409000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "defensive",
-      "intensity": 3,
-      "text_summary": "Video | Houthi Attack On Riyadh | Saudi Arabia Intercepts 2 Houthi Missiles Over Riyadh - NDTV",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNTEJwekRncFZ6Rm9JR1FyX3ZoRVhfQTktTmhNSWdTN1hReHdjMnl0TTNQdGh4U0xqV2t2aG9JWFVDSHVuT21SMks4NEw1dGRPX1huYmxLeEkwakJtR1pyRjVOUElzaWZqcWJQenEySTRpY3I1NmNZcko5eWxCRGg0Qk9ibzJ5dUdkUWZfTTdjSlJmNTk4MHozNmtMR2hQZDdleEJPOEw4WlBERFBvaHU4SDhn?oc=5\" target=\"_blank\">Video | Houthi Attack On Riyadh | Saudi Arabia Intercepts 2 Houthi Missiles Over Riyadh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NDTV</font>",
-      "tags": [
-        "missile"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTEJwekRncFZ6Rm9JR1FyX3ZoRVhfQTktTmhNSWdTN1hReHdjMnl0TTNQdGh4U0xqV2t2aG9JWFVDSHVuT21SMks4NEw1dGRPX1huYmxLeEkwakJtR1pyRjVOUElzaWZqcWJQenEySTRpY3I1NmNZcko5eWxCRGg0Qk9ibzJ5dUdkUWZfTTdjSlJmNTk4MHozNmtMR2hQZDdleEJPOEw4WlBERFBvaHU4SDhn?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-15T07:28:39.985Z"
-    },
-    {
-      "id": "rss_a7aa32498e850d30",
-      "timestamp": 1794686551000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 2,
-      "text_summary": "Houthis sustain missile and drone attacks across Saudi Arabia - FDD's Long War Journal",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPU29yWi01YXpaNzh3QXNFOE5HaWZCLTZ0Wm5JdU5mQkg2VWktVDBaWEdqRmVTajZpdG9xUGYtQ0o0dkpJZzdxZm1lMVppdEN0VlVlWjNWS19QNXhjNEM4TFdFbkJwMkxfZVlqRXFmVnd6Wl9yTUdtMTV2TjlLR2Q0NjFCS3FORW9MUXVyQWY0NDl4VGlTTVFwV0JfdDVrMmxjc3NwZzFLWHlTNGwzU1dlT2E5WQ?oc=5\" target=\"_blank\">Houthis sustain missile and drone attacks across Saudi Arabia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FDD's Long War Journal</font>",
-      "tags": [
-        "missile",
-        "drone"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU29yWi01YXpaNzh3QXNFOE5HaWZCLTZ0Wm5JdU5mQkg2VWktVDBaWEdqRmVTajZpdG9xUGYtQ0o0dkpJZzdxZm1lMVppdEN0VlVlWjNWS19QNXhjNEM4TFdFbkJwMkxfZVlqRXFmVnd6Wl9yTUdtMTV2TjlLR2Q0NjFCS3FORW9MUXVyQWY0NDl4VGlTTVFwV0JfdDVrMmxjc3NwZzFLWHlTNGwzU1dlT2E5WQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-14T20:51:10.844Z"
     }
   ]
 }
