@@ -1,8 +1,31 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-20T13:34:20.182Z",
+  "last_fetch": "2026-12-20T14:06:42.284Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_2aa143a36634d174",
+      "timestamp": 1797773984000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Saudi coalition reports Houthi attack on Jeddah LPG firm - The Hindu",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ3RTSUFiSTRES3VLWWpSdjZZN1VsZnJVWGZCVks0UVVlRXJPd0d0OEpEMVdDMzJLa0lzMDFTVW1WaU9JRHNYT1kzVzFRRGhCdFUwYzNvZTYwaXFURjBSNEg4blNPS1hmQTlXRFVHT01MZGNvVzlDMW9OcGp2akMyblQwcC03N1VTZGF5eWFDb3c0YmVHT2FQZkQ4cU82ZURoLUYxRXpiTzExVEFCX2JKdHRjMlNZdjZwQ2ZBNNIBwwFBVV95cUxPRzN2b21qM3B6eThZdXZQRDRIUjJ0ZEYwYUJoc294MnVHUkxRWDBYY0lISDBTZlVmTmRVWWJSOEFMdzBjNnEzNzE1dkczTDVEajVqSEkwNEk2bW9SemtwMC01akRVeWs1Mkt2S2ZDd1ZmZzFOMWt2UVpYbWxsMHljOGZtajhHRU9Nai0tNnVIdU",
+      "tags": [
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ3RTSUFiSTRES3VLWWpSdjZZN1VsZnJVWGZCVks0UVVlRXJPd0d0OEpEMVdDMzJLa0lzMDFTVW1WaU9JRHNYT1kzVzFRRGhCdFUwYzNvZTYwaXFURjBSNEg4blNPS1hmQTlXRFVHT01MZGNvVzlDMW9OcGp2akMyblQwcC03N1VTZGF5eWFDb3c0YmVHT2FQZkQ4cU82ZURoLUYxRXpiTzExVEFCX2JKdHRjMlNZdjZwQ2ZBNNIBwwFBVV95cUxPRzN2b21qM3B6eThZdXZQRDRIUjJ0ZEYwYUJoc294MnVHUkxRWDBYY0lISDBTZlVmTmRVWWJSOEFMdzBjNnEzNzE1dkczTDVEajVqSEkwNEk2bW9SemtwMC01akRVeWs1Mkt2S2ZDd1ZmZzFOMWt2UVpYbWxsMHljOGZtajhHRU9Nai0tNnVIdUlsNmg3TzEwaHJ6ODlBeDVqNDRHbGZIY1Bua0Q1VVRyLV9uSVlIUWE4Y090VjNGdXNVb3c?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-20T14:06:40.767Z"
+    },
     {
       "id": "rss_9494b458cad0132c",
       "timestamp": 1797763800000,
@@ -10956,27 +10979,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-16T00:08:01.927Z"
-    },
-    {
-      "id": "rss_0dc7394a8ee4b60a",
-      "timestamp": 1794741562000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "warning",
-      "intensity": 2,
-      "text_summary": "Yemeni Armed Forces Withdraw From Bab el Mandeb, Redeploy Toward Aden Amid Houthi Threats - NewsCord",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdmU3THhRX0JIRWUwVEJpSlhfQmQ3VHFLY1hoVk1tV2RyN3U3VXB5cWtNVmhWSERRa3ZCdUF0dkhIUkxLbXhXV3ljTEc5ZUJBMFVscU96ZXZadzdNaV91eHNJRm5BYlJaM3kzZG56NVBuUnZUWTVIa2lzVi1aVEk1YjFRdEU4dDhiWjRxZHNvQnl3LWZnbmpWbVdPaVBwUjhrb01OQzJYRHdOMzZCa0xfQ3k4OURkT25HLXhNcDI1Z202LVVPRDgzZTFYeEduN2xDUjlSYk9pZ3BIMERIRWIyZjFYOUEzTkZHYWc?oc=5\" target=\"_blank\">Yemeni Armed Forces Withdraw From Bab el Mandeb, Redeploy Toward Aden Amid Houthi Threats</a>&nbsp;&nbsp;<font c",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdmU3THhRX0JIRWUwVEJpSlhfQmQ3VHFLY1hoVk1tV2RyN3U3VXB5cWtNVmhWSERRa3ZCdUF0dkhIUkxLbXhXV3ljTEc5ZUJBMFVscU96ZXZadzdNaV91eHNJRm5BYlJaM3kzZG56NVBuUnZUWTVIa2lzVi1aVEk1YjFRdEU4dDhiWjRxZHNvQnl3LWZnbmpWbVdPaVBwUjhrb01OQzJYRHdOMzZCa0xfQ3k4OURkT25HLXhNcDI1Z202LVVPRDgzZTFYeEduN2xDUjlSYk9pZ3BIMERIRWIyZjFYOUEzTkZHYWc?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-15T14:55:16.937Z"
     }
   ]
 }
