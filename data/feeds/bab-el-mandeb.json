@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-20T01:33:59.001Z",
+  "last_fetch": "2026-12-20T02:06:37.450Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_3710851f499f6c51",
+      "timestamp": 1797729956000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "warning",
+      "intensity": 3,
+      "text_summary": "Houthis threaten to target all Saudi Red Sea ports in response to attack on Yemeni port - CGTN",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxObGM0UWJiSjJ2Y0N5MjFxZnZNYW9OU1doeGxmdk10ODBaTWdNOGYyaTRTRU9yenlPWXdVZjVvM1pCSVllcXhlV3JOSmxVdklDWTBEaEJhTEtzaGxPelJXcHotdUR0SkNLWDY2Ympjb3pjRWxYTlJGZWFiRWk4RmZEbHBJbWNZVlVTM3BPUmdQaVdaUWtidnZCaHlXZ3ZGSXV1dFR3MmNGYTdnVUtVTVl0ckFpVmR1c0lkRGdiWk5pdw?oc=5\" target=\"_blank\">Houthis threaten to target all Saudi Red Sea ports in response to attack on Yemeni port</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CGTN</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObGM0UWJiSjJ2Y0N5MjFxZnZNYW9OU1doeGxmdk10ODBaTWdNOGYyaTRTRU9yenlPWXdVZjVvM1pCSVllcXhlV3JOSmxVdklDWTBEaEJhTEtzaGxPelJXcHotdUR0SkNLWDY2Ympjb3pjRWxYTlJGZWFiRWk4RmZEbHBJbWNZVlVTM3BPUmdQaVdaUWtidnZCaHlXZ3ZGSXV1dFR3MmNGYTdnVUtVTVl0ckFpVmR1c0lkRGdiWk5pdw?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-20T02:06:36.036Z"
+    },
     {
       "id": "rss_f95a03a4912dd81d",
       "timestamp": 1797707508000,
@@ -10953,27 +10974,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-14T20:51:10.846Z"
-    },
-    {
-      "id": "rss_4bfcc7ca709cbaa2",
-      "timestamp": 1794660566000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Clashes Escalate in Southern Yemen as Gov’t Forces Repel Houthi Attack - Yemen Online",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUeTJZMHBKMTBlVFdiNi12OUlLc1ZLa2hWOVZLME9iR3dsQlhfbTl2Wk1jUWFNRjN4clFUa09PSVctWV8xYU5kS2VXaVp3UDdycV9COVRXWkNoQQ?oc=5\" target=\"_blank\">Clashes Escalate in Southern Yemen as Gov’t Forces Repel Houthi Attack</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yemen Online</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUeTJZMHBKMTBlVFdiNi12OUlLc1ZLa2hWOVZLME9iR3dsQlhfbTl2Wk1jUWFNRjN4clFUa09PSVctWV8xYU5kS2VXaVp3UDdycV9COVRXWkNoQQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-14T16:19:32.826Z"
     }
   ]
 }
