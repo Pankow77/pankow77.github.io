@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-20T06:07:30.650Z",
+  "last_fetch": "2026-12-20T06:36:31.648Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -23,6 +23,27 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-20T06:07:29.402Z"
+    },
+    {
+      "id": "rss_39d92a10ae4a217d",
+      "timestamp": 1797743176000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "warning",
+      "intensity": 3,
+      "text_summary": "Xinhua News | Houthis threaten to target all Saudi Red Sea ports in response to attack on Yemeni port - Xinhua",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE9ndDVOTk91LWV6X0pQdlNsMGs4LUJKM1MtZFpYOHRMUEg3eHREdlB4QWEtbXJPdlpLSWE1cXNYT1A3bHlGeXRlOEx5QkI1SGJMUEk4QUpWV0pjMWw4cXl4YWk1a29jRnoxdFoyd0ZwckhHVTVJYWFqV1FFN1E?oc=5\" target=\"_blank\">Xinhua News | Houthis threaten to target all Saudi Red Sea ports in response to attack on Yemeni port</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Xinhua</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ndDVOTk91LWV6X0pQdlNsMGs4LUJKM1MtZFpYOHRMUEg3eHREdlB4QWEtbXJPdlpLSWE1cXNYT1A3bHlGeXRlOEx5QkI1SGJMUEk4QUpWV0pjMWw4cXl4YWk1a29jRnoxdFoyd0ZwckhHVTVJYWFqV1FFN1E?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-20T06:36:30.214Z"
     },
     {
       "id": "rss_3710851f499f6c51",
@@ -10946,27 +10967,6 @@
         "geo"
       ],
       "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU29yWi01YXpaNzh3QXNFOE5HaWZCLTZ0Wm5JdU5mQkg2VWktVDBaWEdqRmVTajZpdG9xUGYtQ0o0dkpJZzdxZm1lMVppdEN0VlVlWjNWS19QNXhjNEM4TFdFbkJwMkxfZVlqRXFmVnd6Wl9yTUdtMTV2TjlLR2Q0NjFCS3FORW9MUXVyQWY0NDl4VGlTTVFwV0JfdDVrMmxjc3NwZzFLWHlTNGwzU1dlT2E5WQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-14T20:51:10.844Z"
-    },
-    {
-      "id": "rss_4bcce31ed6d333e8",
-      "timestamp": 1794685089000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "US warns citizens of rapid escalation risk after Houthi attacks on Saudi Arabia - The Jerusalem Post",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6U3pGc3g0dWJYN0J0eVdpY2xseUUzT2dFemlJMHBoZDdicHE4Tjg0bVUtWVg4aUdyRWxWblpORVZYY241cmVuNUNEUWlxdlBYNkFsMWFQamRTLU1I?oc=5\" target=\"_blank\">US warns citizens of rapid escalation risk after Houthi attacks on Saudi Arabia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Jerusalem Post</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6U3pGc3g0dWJYN0J0eVdpY2xseUUzT2dFemlJMHBoZDdicHE4Tjg0bVUtWVg4aUdyRWxWblpORVZYY241cmVuNUNEUWlxdlBYNkFsMWFQamRTLU1I?oc=5",
       "feed_id": "gn-redsea-houthi",
       "origin": "rss",
       "confidence": 0.3,
