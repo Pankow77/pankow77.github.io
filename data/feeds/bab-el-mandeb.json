@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-20T22:34:31.428Z",
+  "last_fetch": "2026-12-20T23:04:49.419Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_07de77c26254aae4",
+      "timestamp": 1797806802000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "What does the reported Houthi attack on Jeddah mean for regional energy security? - Latest news from Azerbaijan",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQWUNzQXU0SlhXTGhKVDNoNzFGUGdxekJ3cktGNDQwMHNmTFdpcE5LYUJ5SWVRNXd0ek1DLVMwLW5xZnBENEZzaVlGZ2Exa2tWYzZ0RXE2d25tR09RdVJITDZyQ01CSTNVSGl5Sjd0ek9iemVaQ0txTGUyZzl3M1FKcExPeXJkRDNEQVRqOVFBV2JOeE43d0c0SkxhR2xEcjRwV3pN?oc=5\" target=\"_blank\">What does the reported Houthi attack on Jeddah mean for regional energy security?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Latest news from Azerbaijan</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWUNzQXU0SlhXTGhKVDNoNzFGUGdxekJ3cktGNDQwMHNmTFdpcE5LYUJ5SWVRNXd0ek1DLVMwLW5xZnBENEZzaVlGZ2Exa2tWYzZ0RXE2d25tR09RdVJITDZyQ01CSTNVSGl5Sjd0ek9iemVaQ0txTGUyZzl3M1FKcExPeXJkRDNEQVRqOVFBV2JOeE43d0c0SkxhR2xEcjRwV3pN?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-20T23:04:48.027Z"
+    },
     {
       "id": "rss_0c0a6150279d2177",
       "timestamp": 1797795180000,
@@ -10963,29 +10984,6 @@
       "confidence": 0.48,
       "source_weight": 0.8,
       "fetched_at": "2026-11-16T00:08:01.928Z"
-    },
-    {
-      "id": "rss_5f275fc8b68d11ae",
-      "timestamp": 1794760735000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Houthi Missile Attack Kills Five Near Yemen’s Aden as Fighting Intensifies - Kurdistan24",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVWh1TEZ5YlcyWHZqbkFiMjlaOW50Y0dDS2xzQW5hdHQtX3RYWXROaEZfY0l3TkZnckFKZ0JuRjFJX1ZteHZzd2psbDJyOTNrZnFGUUt1aVpraE1wNEZmUVhiQVdiNTdFMU1pNVJpNGN2aWFiT3Vlajh0dFVMbm9fZ2JXeUMzTC1scVNvWTZDb1Vwc0JaODAyNFpCeEt4eFlQQUxCUUJaMHAwN3BER1kzQ0lpRnZwT1ZK?oc=5\" target=\"_blank\">Houthi Missile Attack Kills Five Near Yemen’s Aden as Fighting Intensifies</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kurdistan24</font>",
-      "tags": [
-        "missile"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVWh1TEZ5YlcyWHZqbkFiMjlaOW50Y0dDS2xzQW5hdHQtX3RYWXROaEZfY0l3TkZnckFKZ0JuRjFJX1ZteHZzd2psbDJyOTNrZnFGUUt1aVpraE1wNEZmUVhiQVdiNTdFMU1pNVJpNGN2aWFiT3Vlajh0dFVMbm9fZ2JXeUMzTC1scVNvWTZDb1Vwc0JaODAyNFpCeEt4eFlQQUxCUUJaMHAwN3BER1kzQ0lpRnZwT1ZK?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-15T20:05:52.846Z"
     }
   ]
 }
