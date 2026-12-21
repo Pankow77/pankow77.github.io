@@ -1,8 +1,32 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-21T08:35:27.004Z",
+  "last_fetch": "2026-12-21T09:07:05.055Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_a613a1b021f5fbbe",
+      "timestamp": 1797842868000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Saudi Arabia says one killed, two wounded in Houthi attack on Jazan port - The Times of Israel",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeFltbVBjM29iOFRVNEdldGoyMmtMcEhUMEI1bTl3THZybDhHaU9OTGpQRU9sUEZmaU91MGt1VkYxNW9HTDE2YW5mZUdBXzFwc0o4R1hUTGJPaE84UHF1TWRwQkFwNzUyeGIyeWJwaTN1NGsyM0tPSjdkVTAxOUhvNFJJeHVBdFJhaEhLUWhzRGk3cWQxLWM0T1lHNnY2dkEyOUo5MURIcmJ0a2NtTmRDUC1KOTlHdFkz?oc=5\" target=\"_blank\">Saudi Arabia says one killed, two wounded in Houthi attack on Jazan port</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Times of Israel</font>",
+      "tags": [
+        "suez",
+        "cape-route"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeFltbVBjM29iOFRVNEdldGoyMmtMcEhUMEI1bTl3THZybDhHaU9OTGpQRU9sUEZmaU91MGt1VkYxNW9HTDE2YW5mZUdBXzFwc0o4R1hUTGJPaE84UHF1TWRwQkFwNzUyeGIyeWJwaTN1NGsyM0tPSjdkVTAxOUhvNFJJeHVBdFJhaEhLUWhzRGk3cWQxLWM0T1lHNnY2dkEyOUo5MURIcmJ0a2NtTmRDUC1KOTlHdFkz?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-21T09:07:03.467Z"
+    },
     {
       "id": "rss_7ecd8820cc1368fd",
       "timestamp": 1797837443000,
@@ -10975,27 +10999,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-16T16:55:16.061Z"
-    },
-    {
-      "id": "rss_defdb07f3e64c2a6",
-      "timestamp": 1794838282000,
-      "source": "Reuters",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Houthis seize ground on Yemen's southern coast, edge closer to Aden - Reuters",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQbllfNkZoYzF4U1ZLdmUtaGE2VnZsblBfeXMyV0xFSEVwcDRya3hzTG1jR2JVS08zYUFBR1laaGhkTVhyZ3hueTl5N1k5ZkFTc3V0blFaUm02WFd0Y2Y2bTR5Rm53XzhTZV8wYy1YWVRNQWo3Vjc5VF9GeXJMaU9zZnhOV3N4aDNkbmcyalJnenlReWFCamtKS0NPZWNLRV9EQ1A3SEVLeU9BNjBvYzd6VzNnQQ?oc=5\" target=\"_blank\">Houthis seize ground on Yemen's southern coast, edge closer to Aden</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbllfNkZoYzF4U1ZLdmUtaGE2VnZsblBfeXMyV0xFSEVwcDRya3hzTG1jR2JVS08zYUFBR1laaGhkTVhyZ3hueTl5N1k5ZkFTc3V0blFaUm02WFd0Y2Y2bTR5Rm53XzhTZV8wYy1YWVRNQWo3Vjc5VF9GeXJMaU9zZnhOV3N4aDNkbmcyalJnenlReWFCamtKS0NPZWNLRV9EQ1A3SEVLeU9BNjBvYzd6VzNnQQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.51,
-      "source_weight": 0.85,
-      "fetched_at": "2026-11-16T16:55:16.060Z"
     }
   ]
 }
