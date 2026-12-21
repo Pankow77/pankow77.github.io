@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-21T03:06:31.622Z",
+  "last_fetch": "2026-12-21T03:34:26.494Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -93,6 +93,30 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-20T23:04:48.027Z"
+    },
+    {
+      "id": "rss_0e4afac650a2d593",
+      "timestamp": 1797805740000,
+      "source": "OSINT",
+      "actor": "other",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "21 Indian seafarers safe after Iraq drone attack; 19 safe after Red Sea tanker hit: Sonowal - https://www.indiagazette.com/",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQcXR6ZThFTi1VUmhXVGM4YU9ET0pwbXpCZjJ3S1c3YkxYLUJlZjZ3VTJWWkxYODNYU1pVQ2RKbmJxWmt0M0M3MWlFajVjaXlKUFVrc3NVV3ZaVU9nb0l1NnlEeHhSMnJfV0RWc3NGVXZiZUFWQUpubVpURUxzeDZWeG5LQzgzeFRrTkJPRVVmSnVOZE9kNmwxaG9XTVFSbmd6N0NyWmxneFJYaW5oNThxenN1NGxkRDRXS2hRakRQRlNtOXA3N1RvTnkxWVdtZw?oc=5\" target=\"_blank\">21 Indian seafarers safe after Iraq drone attack; 19 safe after Red Sea tanker hit: Sonowal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://www.indiagaz",
+      "tags": [
+        "drone",
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcXR6ZThFTi1VUmhXVGM4YU9ET0pwbXpCZjJ3S1c3YkxYLUJlZjZ3VTJWWkxYODNYU1pVQ2RKbmJxWmt0M0M3MWlFajVjaXlKUFVrc3NVV3ZaVU9nb0l1NnlEeHhSMnJfV0RWc3NGVXZiZUFWQUpubVpURUxzeDZWeG5LQzgzeFRrTkJPRVVmSnVOZE9kNmwxaG9XTVFSbmd6N0NyWmxneFJYaW5oNThxenN1NGxkRDRXS2hRakRQRlNtOXA3N1RvTnkxWVdtZw?oc=5",
+      "feed_id": "gn-shipping-redsea",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-21T03:34:26.489Z"
     },
     {
       "id": "rss_ba485e3db4e471ec",
@@ -10968,27 +10992,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-16T00:08:01.927Z"
-    },
-    {
-      "id": "rss_bad22412a37ca52f",
-      "timestamp": 1794771900000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Houthis Recapture Positions Overlooking the Bab el Mandeb - The Maritime Executive",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOUEJCbkozbTQtbjNuWXFhNTBqUm9KVjI1em9Wa2RRWUtQS1VyVkh6NXk4UFRrVk50LUxNU0lTOUh0bDVYTlNXSnhZVWlJcGM1NU1OaHZrYkprZ1RnTVpNSFgzQmhOMUZmclViblVMOGFxRGVEV1JoMXJpTURyU3o2RWtRWU5aa1czV0RfSDNYZjBzQ2o3T1lxUklQbWE?oc=5\" target=\"_blank\">Houthis Recapture Positions Overlooking the Bab el Mandeb</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Maritime Executive</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUEJCbkozbTQtbjNuWXFhNTBqUm9KVjI1em9Wa2RRWUtQS1VyVkh6NXk4UFRrVk50LUxNU0lTOUh0bDVYTlNXSnhZVWlJcGM1NU1OaHZrYkprZ1RnTVpNSFgzQmhOMUZmclViblVMOGFxRGVEV1JoMXJpTURyU3o2RWtRWU5aa1czV0RfSDNYZjBzQ2o3T1lxUklQbWE?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-15T20:05:52.846Z"
     }
   ]
 }
