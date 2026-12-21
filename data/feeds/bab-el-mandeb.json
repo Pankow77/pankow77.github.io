@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-21T02:07:00.705Z",
+  "last_fetch": "2026-12-21T02:33:41.042Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -69,6 +69,27 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-20T23:04:48.027Z"
+    },
+    {
+      "id": "rss_ba485e3db4e471ec",
+      "timestamp": 1797798789000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "claim",
+      "intensity": 2,
+      "text_summary": "Houthi group claims 3 attacks on Saudi ports, energy facilities - Anadolu Ajansı",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUENja0xKbk9vSmxzWU93X2V1cHpuVWVnYVMzOUR5UjBBWG9QWXB1d3Q0amRoUmluQWFzLXRPQnZmT01zOXFOZWlXV2hLWlYwMGFaSGM1OGoybjBOWHJTU1lGQ3FyUTFfSWE3bV9HNnRCVm5iTXpvbEwybVhncWVMQWJxNlN6UElIa0V1Um50YXJNUVhhMnB2c2tYWXJHSmlHaERCUnJldVBQNzQ?oc=5\" target=\"_blank\">Houthi group claims 3 attacks on Saudi ports, energy facilities</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anadolu Ajansı</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUENja0xKbk9vSmxzWU93X2V1cHpuVWVnYVMzOUR5UjBBWG9QWXB1d3Q0amRoUmluQWFzLXRPQnZmT01zOXFOZWlXV2hLWlYwMGFaSGM1OGoybjBOWHJTU1lGQ3FyUTFfSWE3bV9HNnRCVm5iTXpvbEwybVhncWVMQWJxNlN6UElIa0V1Um50YXJNUVhhMnB2c2tYWXJHSmlHaERCUnJldVBQNzQ?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-21T02:33:39.632Z"
     },
     {
       "id": "rss_0c0a6150279d2177",
@@ -10965,27 +10986,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-16T00:08:01.927Z"
-    },
-    {
-      "id": "rss_0533d129f3dd5d1e",
-      "timestamp": 1794766158000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Video | Yemen's Houthi Rebels Release 600 War Detainees Captured In Latest Escalation Of Fighting - NDTV",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd2FJbFZ3X0VLaFNsYVFoQ3pvb1hYMmd3aG5UalJWaEQ2QWhxWGJqeTRlOTBuREdSX29STTRwUjF0U0h1cmlLSDEzYUZpMTFmVWZYY0NwZXhUaW1rSmlnY1JiWXkzWnZVX003dk5hQ0R1ZTJIOXlLX0N5WVRIODNXUlE2YTdTeE5kNHo0WjZYOThLd3F6TFlnWkRrRkoydk43NWcyNXJCeVoyS1NPcWxuYUZCYWZYN1dhOTZaR3RJSXBSdw?oc=5\" target=\"_blank\">Video | Yemen's Houthi Rebels Release 600 War Detainees Captured In Latest Escalation Of Fighting</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NDTV</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd2FJbFZ3X0VLaFNsYVFoQ3pvb1hYMmd3aG5UalJWaEQ2QWhxWGJqeTRlOTBuREdSX29STTRwUjF0U0h1cmlLSDEzYUZpMTFmVWZYY0NwZXhUaW1rSmlnY1JiWXkzWnZVX003dk5hQ0R1ZTJIOXlLX0N5WVRIODNXUlE2YTdTeE5kNHo0WjZYOThLd3F6TFlnWkRrRkoydk43NWcyNXJCeVoyS1NPcWxuYUZCYWZYN1dhOTZaR3RJSXBSdw?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-15T20:05:52.847Z"
     }
   ]
 }
