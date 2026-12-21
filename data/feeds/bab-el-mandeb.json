@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-21T18:32:50.227Z",
+  "last_fetch": "2026-12-21T19:03:53.635Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_f0c69853c6213663",
+      "timestamp": 1797878923000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Arab League Condemns Houthi Attack on Marine Pier at Jazan Port - وكالة الأنباء السعودية",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE4xODVsMzVQdDNnSWFXLTBCLVdOMnZoUmtMdmJBazNDT3ZYQUV4Ums0ZVdNbHFqSXZBRE1sOUFreDMydl9CQ2w4Vnh3?oc=5\" target=\"_blank\">Arab League Condemns Houthi Attack on Marine Pier at Jazan Port</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">وكالة الأنباء السعودية</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4xODVsMzVQdDNnSWFXLTBCLVdOMnZoUmtMdmJBazNDT3ZYQUV4Ums0ZVdNbHFqSXZBRE1sOUFreDMydl9CQ2w4Vnh3?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-21T19:03:52.292Z"
+    },
     {
       "id": "rss_0362a32c58cf4e19",
       "timestamp": 1797868066000,
@@ -10988,27 +11009,6 @@
       "confidence": 0.51,
       "source_weight": 0.85,
       "fetched_at": "2026-11-18T17:44:56.874Z"
-    },
-    {
-      "id": "rss_b3273b2e45d554a3",
-      "timestamp": 1795012553000,
-      "source": "Reuters",
-      "actor": "other",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Explainer: Untangling Yemen's complex civil war - Reuters",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQa0J1RHJ6TjZHamcyQVhxV3ltZWJfbEtIMGxCVldQUXJFY1BjWDl4MHN5MmZYeEdKdFdrT2thU2o5UkVQZ01ld0tCc1ZDa0xRNThENUNEYzMxV1BTeFhadFBOS3dUM0h2blFYV3ltNDVPcGpkbnZIZ0VaT3NTUlRqTlExeEQ0RjFyQXBqbXV6Y0lXOEQw?oc=5\" target=\"_blank\">Explainer: Untangling Yemen's complex civil war</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQa0J1RHJ6TjZHamcyQVhxV3ltZWJfbEtIMGxCVldQUXJFY1BjWDl4MHN5MmZYeEdKdFdrT2thU2o5UkVQZ01ld0tCc1ZDa0xRNThENUNEYzMxV1BTeFhadFBOS3dUM0h2blFYV3ltNDVPcGpkbnZIZ0VaT3NTUlRqTlExeEQ0RjFyQXBqbXV6Y0lXOEQw?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.51,
-      "source_weight": 0.85,
-      "fetched_at": "2026-11-18T17:44:56.875Z"
     }
   ]
 }
