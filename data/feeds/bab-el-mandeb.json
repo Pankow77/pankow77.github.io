@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-21T11:32:46.514Z",
+  "last_fetch": "2026-12-21T12:06:59.300Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_99b0d6d30ed00af7",
+      "timestamp": 1797854525000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Yemen Conflict Escalates on Multiple Fronts as Houthi Attack Kills One in Saudi Arabia , Rights Group Reports 1,093 Violations in Taiz - Yemen Online",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xdUtLdEkxWDdfbjYtb21ETzFSVnF5RWQzd3dLdHM1d2FWQ2ZPRTFJVGJhUGczNDZuZkxRNWJmOE1kSGx2a3pEWEt0cE9NeDFZV1dDUnRKU2VRZw?oc=5\" target=\"_blank\">Yemen Conflict Escalates on Multiple Fronts as Houthi Attack Kills One in Saudi Arabia , Rights Group Reports 1,093 Violations in Taiz</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yemen Online</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xdUtLdEkxWDdfbjYtb21ETzFSVnF5RWQzd3dLdHM1d2FWQ2ZPRTFJVGJhUGczNDZuZkxRNWJmOE1kSGx2a3pEWEt0cE9NeDFZV1dDUnRKU2VRZw?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-21T12:06:58.059Z"
+    },
     {
       "id": "rss_07c142f150408cf0",
       "timestamp": 1797849003000,
@@ -10981,27 +11002,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-17T18:05:06.641Z"
-    },
-    {
-      "id": "rss_528789d640399538",
-      "timestamp": 1794901770000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Houthi gains near Aden raise fears of wider Yemen offensive - The Jerusalem Post",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1oQWZFNmNVc1Q1Z3ViZHFqb3U2d2I0bWlqTVpoS1JQaWhmWEZBVTYyYWxKMER5ZllzZ3lwSlJUYnlYV2lYajVneGc1NlI2VFN2d0hIblNNS3h1eXpp?oc=5\" target=\"_blank\">Houthi gains near Aden raise fears of wider Yemen offensive</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Jerusalem Post</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1oQWZFNmNVc1Q1Z3ViZHFqb3U2d2I0bWlqTVpoS1JQaWhmWEZBVTYyYWxKMER5ZllzZ3lwSlJUYnlYV2lYajVneGc1NlI2VFN2d0hIblNNS3h1eXpp?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-17T08:45:19.513Z"
     }
   ]
 }
