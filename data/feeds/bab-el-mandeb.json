@@ -1,8 +1,31 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-21T07:05:38.525Z",
+  "last_fetch": "2026-12-21T07:33:21.658Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_7ecd8820cc1368fd",
+      "timestamp": 1797837443000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Coalition Vows Response to Houthis Attack on Jazan Port - ASHARQ AL-AWSAT English",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQNWkxTDlXVW1abG1GTmVjSzdJYzM5Q2tYQWd0Z3ZZR18zNlBSSXR2R0xMLVJkRXpFczlQMVNtNmEzOVItRjkyclZOOC1XMTBhdWFRclIxSkNYelJCVm5Mci1xNnNINm9ZMDd6UWlIOTltYTF0dzFtMjJDRTB1SXBHSmJvaVZQdEJMQ2EwSVRMTjlPM2s?oc=5\" target=\"_blank\">Coalition Vows Response to Houthis Attack on Jazan Port</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ASHARQ AL-AWSAT English</font>",
+      "tags": [
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNWkxTDlXVW1abG1GTmVjSzdJYzM5Q2tYQWd0Z3ZZR18zNlBSSXR2R0xMLVJkRXpFczlQMVNtNmEzOVItRjkyclZOOC1XMTBhdWFRclIxSkNYelJCVm5Mci1xNnNINm9ZMDd6UWlIOTltYTF0dzFtMjJDRTB1SXBHSmJvaVZQdEJMQ2EwSVRMTjlPM2s?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-21T07:33:20.340Z"
+    },
     {
       "id": "rss_8c73898ba5a297de",
       "timestamp": 1797834566000,
@@ -10971,27 +10994,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-16T06:59:49.440Z"
-    },
-    {
-      "id": "rss_a9b89a48818fae9f",
-      "timestamp": 1794806850000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Houthi forces take over from Dhubab to Bab el-Mandeb after Saudi-backed forces withdraw from the area, in Taiz Governorate - The Lufkin Daily News",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMikwJBVV95cUxOdlZTRmZ6a3RFSVV4OW9LV05UYS1pa09maWhSVHVaRGtlbXJQQTM2cWtzUDl5QWJ5ak1YZ29mX3JxTUxnNHBuZ3pwNVBVd0ZfVXd3VUtEaV81MllId2h2aUlwUUU4NWRYbTl3TDdqOHJ0djVMZ1kwN3A1N0xzTzJVc25qSER4Z0F5dGdYN1hSU3dYSFNicGFDZ2lWb1FkSHh1WC1OZ1RnQy12cUpsQWJldEhsTnVWMm5KODZ6YmVkV0M2UHJjOHNPM0Z0OUJUVGJCVVZZeXZzMk04SUlDTE84SEtwS2Jod2xpNW82RnpuS2xva2V4QWhfZ21CZDZibTFYU3ctMHFkdzlwTjNyd3piTlQ1QQ?oc=5\" target=\"_blank\">Houthi forces take over from Dhubab to Bab el-Mandeb afte",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOdlZTRmZ6a3RFSVV4OW9LV05UYS1pa09maWhSVHVaRGtlbXJQQTM2cWtzUDl5QWJ5ak1YZ29mX3JxTUxnNHBuZ3pwNVBVd0ZfVXd3VUtEaV81MllId2h2aUlwUUU4NWRYbTl3TDdqOHJ0djVMZ1kwN3A1N0xzTzJVc25qSER4Z0F5dGdYN1hSU3dYSFNicGFDZ2lWb1FkSHh1WC1OZ1RnQy12cUpsQWJldEhsTnVWMm5KODZ6YmVkV0M2UHJjOHNPM0Z0OUJUVGJCVVZZeXZzMk04SUlDTE84SEtwS2Jod2xpNW82RnpuS2xva2V4QWhfZ21CZDZibTFYU3ctMHFkdzlwTjNyd3piTlQ1QQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-16T06:59:49.439Z"
     }
   ]
 }
