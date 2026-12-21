@@ -1,8 +1,32 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-21T02:33:41.042Z",
+  "last_fetch": "2026-12-21T03:06:31.622Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_9b159df6dea22265",
+      "timestamp": 1797821520000,
+      "source": "OSINT",
+      "actor": "other",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "21 Indian seafarers safe after Iraq drone attack; 19 safe after Red Sea tanker hit: Sonowal - ANI News",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTXUyX2lzRWNPbWN3aGI2ZjRaZzhnWFVldEFLMXR2NUdETnFBWVFidlMxNG5zdFVHTlFRTXI1SDNWM3puODFtY0VPWGNFd3g5STRUSjBKMXVNRFJWS01XMkNsaExqMDItQ3RkTTY4RHQ2bFhpbVI3SDdCbV9oaFI5OXc4VWhqWWJtOGx5emdNTTFHOUI1anpHRlJVc2NrNTJmTVNmQ3JNQVBfVFY2R29acTdva1pPOEdXZWhIcGtVMDVVeDYxc2ZiU09KY2N0SnlwZERhYmFtdERUajdENFNXWGR6Nk9PUWJW?oc=5\" target=\"_blank\">21 Indian seafarers safe after Iraq drone attack; 19 safe after Red Sea tanker hit: Sonowal</a>&nbsp;&nbsp;<font co",
+      "tags": [
+        "drone",
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTXUyX2lzRWNPbWN3aGI2ZjRaZzhnWFVldEFLMXR2NUdETnFBWVFidlMxNG5zdFVHTlFRTXI1SDNWM3puODFtY0VPWGNFd3g5STRUSjBKMXVNRFJWS01XMkNsaExqMDItQ3RkTTY4RHQ2bFhpbVI3SDdCbV9oaFI5OXc4VWhqWWJtOGx5emdNTTFHOUI1anpHRlJVc2NrNTJmTVNmQ3JNQVBfVFY2R29acTdva1pPOEdXZWhIcGtVMDVVeDYxc2ZiU09KY2N0SnlwZERhYmFtdERUajdENFNXWGR6Nk9PUWJW?oc=5",
+      "feed_id": "gn-shipping-redsea",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-21T03:06:31.617Z"
+    },
     {
       "id": "rss_0aada8d0b1229b8f",
       "timestamp": 1797810090000,
@@ -10965,27 +10989,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-15T20:05:52.846Z"
-    },
-    {
-      "id": "rss_a1da0b78c7f7c610",
-      "timestamp": 1794770934000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Yemen's Houthis advance on Aden as government forces retreat to defend their capital - France 24",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMlplQ1FWeGJOU2JaMy1ydHJrTS1BTXljaWlzQmFqYzBqMUFERXVtczkxWEVGUUd4QktrSU5JMUt1TzlLeDNtM0FHaDROMWVkVm5GQXJLXzRzd05NWmcxNG43X3h4Ny1EZGZfNG45TjQ5M2p6OEtCWWRacnpLamZUbF93NEFJT0lUVnlPLXIyUFJFaWVYcm1QNmZYeEM2N1h2NVJBek52cVNnTW13SnhJck9QS3FDWkhjOFc0SVQyRkI?oc=5\" target=\"_blank\">Yemen's Houthis advance on Aden as government forces retreat to defend their capital</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">France 24</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMlplQ1FWeGJOU2JaMy1ydHJrTS1BTXljaWlzQmFqYzBqMUFERXVtczkxWEVGUUd4QktrSU5JMUt1TzlLeDNtM0FHaDROMWVkVm5GQXJLXzRzd05NWmcxNG43X3h4Ny1EZGZfNG45TjQ5M2p6OEtCWWRacnpLamZUbF93NEFJT0lUVnlPLXIyUFJFaWVYcm1QNmZYeEM2N1h2NVJBek52cVNnTW13SnhJck9QS3FDWkhjOFc0SVQyRkI?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-16T00:08:01.927Z"
     }
   ]
 }
