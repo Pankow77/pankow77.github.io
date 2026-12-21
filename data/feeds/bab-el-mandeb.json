@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-21T17:04:16.329Z",
+  "last_fetch": "2026-12-21T18:05:39.477Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_0362a32c58cf4e19",
+      "timestamp": 1797868066000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Jordan Slams Houthi Attack on Saudi Arabia’s Jazan Port - وكالة الانباء الاردنية",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOS1luR2lWZGVucURiLWprbV8zblhEVGJKTlBoTm9Ca3B4MUNKVzhVeXk3ZVJxb3IzMGNnYVZhcTY4OXJ4QTA1QnFVWjVmY0UycVRfZ3FIMWRuMHlfMWU1eWlQa0N1MkhsZW5jbmZ4cldJZEVWd0xFVk5obnMzZmRwQmdmdGtrSlRvcjdZ?oc=5\" target=\"_blank\">Jordan Slams Houthi Attack on Saudi Arabia’s Jazan Port</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">وكالة الانباء الاردنية</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOS1luR2lWZGVucURiLWprbV8zblhEVGJKTlBoTm9Ca3B4MUNKVzhVeXk3ZVJxb3IzMGNnYVZhcTY4OXJ4QTA1QnFVWjVmY0UycVRfZ3FIMWRuMHlfMWU1eWlQa0N1MkhsZW5jbmZ4cldJZEVWd0xFVk5obnMzZmRwQmdmdGtrSlRvcjdZ?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-21T18:05:37.992Z"
+    },
     {
       "id": "rss_371220989726159c",
       "timestamp": 1797859465000,
@@ -49,6 +70,27 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-21T13:32:33.034Z"
+    },
+    {
+      "id": "rss_defe4d1056683e23",
+      "timestamp": 1797854786000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Houthis Hit Saudi Red Sea Port as Attacks Intensify - Crude Oil Prices Today | OilPrice.com",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ21fNTdNWEp0bDVjaHlEcTYtQ0NUWW8yYlhHaDBQUUlIX3BBZVVOeVhiUzdwWXFpLVQ2eEFrZUhuRXd3ZlRBZTRZVGRBSW9qZlpKc2RwRWZabVhraGd5X0JvbGxFVHRvYU9nd1QwQ0ltNGtsRXVGREs2SlNzeV9JQWswVmIxTTdYN0V4YURnczJ0REhMZ0l2TW5CaHE4WlhFVXBmaDRJUnhTSjDSAbABQVVfeXFMTy1DRkJKRUJWRWtuNjNJUU1sUlZoaS1HVWl2clJydGptVWtjMFRhRTMyeWw4ejZZVFY5Vkt5Tjh5SEpNZkxEMzhzWmpWclk1TDV0Tngwa1pLMVNmWEprbnpzSF9nSEJqeFVlUmZVOEpxbnNTdlBJQnJ6ZUxNMVl6QjladTdYcWJxRERxSHl0eTJ6emxmTzZ6OGx0ZTNOZEkxbT",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ21fNTdNWEp0bDVjaHlEcTYtQ0NUWW8yYlhHaDBQUUlIX3BBZVVOeVhiUzdwWXFpLVQ2eEFrZUhuRXd3ZlRBZTRZVGRBSW9qZlpKc2RwRWZabVhraGd5X0JvbGxFVHRvYU9nd1QwQ0ltNGtsRXVGREs2SlNzeV9JQWswVmIxTTdYN0V4YURnczJ0REhMZ0l2TW5CaHE4WlhFVXBmaDRJUnhTSjDSAbABQVVfeXFMTy1DRkJKRUJWRWtuNjNJUU1sUlZoaS1HVWl2clJydGptVWtjMFRhRTMyeWw4ejZZVFY5Vkt5Tjh5SEpNZkxEMzhzWmpWclk1TDV0Tngwa1pLMVNmWEprbnpzSF9nSEJqeFVlUmZVOEpxbnNTdlBJQnJ6ZUxNMVl6QjladTdYcWJxRERxSHl0eTJ6emxmTzZ6OGx0ZTNOZEkxbTctUUhxdjhmbFJFWXVhdUc?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-21T18:05:37.991Z"
     },
     {
       "id": "rss_99b0d6d30ed00af7",
@@ -10967,48 +11009,6 @@
       "confidence": 0.51,
       "source_weight": 0.85,
       "fetched_at": "2026-11-18T17:44:56.875Z"
-    },
-    {
-      "id": "rss_c4c7d85b9bb09a75",
-      "timestamp": 1795009348000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Saudi-backed forces launch a major attack on Houthi rebels in Yemen, and other Mideast news - WTOP News",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNVnFpT0U2Qm9hRzlxcGo5ejU4MGExLXF5XzRzTFUwSjUzQ3BoTGVENDlxaXNkaXZSRnJVd2tud0ZRa2dLUmxLOHoyZVlhdVhrVkRmcGZEYi1fbjBSM2lOQzZvaXBZVmJFdzhCSDNtNmhGbkNod0hTX1ktaXh0V2MtRzhMUVg1ZXhTcGFtTGJ1ZTlHU29zRHBTdlVzSGdGeXg5dkZIR2xJOXhGbERS?oc=5\" target=\"_blank\">Saudi-backed forces launch a major attack on Houthi rebels in Yemen, and other Mideast news</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WTOP News</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVnFpT0U2Qm9hRzlxcGo5ejU4MGExLXF5XzRzTFUwSjUzQ3BoTGVENDlxaXNkaXZSRnJVd2tud0ZRa2dLUmxLOHoyZVlhdVhrVkRmcGZEYi1fbjBSM2lOQzZvaXBZVmJFdzhCSDNtNmhGbkNod0hTX1ktaXh0V2MtRzhMUVg1ZXhTcGFtTGJ1ZTlHU29zRHBTdlVzSGdGeXg5dkZIR2xJOXhGbERS?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-18T17:44:56.874Z"
-    },
-    {
-      "id": "rss_cb814ee903a417bb",
-      "timestamp": 1795001607000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "defensive",
-      "intensity": 3,
-      "text_summary": "Saudi Arabia says it repelled another Houthi attack on Riyadh area - Yahoo",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNdmVNOTJ4cUphMnd2TUlFUGdtZ1lxZ01iVXE2RHdCUzNpckVJM0JyLXUtUHBxMmJ1YXc3U0hjM3FqRXpfMnB6YUhmSGtwbzFHUVF0MXgzWEFReE5uLURDaGhCVHJ1S2o1VmhUZ1BQY0hnUmtRSGJacDlWZWZodWpKTFo5U2FZVERVM3lDNVRkeWxlZGNvUVE?oc=5\" target=\"_blank\">Saudi Arabia says it repelled another Houthi attack on Riyadh area</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdmVNOTJ4cUphMnd2TUlFUGdtZ1lxZ01iVXE2RHdCUzNpckVJM0JyLXUtUHBxMmJ1YXc3U0hjM3FqRXpfMnB6YUhmSGtwbzFHUVF0MXgzWEFReE5uLURDaGhCVHJ1S2o1VmhUZ1BQY0hnUmtRSGJacDlWZWZodWpKTFo5U2FZVERVM3lDNVRkeWxlZGNvUVE?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-18T17:44:56.874Z"
     }
   ]
 }
