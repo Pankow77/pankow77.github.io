@@ -1,8 +1,75 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-21T10:33:06.964Z",
+  "last_fetch": "2026-12-21T11:04:17.338Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_07c142f150408cf0",
+      "timestamp": 1797849003000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Coalition announces a Houthi attack on a marine pier in Jazan - جريدة القدس",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOdzcyNzNQM1ZXYS1wVkpuSlUzcmJpQUp2X1ZSUkhQUXI2VTZCX1I2ZUVyT2l4SUlDMEtYMng4eDZpeF9HUHp1Ny14OXRzVlBuVy1oU0lXRm1uVVZqcWYyQ1oxNWplLUV6YlBISW1XUEU3WkFuNHJLZmt5eDdTdGlEX0VOQm81UTV3R1huMmlIdjFFcHZXYWxDaVY2QVI?oc=5\" target=\"_blank\">Coalition announces a Houthi attack on a marine pier in Jazan</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">جريدة القدس</font>",
+      "tags": [
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdzcyNzNQM1ZXYS1wVkpuSlUzcmJpQUp2X1ZSUkhQUXI2VTZCX1I2ZUVyT2l4SUlDMEtYMng4eDZpeF9HUHp1Ny14OXRzVlBuVy1oU0lXRm1uVVZqcWYyQ1oxNWplLUV6YlBISW1XUEU3WkFuNHJLZmt5eDdTdGlEX0VOQm81UTV3R1huMmlIdjFFcHZXYWxDaVY2QVI?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-21T11:04:16.019Z"
+    },
+    {
+      "id": "rss_5014db4d0547f098",
+      "timestamp": 1797847920000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Likely Houthi attack kills 1 at Saudi port, 2 vessels struck in Hormuz | Daily Sabah - Daily Sabah",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQOU9JWFpKanZfSFJVdEV3dVhBaEV4WFU4RXl1U2hzR0lRWGRfcjRmVTNoRUxGQVllRUpPZzhDZHBxQUM5WTg4SE9xMG94RlVIWHlhMjlFa0M5V2FYeGNVRnkxeXJxSVQtNVVENjhwLXFFMXFLdS1lNUtWaS11ZjRnQU9nVVRQcHM2Qi1oOFZfVmhNYmZ3MDFVdDFUeWQxMk5aZEtBXzR0VGttZVpXNzJTdtIBtgFBVV95cUxOYVdqZERhbl83WlVwdktZQ3QyMDA2LUxWMFNjYlJXRjBsVHgyY2NYdlpldlNidXNocGM2LVJIMzdzZHhJTkpyLTZXY1U3MGdkUHpoUWRHbUJ2QjVEM0hZMjB4cUY5bzNoU2hHclE2dGtaMjRjdUZQVGVDUXJfRTZIY3dwOExEZUd1eFN6bVFJSk5DQzZwdURnaE5KU2",
+      "tags": [
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOU9JWFpKanZfSFJVdEV3dVhBaEV4WFU4RXl1U2hzR0lRWGRfcjRmVTNoRUxGQVllRUpPZzhDZHBxQUM5WTg4SE9xMG94RlVIWHlhMjlFa0M5V2FYeGNVRnkxeXJxSVQtNVVENjhwLXFFMXFLdS1lNUtWaS11ZjRnQU9nVVRQcHM2Qi1oOFZfVmhNYmZ3MDFVdDFUeWQxMk5aZEtBXzR0VGttZVpXNzJTdtIBtgFBVV95cUxOYVdqZERhbl83WlVwdktZQ3QyMDA2LUxWMFNjYlJXRjBsVHgyY2NYdlpldlNidXNocGM2LVJIMzdzZHhJTkpyLTZXY1U3MGdkUHpoUWRHbUJ2QjVEM0hZMjB4cUY5bzNoU2hHclE2dGtaMjRjdUZQVGVDUXJfRTZIY3dwOExEZUd1eFN6bVFJSk5DQzZwdURnaE5KU2xKc2pyRmhpQnViTkR2ZkM2cnM0bkZadkRkZw?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-21T11:04:16.017Z"
+    },
+    {
+      "id": "rss_cebfbbc843029168",
+      "timestamp": 1797846846000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Yemen’s Houthis target Jeddah, Jizan installations in hostile strikes - The Arab Weekly",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPbktXbWlqUlQ2c3BZekZqcjRvYU1UWC0xc0l5SFZRTmNkRHJ1UjB6MEFkblVuRUtZMlp3VzFnUEdRRnZncnNab2J6T0ZqcDNDVkhZSDliWlB4OUhuUFg5R29WTERLeVpIOVFJRXl5ZWhPQzhDYVJ5R0gybmRyel9xSUkwcUxITFgzV0lGelAyQ0xnOFJp?oc=5\" target=\"_blank\">Yemen’s Houthis target Jeddah, Jizan installations in hostile strikes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Arab Weekly</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbktXbWlqUlQ2c3BZekZqcjRvYU1UWC0xc0l5SFZRTmNkRHJ1UjB6MEFkblVuRUtZMlp3VzFnUEdRRnZncnNab2J6T0ZqcDNDVkhZSDliWlB4OUhuUFg5R29WTERLeVpIOVFJRXl5ZWhPQzhDYVJ5R0gybmRyel9xSUkwcUxITFgzV0lGelAyQ0xnOFJp?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-21T11:04:16.018Z"
+    },
     {
       "id": "rss_38e77608acc42187",
       "timestamp": 1797846830000,
@@ -10935,71 +11002,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-17T08:45:19.513Z"
-    },
-    {
-      "id": "rss_89a94fdb564dae65",
-      "timestamp": 1794893633000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Houthi Forces Advance to Within 60 km of Aden as Yemeni Forces Retreat - https://houseofsaud.com/",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE5YQUZPX3puMnpUd0NScDRHOXlVLUQ3azdIeDhqcjBvN1dvWVFPSERZbGdvRWV1eHZBRUJaa0NrMjVoNXlvMVJqTmJza0JMdU1tTTRiNlJxeUlyaExmVjBxRGY4Z0FKeHY0TElVUWtib0ZmeVE?oc=5\" target=\"_blank\">Houthi Forces Advance to Within 60 km of Aden as Yemeni Forces Retreat</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://houseofsaud.com/</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5YQUZPX3puMnpUd0NScDRHOXlVLUQ3azdIeDhqcjBvN1dvWVFPSERZbGdvRWV1eHZBRUJaa0NrMjVoNXlvMVJqTmJza0JMdU1tTTRiNlJxeUlyaExmVjBxRGY4Z0FKeHY0TElVUWtib0ZmeVE?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-17T08:45:19.515Z"
-    },
-    {
-      "id": "rss_2f925885aac1e893",
-      "timestamp": 1794880429000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Houthi Bab el-Mandeb Gains and Saudi Arabia's Oil Exports - https://houseofsaud.com/",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE9RckhNZDE5THNhU1BBdXBQc1FtS3JRVWJfdVVJNjZ2N2V0X0tDLTdVdVdVbV9TTDM2a1NnVjBneC1KUkFxRVE2S3RrYTMzdWh6cWhqTGtFNWJKa3F6V080dnpiVVZZYW4ySWtfZTBPMA?oc=5\" target=\"_blank\">Houthi Bab el-Mandeb Gains and Saudi Arabia's Oil Exports</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://houseofsaud.com/</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RckhNZDE5THNhU1BBdXBQc1FtS3JRVWJfdVVJNjZ2N2V0X0tDLTdVdVdVbV9TTDM2a1NnVjBneC1KUkFxRVE2S3RrYTMzdWh6cWhqTGtFNWJKa3F6V080dnpiVVZZYW4ySWtfZTBPMA?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-17T08:45:19.514Z"
-    },
-    {
-      "id": "rss_f7432a06a2b63695",
-      "timestamp": 1794878232000,
-      "source": "OSINT",
-      "actor": "iran",
-      "action_type": "strike",
-      "intensity": 2,
-      "text_summary": "Middle East latest: Bahrain issues alert as Iran says it targeted US radar base - The National",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQjNXWEQxYjQwdW1vQVN6U1hRWldnaXJKSGEyaXJOc3N0UUREdUtFWHJSX29UZDNsbHlBTERxNWNOUG1YSF9CZlJFN3NwRGlZeDFtcUMxWk1vcXQ1VWQ5Y1A2TlBtSHpVQ21oUU1CSHB0Z1lubVRmRGE4U3h2bVlSOGZzSzlyXzBD?oc=5\" target=\"_blank\">Middle East latest: Bahrain issues alert as Iran says it targeted US radar base</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The National</font>",
-      "tags": [
-        "iran-proxy"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQjNXWEQxYjQwdW1vQVN6U1hRWldnaXJKSGEyaXJOc3N0UUREdUtFWHJSX29UZDNsbHlBTERxNWNOUG1YSF9CZlJFN3NwRGlZeDFtcUMxWk1vcXQ1VWQ5Y1A2TlBtSHpVQ21oUU1CSHB0Z1lubVRmRGE4U3h2bVlSOGZzSzlyXzBD?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-17T08:45:19.514Z"
     }
   ]
 }
