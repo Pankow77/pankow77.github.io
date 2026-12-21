@@ -1,8 +1,52 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-21T04:33:22.521Z",
+  "last_fetch": "2026-12-21T05:05:41.820Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_a902e86112826f3c",
+      "timestamp": 1797829175000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Saudi-Led Coalition Reports Houthi Attack on Jazan Port, Vows Response - Jordan News",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaWRudXJlLVlwcFE2SzR1WHQwUGI3RGw4UURkLVV0bGJvVUtpRDhnRm43MmdZbUUyLWpJamtmMWtxZ0xoRU9pZkRseGpOU04tMVpsUHNUc3MxYjRabWhocjVqN1A4UDJ0bVg2NUVJSUFWM3dobXpBZDI1S3EwbXF3Q3hhdThoWk5uQWZyZ3c0c0pkTXA5WFE5NUh5U3BaQ0xPNnlhZjdLNWZHdVBWX0d0TnhaaEU3MVk2R1pzZHc2c25jZw?oc=5\" target=\"_blank\">Saudi-Led Coalition Reports Houthi Attack on Jazan Port, Vows Response</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Jordan News</font>",
+      "tags": [
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaWRudXJlLVlwcFE2SzR1WHQwUGI3RGw4UURkLVV0bGJvVUtpRDhnRm43MmdZbUUyLWpJamtmMWtxZ0xoRU9pZkRseGpOU04tMVpsUHNUc3MxYjRabWhocjVqN1A4UDJ0bVg2NUVJSUFWM3dobXpBZDI1S3EwbXF3Q3hhdThoWk5uQWZyZ3c0c0pkTXA5WFE5NUh5U3BaQ0xPNnlhZjdLNWZHdVBWX0d0TnhaaEU3MVk2R1pzZHc2c25jZw?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-21T05:05:40.260Z"
+    },
+    {
+      "id": "rss_18fa45faef186975",
+      "timestamp": 1797827402000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Houthi attack targets a marine pier at Jazan port - جريدة القدس",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ2FUUlFOZnQ0TXVEZ2gzZFpTRHpoZjJ0R0RtNlc3TFhLZTZBSFhrdW9wSXdtMmlROVFJXzhxeEVIU2UtcThoSzF4bHpnc3JCQWpiUW1HTnJMS0xVQ1JqX0lZa1c2aXNEY19TSEpBWkhkS3NpZE5FbkdDM3J2cjBuaENvX240a2puemxHMw?oc=5\" target=\"_blank\">Houthi attack targets a marine pier at Jazan port</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">جريدة القدس</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ2FUUlFOZnQ0TXVEZ2gzZFpTRHpoZjJ0R0RtNlc3TFhLZTZBSFhrdW9wSXdtMmlROVFJXzhxeEVIU2UtcThoSzF4bHpnc3JCQWpiUW1HTnJMS0xVQ1JqX0lZa1c2aXNEY19TSEpBWkhkS3NpZE5FbkdDM3J2cjBuaENvX240a2puemxHMw?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-21T05:05:40.260Z"
+    },
     {
       "id": "rss_9b159df6dea22265",
       "timestamp": 1797821520000,
@@ -10950,48 +10994,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-16T06:59:49.438Z"
-    },
-    {
-      "id": "rss_fef0f9933a201658",
-      "timestamp": 1794785681000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Yemen: Anti-Houthi forces pull back from Bab el-Mandeb Strait as rebels advance towards Aden - DW.com",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPTS1tSGlzRkpkUW5oZzB4LTdKQllabHFIOUczNV9WeXMwLWJJOEhTN2RaQVVKbGowMjdMbXFydkluV0VUcDZ4OS1SNXd0azJXVmhZMjVtZDBGZjFZakR6Z05xajNRQ0JKandKYklnbVJ5YnFrbXFtbzhWZnlIZTZoLVY4UVVnSUVOMk5KOWV30gGOAUFVX3lxTE4xUFgzZURkM3gtYjlndThTLXk0WUVpT1VsTVJqeUVZbE5RUHRYdWtJUFVFM0hUcWlMcGVkcGJxSVlYTWNwVTd3NVo2ZXBKQW1YU3VEV3pXelY3VThVSzZGYk9SQm4xZWt4aGRMLWtuYUN1dkl6SUhIZnQwd1JhT0s1UDhDbERCb3oyMUtmYnc?oc=5\" target=\"_blank\">Yemen: Anti-Houthi forces pull back from",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTS1tSGlzRkpkUW5oZzB4LTdKQllabHFIOUczNV9WeXMwLWJJOEhTN2RaQVVKbGowMjdMbXFydkluV0VUcDZ4OS1SNXd0azJXVmhZMjVtZDBGZjFZakR6Z05xajNRQ0JKandKYklnbVJ5YnFrbXFtbzhWZnlIZTZoLVY4UVVnSUVOMk5KOWV30gGOAUFVX3lxTE4xUFgzZURkM3gtYjlndThTLXk0WUVpT1VsTVJqeUVZbE5RUHRYdWtJUFVFM0hUcWlMcGVkcGJxSVlYTWNwVTd3NVo2ZXBKQW1YU3VEV3pXelY3VThVSzZGYk9SQm4xZWt4aGRMLWtuYUN1dkl6SUhIZnQwd1JhT0s1UDhDbERCb3oyMUtmYnc?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-16T00:08:01.927Z"
-    },
-    {
-      "id": "rss_9c2f0537581dcc19",
-      "timestamp": 1794781980000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Major Red Sea strait falls under full Houthi control as Yemeni forces retreat - New York Post",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTVg1SDVYaGJ2NVNhVnQxMEM4dU1FX3EyelA1QTl6aTZiMmhmTXIzWkVPbzJkaEpYTy1aU0dUdUxUYjRCUlQxREhpcUVPQnl0ZE1LcU5jQ1pOTnBhdkhLcGc3MmppdzMzVG9JRnBacS1RQ3JrVXBIU0ZMaG5XbVJJcVJZOXA4UUtjYWJIRlNIOC04OUdBSlFReHY1S29KQ1AxTl91dnRqYlNCUUhCcVVFZDUwWGk2TjlnOHdB?oc=5\" target=\"_blank\">Major Red Sea strait falls under full Houthi control as Yemeni forces retreat</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">New York Post</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTVg1SDVYaGJ2NVNhVnQxMEM4dU1FX3EyelA1QTl6aTZiMmhmTXIzWkVPbzJkaEpYTy1aU0dUdUxUYjRCUlQxREhpcUVPQnl0ZE1LcU5jQ1pOTnBhdkhLcGc3MmppdzMzVG9JRnBacS1RQ3JrVXBIU0ZMaG5XbVJJcVJZOXA4UUtjYWJIRlNIOC04OUdBSlFReHY1S29KQ1AxTl91dnRqYlNCUUhCcVVFZDUwWGk2TjlnOHdB?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-16T00:08:01.927Z"
     }
   ]
 }
