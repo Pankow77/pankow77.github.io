@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-21T07:33:21.658Z",
+  "last_fetch": "2026-12-21T08:07:26.094Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -296,6 +296,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-20T20:05:13.814Z"
+    },
+    {
+      "id": "rss_b143251a7b56caa7",
+      "timestamp": 1797790837000,
+      "source": "Reuters",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Yemen's Houthis hit Saudi gas company with drone - Reuters",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5\" target=\"_blank\">Yemen's Houthis hit Saudi gas company with drone</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "tags": [
+        "drone"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.51,
+      "source_weight": 0.85,
+      "fetched_at": "2026-12-21T08:07:24.742Z"
     },
     {
       "id": "rss_7375c49eed07ab3e",
@@ -775,6 +798,27 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-20T02:32:44.169Z"
+    },
+    {
+      "id": "rss_d53b6a39177fa27b",
+      "timestamp": 1797719288000,
+      "source": "Reuters",
+      "actor": "houthi",
+      "action_type": "warning",
+      "intensity": 2,
+      "text_summary": "Yemen's Houthis threaten Saudi ports after Ras Isa operation - Reuters",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU1FZEtDTUFXOXFQR0JmN2d2aFpITTBtLTNrWTVQQ01ncld2WlhCSTF1NU91cGFGb3QyQnFlb0tIdzREY0lkSFVfNjlOdVFsOEtGQS13T1RJVEsxNEE1ekMyYl9uT2dmN1pwMFJiRlF0Q2k0V1prNHpVR0hhM1VGUUlRNnhwNG05Q2JiWWJtRXk5X2sxdzZGQVBPMXFDNS1hM1BoUl9BalM0ZkNQT29XOFJGZw?oc=5\" target=\"_blank\">Yemen's Houthis threaten Saudi ports after Ras Isa operation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU1FZEtDTUFXOXFQR0JmN2d2aFpITTBtLTNrWTVQQ01ncld2WlhCSTF1NU91cGFGb3QyQnFlb0tIdzREY0lkSFVfNjlOdVFsOEtGQS13T1RJVEsxNEE1ekMyYl9uT2dmN1pwMFJiRlF0Q2k0V1prNHpVR0hhM1VGUUlRNnhwNG05Q2JiWWJtRXk5X2sxdzZGQVBPMXFDNS1hM1BoUl9BalM0ZkNQT29XOFJGZw?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.51,
+      "source_weight": 0.85,
+      "fetched_at": "2026-12-21T08:07:24.743Z"
     },
     {
       "id": "rss_09ddc13882838bf0",
@@ -10952,48 +10996,6 @@
       "confidence": 0.51,
       "source_weight": 0.85,
       "fetched_at": "2026-11-16T16:55:16.060Z"
-    },
-    {
-      "id": "rss_337cb24bc820ab5b",
-      "timestamp": 1794834398000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Yemeni Forces Repel Houthi Attack in Taiz as Rights Groups Report Civilian Casualties - Yemen Online",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mejBvaDZ1eUNFZ2lVblQ4WWNsSEtld0dYY0dMY3kxQU91SldFWW1pZEl2ZE8tVnRBSTJLT29abGVLSzR6M3JjMWV4SmRHcEc5ZktSdXlycVE?oc=5\" target=\"_blank\">Yemeni Forces Repel Houthi Attack in Taiz as Rights Groups Report Civilian Casualties</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yemen Online</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mejBvaDZ1eUNFZ2lVblQ4WWNsSEtld0dYY0dMY3kxQU91SldFWW1pZEl2ZE8tVnRBSTJLT29abGVLSzR6M3JjMWV4SmRHcEc5ZktSdXlycVE?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-16T16:55:16.060Z"
-    },
-    {
-      "id": "rss_f0f9f019e362e30a",
-      "timestamp": 1794808336000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Anti-Houthi forces pull back as rebels advance - The Business Standard",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPQnZPQVM3R01YV3l3a0o4LUNWVkxWUVdKWTFJMzZNRnVlZW00dFQ5clE5ZDIzaGs2eUNtWUw0dFI2OU1Cajl2ZFRiOVNXdXZ3emZYR2I0ZVYwdlYyT3JzdWZ0YkJ1MWRmX3ZrQ05ZVDJWTS01YlEwVnFsTjJsVThJaGVkajNwX2RGclRYZTdMajlac2hmbXd2MlRmR2E?oc=5\" target=\"_blank\">Anti-Houthi forces pull back as rebels advance</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Business Standard</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQnZPQVM3R01YV3l3a0o4LUNWVkxWUVdKWTFJMzZNRnVlZW00dFQ5clE5ZDIzaGs2eUNtWUw0dFI2OU1Cajl2ZFRiOVNXdXZ3emZYR2I0ZVYwdlYyT3JzdWZ0YkJ1MWRmX3ZrQ05ZVDJWTS01YlEwVnFsTjJsVThJaGVkajNwX2RGclRYZTdMajlac2hmbXd2MlRmR2E?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-16T06:59:49.440Z"
     }
   ]
 }
