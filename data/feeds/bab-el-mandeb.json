@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-21T14:32:56.032Z",
+  "last_fetch": "2026-12-21T15:04:20.916Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -70,6 +70,27 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-21T12:06:58.059Z"
+    },
+    {
+      "id": "rss_c99e6774f0bb0153",
+      "timestamp": 1797852288000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Saudi Port Attacked as Houthis Step Up Strikes on Facilities - Bloomberg.com",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQMDJxWlljYk5vZ2JHVGhwVXVvN0h6VkcyTkYzY084YXRFaFpoTjB0NWc5OFBGSk5RbnFqejdFMUxpZ3dmTFZ4MXBDTXR1M1NfXzEyZEpSN2N1Q190T2w3ODRDWTVpbXZQbnBfQ1Q4UVIxQXRrcDJwNjEyT3NlVkZCcmZQUW05MTRUQmVVRUlvVWxTY082Y1c4Yko2ZDBQUEZGVXhJMk5CZmdTdHNuc004YUN3dlozdw?oc=5\" target=\"_blank\">Saudi Port Attacked as Houthis Step Up Strikes on Facilities</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMDJxWlljYk5vZ2JHVGhwVXVvN0h6VkcyTkYzY084YXRFaFpoTjB0NWc5OFBGSk5RbnFqejdFMUxpZ3dmTFZ4MXBDTXR1M1NfXzEyZEpSN2N1Q190T2w3ODRDWTVpbXZQbnBfQ1Q4UVIxQXRrcDJwNjEyT3NlVkZCcmZQUW05MTRUQmVVRUlvVWxTY082Y1c4Yko2ZDBQUEZGVXhJMk5CZmdTdHNuc004YUN3dlozdw?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-21T15:04:19.338Z"
     },
     {
       "id": "rss_07c142f150408cf0",
@@ -10988,27 +11009,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-18T17:44:56.874Z"
-    },
-    {
-      "id": "rss_126d18c194948d93",
-      "timestamp": 1794994301000,
-      "source": "OSINT",
-      "actor": "other",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "\"Extremely Loud\" Explosion In Saudi's Riyadh, Smoke Seen Near Airport - NDTV",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxOYVczOC1iS21va2NyZHB0ZS1jZllsOGtlRXk5eHpWUVQwbUpLLVltYUlkV3BzNGUtdmlkc1QtV29FVWZDd3N3QzVobllWOXNQNFY2bnhFaF82b29GVDFIUTBJVkVuT3Q4ZmplOEZDMnFnMm83alVzU0h0NmZ0S0VuZDM1NTBidzNvcS05Ym1kYTNGV1VOcFhzaEdjMDZLeGt3MjFoOHY4SHd4b29EY25FekVGUDdTZGtkeVNPY2c3Nzk0ejNpV0FFT290T0jSAdQBQVVfeXFMTjhXeGhzLUpoMm9ybGlXQU1ZSzlmRGFya3VCa3hjT2JBWGNkSUFWX2lucExPakc0d1o5VFhTWnl3SVI3Q1FEYTNXV2V1NXZFcFJFRFVLRTcwNldUMVRlX2FVcktqZDg0QWFqX2ZZVFBWRk5kdkppMnZFdzZqVjFzak",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYVczOC1iS21va2NyZHB0ZS1jZllsOGtlRXk5eHpWUVQwbUpLLVltYUlkV3BzNGUtdmlkc1QtV29FVWZDd3N3QzVobllWOXNQNFY2bnhFaF82b29GVDFIUTBJVkVuT3Q4ZmplOEZDMnFnMm83alVzU0h0NmZ0S0VuZDM1NTBidzNvcS05Ym1kYTNGV1VOcFhzaEdjMDZLeGt3MjFoOHY4SHd4b29EY25FekVGUDdTZGtkeVNPY2c3Nzk0ejNpV0FFT290T0jSAdQBQVVfeXFMTjhXeGhzLUpoMm9ybGlXQU1ZSzlmRGFya3VCa3hjT2JBWGNkSUFWX2lucExPakc0d1o5VFhTWnl3SVI3Q1FEYTNXV2V1NXZFcFJFRFVLRTcwNldUMVRlX2FVcktqZDg0QWFqX2ZZVFBWRk5kdkppMnZFdzZqVjFzakk4aWFDUjgyejZRLWtGRkxSeGxPS3BkX1prbVFyeXlaXzNXZGVCWlJxcVc3OURsVEY5Y2FZMndXU2d1SE1nbW5sdGExcjlXMTVlUnpMVndsZjl4cXU?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-18T17:44:56.876Z"
     }
   ]
 }
