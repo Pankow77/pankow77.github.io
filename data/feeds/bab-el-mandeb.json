@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-21T12:06:59.300Z",
+  "last_fetch": "2026-12-21T12:35:55.601Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -295,6 +295,29 @@
       "fetched_at": "2026-12-21T06:45:24.768Z"
     },
     {
+      "id": "rss_6b6c4e99415e881f",
+      "timestamp": 1797829444000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Houthis Threaten Saudi Red Sea Ports After Strike on Yemen’s Ras Isa - Ships &amp; Ports",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQOTRsZktNYXNZbjlNeVZtaThtaXlCQ19OX2FBWHk1SF82dUFzaUt1YjBsbFRjUGZaQmR2aTFRRmhmSnkzbWdnU19BMFZpSzd2QVllZjROdUNFT3owdDhSZzZ5U1ZIN1dpOGZvWGpZRnNsWFpsWGhmeDBOejhwMjQtWVBucVNtdDljZmpocnJVRGVQRHhDYWdRcVdSR2dZdw?oc=5\" target=\"_blank\">Houthis Threaten Saudi Red Sea Ports After Strike on Yemen’s Ras Isa</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Ships & Ports</font>",
+      "tags": [
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOTRsZktNYXNZbjlNeVZtaThtaXlCQ19OX2FBWHk1SF82dUFzaUt1YjBsbFRjUGZaQmR2aTFRRmhmSnkzbWdnU19BMFZpSzd2QVllZjROdUNFT3owdDhSZzZ5U1ZIN1dpOGZvWGpZRnNsWFpsWGhmeDBOejhwMjQtWVBucVNtdDljZmpocnJVRGVQRHhDYWdRcVdSR2dZdw?oc=5",
+      "feed_id": "gn-shipping-redsea",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-21T12:35:55.597Z"
+    },
+    {
       "id": "rss_a902e86112826f3c",
       "timestamp": 1797829175000,
       "source": "OSINT",
@@ -337,6 +360,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-21T05:05:40.260Z"
+    },
+    {
+      "id": "rss_b697e7edad99a524",
+      "timestamp": 1797823713000,
+      "source": "OSINT",
+      "actor": "other",
+      "action_type": "warning",
+      "intensity": 2,
+      "text_summary": "40 Indian seafarers safe after tanker attacks near Iraq and in Red Sea as maritime threats grow - Open Magazine",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOV9rejNSRDNkZHdmZHZyeW1UNzBxWmgyNmNvS1BkN2s4NlVtZXpJNmNaazQ0SUtONzBwUGdNaGNzWlpSZXBGR0VxTFYzWlJzU05ZWkUyYUZzSUNnTVB1ZFRLWFdwNEtRbUJPMjJISjBhenBNRlBDQVljZmN2SUhtd2RkYTV3VnJEdEplVDJwelFvdzN5OE1OdGFkVHNoMTJTYm1tWExyQktsN0NGT1pkN1dtd2xONmNSWjNQVThvX04wbm13MlhBWQ?oc=5\" target=\"_blank\">40 Indian seafarers safe after tanker attacks near Iraq and in Red Sea as maritime threats grow</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Open Magazine</font>",
+      "tags": [
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOV9rejNSRDNkZHdmZHZyeW1UNzBxWmgyNmNvS1BkN2s4NlVtZXpJNmNaazQ0SUtONzBwUGdNaGNzWlpSZXBGR0VxTFYzWlJzU05ZWkUyYUZzSUNnTVB1ZFRLWFdwNEtRbUJPMjJISjBhenBNRlBDQVljZmN2SUhtd2RkYTV3VnJEdEplVDJwelFvdzN5OE1OdGFkVHNoMTJTYm1tWExyQktsN0NGT1pkN1dtd2xONmNSWjNQVThvX04wbm13MlhBWQ?oc=5",
+      "feed_id": "gn-shipping-redsea",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-21T12:35:55.597Z"
     },
     {
       "id": "rss_9b159df6dea22265",
@@ -10953,50 +10999,6 @@
         "geo"
       ],
       "article_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTEdreDBPR0k1c2JZOFVFRnNpZ2lXdWFqR3Bmam9tZUNWWUVvNGdrTFhpWFhhQjZxMXdOd3JWNFV2bGh2ZVdDWkVEVWExb2ZUUW41MUtKT05pdXk0MXpVUWxwcF9BSTFUck5ETGFSZHZiTWgzZ0F5MU5GWWphLVN6dGNRRnZVYVZMdnJZRUxmWldzem9LV1A4N05oeElKalV5cXUzV0RUbzNOWHppZWNWZXhIX3U?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-17T18:05:06.641Z"
-    },
-    {
-      "id": "rss_f61e072636c65cdb",
-      "timestamp": 1794934652000,
-      "source": "OSINT",
-      "actor": "other",
-      "action_type": "strike",
-      "intensity": 2,
-      "text_summary": "Middle East latest: 21 Indians evacuated following strikes on tanker - The National",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNS1lqMnhfdVg2OGtJamZFSnh3Uzc2YzhteVFUemRxWTNsdjl6cU1nbDJyN2xJTUR4dGsyTEdDVC1YOXYtR0VjemJDSktyTlZFcTJBazM3cGJjRTVSWE8wVHJTaVkxTks2TjhSam95R2lWSWpySW1RclEtcmRQV1V6SVdHNUdkUEhUTGRkZngwcjExdjUwYXBGc3hQNG9KUQ?oc=5\" target=\"_blank\">Middle East latest: 21 Indians evacuated following strikes on tanker</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The National</font>",
-      "tags": [
-        "shipping"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNS1lqMnhfdVg2OGtJamZFSnh3Uzc2YzhteVFUemRxWTNsdjl6cU1nbDJyN2xJTUR4dGsyTEdDVC1YOXYtR0VjemJDSktyTlZFcTJBazM3cGJjRTVSWE8wVHJTaVkxTks2TjhSam95R2lWSWpySW1RclEtcmRQV1V6SVdHNUdkUEhUTGRkZngwcjExdjUwYXBGc3hQNG9KUQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-17T18:05:06.642Z"
-    },
-    {
-      "id": "rss_445af6bd1d1ae104",
-      "timestamp": 1794914237000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Yemeni Army Repels Houthi Attack in Southern Taiz as Rights Groups Report Civilian Casualties , Detentions - Yemen Online",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE95WDJ4cFFGWml3MngzZlF3R0RHRXlmclU1WDFscWxkd0hnNmRRZmpBS2c4MjRDWnJWUWZ3UjczZ3NZbWlrU2lFQ0dtb3JFakhfR3k3eHV5MkE?oc=5\" target=\"_blank\">Yemeni Army Repels Houthi Attack in Southern Taiz as Rights Groups Report Civilian Casualties , Detentions</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yemen Online</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95WDJ4cFFGWml3MngzZlF3R0RHRXlmclU1WDFscWxkd0hnNmRRZmpBS2c4MjRDWnJWUWZ3UjczZ3NZbWlrU2lFQ0dtb3JFakhfR3k3eHV5MkE?oc=5",
       "feed_id": "gn-redsea-houthi",
       "origin": "rss",
       "confidence": 0.3,
