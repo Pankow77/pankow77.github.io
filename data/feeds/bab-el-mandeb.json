@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-22T00:13:02.953Z",
+  "last_fetch": "2026-12-22T00:42:34.716Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_853281afa43fc899",
+      "timestamp": 1797888519000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "warning",
+      "intensity": 2,
+      "text_summary": "U.S. Travelers Advised to Reconsider Trips to UAE Due to Houthi Attack Threats - AOL.com",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxOd1U4VE0yMDdnc2oxUzE0bFlGendDNUNQMWxVVHNweVRuelhKd3hQNVU4SkxhQVdqVU9VU1ZqWE1PaTRyeGk1a2x0T2lldzA4eGZ1eG1RSEplMTZEVWNpZjk5RXJDdE41Z2wwUjZSYmNwY3ZwbGJVcUxzUmVNOFBNeVk0WEtTcUU?oc=5\" target=\"_blank\">U.S. Travelers Advised to Reconsider Trips to UAE Due to Houthi Attack Threats</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AOL.com</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd1U4VE0yMDdnc2oxUzE0bFlGendDNUNQMWxVVHNweVRuelhKd3hQNVU4SkxhQVdqVU9VU1ZqWE1PaTRyeGk1a2x0T2lldzA4eGZ1eG1RSEplMTZEVWNpZjk5RXJDdE41Z2wwUjZSYmNwY3ZwbGJVcUxzUmVNOFBNeVk0WEtTcUU?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-22T00:42:33.277Z"
+    },
     {
       "id": "rss_61b64c52065b114d",
       "timestamp": 1797885522000,
@@ -10983,27 +11004,6 @@
         "geo"
       ],
       "article_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTdScFFjTlhtU25LQmJvdEp1Vk5qZ3FtTFE3RkdXUzVDZFgtSnY3MkhTeW82UW9QTWVibnVQb2Nyb1RVYWlFTlpyd3JCdjIzVnV1QmVxUEUyTDhzWXdrZUhPN0N6aUxrYWN3NXdWcVNQeUtFVnFPMHRvSURyTFpMY0tvWmxoZ014aS1iWjVsMnRCVHFDeVhjcllvYw?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-18T17:44:56.875Z"
-    },
-    {
-      "id": "rss_fa8774ca8fb0e916",
-      "timestamp": 1795013417000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Houthi forces take over from Dhubab to Bab el-Mandeb after Saudi-backed forces withdraw from the area, in Taiz Governorate - The Lufkin Daily News",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMikwJBVV95cUxPU1Znb3hwdjRKZHZiQmpoZHJqdFhncHduZHJuc3VLRENrNnFxNjl4NmYyUFQ1WV9YMkRWdEpxVTNLblVkTUhXQ2VkTjRhcXFHSHpCd3p1TlFsMzRPSFA0NzVLV29TeU5HZmQ1SEEzSXA2YzY1YjJ0SW1PNkN5R1U1emFpR1F0Q3JSaWhpbmhMVzBRN3dGRVVOMjBTZmtJOXJnelR0VFRTcGZPQm5OUkFDQ05tQnhYVl9wT0hTOTM1N05laXhhdGZQZDhwbmllR2FneE1DUXhFNVVlMDUyeGpWTXA1VmItUEpZYmNuRjl4U01YVG1aM0lnMU55ZHRaZUUtRjZQSkZCNmVGOWdYYkxMZFF5QQ?oc=5\" target=\"_blank\">Houthi forces take over from Dhubab to Bab el-Mandeb afte",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPU1Znb3hwdjRKZHZiQmpoZHJqdFhncHduZHJuc3VLRENrNnFxNjl4NmYyUFQ1WV9YMkRWdEpxVTNLblVkTUhXQ2VkTjRhcXFHSHpCd3p1TlFsMzRPSFA0NzVLV29TeU5HZmQ1SEEzSXA2YzY1YjJ0SW1PNkN5R1U1emFpR1F0Q3JSaWhpbmhMVzBRN3dGRVVOMjBTZmtJOXJnelR0VFRTcGZPQm5OUkFDQ05tQnhYVl9wT0hTOTM1N05laXhhdGZQZDhwbmllR2FneE1DUXhFNVVlMDUyeGpWTXA1VmItUEpZYmNuRjl4U01YVG1aM0lnMU55ZHRaZUUtRjZQSkZCNmVGOWdYYkxMZFF5QQ?oc=5",
       "feed_id": "gn-redsea-houthi",
       "origin": "rss",
       "confidence": 0.3,
