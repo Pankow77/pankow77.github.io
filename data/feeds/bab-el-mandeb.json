@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-22T06:08:18.958Z",
+  "last_fetch": "2026-12-22T06:39:32.686Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_160f0e1c07ead782",
+      "timestamp": 1797921060000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Pakistan, UAE Condemn Houthi Attack on Saudi Arabia’s Jazan Port - ASHARQ AL-AWSAT English",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxONE5ObURPd2xDbHY2M1BFbVVvWmVSNVdMcDF3Vlo5bW8yMU14OW5TWHp2c2lNVHM3MnRLbXJ2S2oyV0dFQUtyWjItNmNyeEt1X3JKbW5FOFUxQVpWUWluSjV5S0hDRU1fS2hYUHpsVUdPU0dyelNLZGZISTQ5Qm9FdmJnNm1XNXJ3SFo3WE1WZ1ozb05FUXR3cDRycUhJUEFOdE9oNjA2QjhVZ2tQ?oc=5\" target=\"_blank\">Pakistan, UAE Condemn Houthi Attack on Saudi Arabia’s Jazan Port</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ASHARQ AL-AWSAT English</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONE5ObURPd2xDbHY2M1BFbVVvWmVSNVdMcDF3Vlo5bW8yMU14OW5TWHp2c2lNVHM3MnRLbXJ2S2oyV0dFQUtyWjItNmNyeEt1X3JKbW5FOFUxQVpWUWluSjV5S0hDRU1fS2hYUHpsVUdPU0dyelNLZGZISTQ5Qm9FdmJnNm1XNXJ3SFo3WE1WZ1ozb05FUXR3cDRycUhJUEFOdE9oNjA2QjhVZ2tQ?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-22T06:39:31.399Z"
+    },
     {
       "id": "rss_526ad9efb666154d",
       "timestamp": 1797908899000,
@@ -10983,27 +11004,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-19T05:40:44.173Z"
-    },
-    {
-      "id": "rss_3669d71061ea2132",
-      "timestamp": 1795058340000,
-      "source": "Reuters",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 2,
-      "text_summary": "Riyadh’s tallest skyscraper hit in Houthi strike on Saudi wealth fund HQ - Reuters",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUUVVMURmUjNxMHVQNThNQkRiUElQbkhnNVJNdkdVejBqLVVIRU1hUl9DWDhpYlFVWUtFZlo5dGNOSnFqTFU5VE93bXdGY3NaOEVmSERoWlJNOWhQN25NN3E1bGF1MEprczBsWFlkOHBDTUVLM21CSFJydjFzUFFaM2ozQU8wSTdnSENadVQ2UTNmSWhOMFBHNE1ZaDB5MURkMFM0cHZuU1BySDl0ZlQ2aDBEUEdmNUE5MnNzTnl2T2VBaV9sWUQ2Zg?oc=5\" target=\"_blank\">Riyadh’s tallest skyscraper hit in Houthi strike on Saudi wealth fund HQ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUUVVMURmUjNxMHVQNThNQkRiUElQbkhnNVJNdkdVejBqLVVIRU1hUl9DWDhpYlFVWUtFZlo5dGNOSnFqTFU5VE93bXdGY3NaOEVmSERoWlJNOWhQN25NN3E1bGF1MEprczBsWFlkOHBDTUVLM21CSFJydjFzUFFaM2ozQU8wSTdnSENadVQ2UTNmSWhOMFBHNE1ZaDB5MURkMFM0cHZuU1BySDl0ZlQ2aDBEUEdmNUE5MnNzTnl2T2VBaV9sWUQ2Zg?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.51,
-      "source_weight": 0.85,
-      "fetched_at": "2026-11-19T15:07:29.959Z"
     }
   ]
 }
