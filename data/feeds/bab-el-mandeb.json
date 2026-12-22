@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-22T21:03:57.942Z",
+  "last_fetch": "2026-12-22T21:32:33.694Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_94b22d9a69bf7806",
+      "timestamp": 1797970598000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Houthi attacks kill 214 civilians, injure 711 in Yemen’s Taiz since August - The Express Tribune",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOWlFPdmZYZHdpdVdad2VELTVFNjRsOVZDUEp0Y3MyWHJQYWV4ODQ1cVlFaHhiQUFyVC1WemlLaEdoWUtoWmxtZ3lsMFNDZmlHbElOLUUzdVh5bnloVk1OLV9rU1FpeDdVdEhmWDNDd3BaclJhUHhZSFdtNjJjclpuOFhMV3Z3V0RXYUlxQzlLTWgxTTFNNklrQ3J1QzhpNEFZbzZRdTlvWkMyQzBrMXRQVEFSRQ?oc=5\" target=\"_blank\">Houthi attacks kill 214 civilians, injure 711 in Yemen’s Taiz since August</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Express Tribune</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWlFPdmZYZHdpdVdad2VELTVFNjRsOVZDUEp0Y3MyWHJQYWV4ODQ1cVlFaHhiQUFyVC1WemlLaEdoWUtoWmxtZ3lsMFNDZmlHbElOLUUzdVh5bnloVk1OLV9rU1FpeDdVdEhmWDNDd3BaclJhUHhZSFdtNjJjclpuOFhMV3Z3V0RXYUlxQzlLTWgxTTFNNklrQ3J1QzhpNEFZbzZRdTlvWkMyQzBrMXRQVEFSRQ?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-22T21:32:32.462Z"
+    },
     {
       "id": "rss_081e62ac854480f1",
       "timestamp": 1797968947000,
@@ -10983,27 +11004,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-19T15:07:29.959Z"
-    },
-    {
-      "id": "rss_d7de7656583fdf8a",
-      "timestamp": 1795083780000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 3,
-      "text_summary": "Riyadh skyscraper housing Saudi wealth fund damaged in Houthi strike - New York Post",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQeEpINHBNUnVmd29MUUZSUk40dE5fS0tRa3pMZ0U1UDBNbUd1U2sxcjN2UkxzZ2hBeU1fd3BUOFB6RFFucl95VGlmdktJZFlBUkpZOVM3bTJrQ2J0UVlFbmRhRGtvR0Q1d29TSGtjck8wdko5eWJvYU53NlNDRFZnYll3Slc5a2hCcWV5Si1EYmhQZDRvMERha0E3QnpHVlhyS3Z0YlU2MA?oc=5\" target=\"_blank\">Riyadh skyscraper housing Saudi wealth fund damaged in Houthi strike</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">New York Post</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeEpINHBNUnVmd29MUUZSUk40dE5fS0tRa3pMZ0U1UDBNbUd1U2sxcjN2UkxzZ2hBeU1fd3BUOFB6RFFucl95VGlmdktJZFlBUkpZOVM3bTJrQ2J0UVlFbmRhRGtvR0Q1d29TSGtjck8wdko5eWJvYU53NlNDRFZnYll3Slc5a2hCcWV5Si1EYmhQZDRvMERha0E3QnpHVlhyS3Z0YlU2MA?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-19T15:07:29.960Z"
     }
   ]
 }
