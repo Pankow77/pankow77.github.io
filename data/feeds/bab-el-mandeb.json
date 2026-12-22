@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-22T16:32:45.476Z",
+  "last_fetch": "2026-12-22T17:04:23.560Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -23,6 +23,27 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-22T16:32:44.084Z"
+    },
+    {
+      "id": "rss_c0522659e4711a97",
+      "timestamp": 1797952680000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Attack in Sanaa kills 17, Houthis and Saudi-backed Yemeni government trade blame - The Straits Times",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQc2ljQlhSejBrNU5XOURmWEh4c2RnSEF5T3M5SGlOZHdHV2FxTFo5OGJzOVEzZV9wS3BXRFQ0N1hBNXFWbDMxWFNxRzVXYndtdV9ldlVhemFlNkNYMnJIeHpMZ2dVR3NYeDRUZng3TjZ5ODlJU2R4cXpjSDZ5amNhdkM1dzA2MHoyajE3Y0xwQWZXMVdYeTFRd2tqMkh3QU02WGpnSzg1WjBZTXh2R1M4LU9DOVRJQnloTXBXb2RSMWZQUWd1?oc=5\" target=\"_blank\">Attack in Sanaa kills 17, Houthis and Saudi-backed Yemeni government trade blame</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Straits Times</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQc2ljQlhSejBrNU5XOURmWEh4c2RnSEF5T3M5SGlOZHdHV2FxTFo5OGJzOVEzZV9wS3BXRFQ0N1hBNXFWbDMxWFNxRzVXYndtdV9ldlVhemFlNkNYMnJIeHpMZ2dVR3NYeDRUZng3TjZ5ODlJU2R4cXpjSDZ5amNhdkM1dzA2MHoyajE3Y0xwQWZXMVdYeTFRd2tqMkh3QU02WGpnSzg1WjBZTXh2R1M4LU9DOVRJQnloTXBXb2RSMWZQUWd1?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-22T17:04:22.402Z"
     },
     {
       "id": "rss_e6cb25bb8fe59f13",
@@ -10983,27 +11004,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-19T15:07:29.960Z"
-    },
-    {
-      "id": "rss_20df8b1436c54e08",
-      "timestamp": 1795076361000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 3,
-      "text_summary": "PIF Tower in Riyadh’s financial district damaged in Houthi strike, sources say - The Jerusalem Post",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ieGctbDhsekFjRGx1NWFlSEhwa2UzMldwWGgyWEVfUkwxOWVmdFEyaWhvVjFkSHN5My0zTmgyUG1SSjNENXhzNnJtNkFGUGZNTV96bzNpb3NCbFVI?oc=5\" target=\"_blank\">PIF Tower in Riyadh’s financial district damaged in Houthi strike, sources say</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Jerusalem Post</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ieGctbDhsekFjRGx1NWFlSEhwa2UzMldwWGgyWEVfUkwxOWVmdFEyaWhvVjFkSHN5My0zTmgyUG1SSjNENXhzNnJtNkFGUGZNTV96bzNpb3NCbFVI?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-19T15:07:29.959Z"
     }
   ]
 }
