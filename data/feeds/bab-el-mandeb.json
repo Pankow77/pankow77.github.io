@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-22T04:32:59.376Z",
+  "last_fetch": "2026-12-22T05:05:15.184Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -27,6 +27,27 @@
       "fetched_at": "2026-12-22T03:32:45.677Z"
     },
     {
+      "id": "rss_121db9ab1f663361",
+      "timestamp": 1797907230000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "UAE strongly condemns Houthi attack on Saudi Arabia port - Dubai Eye 103.8",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQbFZrS0tYZVhSeTlKNEY1azluQi1ULWdwWXljd1FvQ2dyTGZhQnZYZXc1T3g1Qi1INHIxemlia3dDTFZ0NlV1TmZ4cmlTTjRqTFp4a0dqVUJTQ3JDdm5RMHo3bHZOaVhBT2NYajU2cWV4OHdkYmFMdFNlbE03S24zMGM2aE1aMUVQS1c5RFN0TnB0cGRrcUllY3ExbnZGZw?oc=5\" target=\"_blank\">UAE strongly condemns Houthi attack on Saudi Arabia port</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dubai Eye 103.8</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbFZrS0tYZVhSeTlKNEY1azluQi1ULWdwWXljd1FvQ2dyTGZhQnZYZXc1T3g1Qi1INHIxemlia3dDTFZ0NlV1TmZ4cmlTTjRqTFp4a0dqVUJTQ3JDdm5RMHo3bHZOaVhBT2NYajU2cWV4OHdkYmFMdFNlbE03S24zMGM2aE1aMUVQS1c5RFN0TnB0cGRrcUllY3ExbnZGZw?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-22T05:05:13.972Z"
+    },
+    {
       "id": "rss_62a71d5671f18aad",
       "timestamp": 1797905003000,
       "source": "OSINT",
@@ -46,6 +67,27 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-22T03:32:45.678Z"
+    },
+    {
+      "id": "rss_7b2aeee3eff7c990",
+      "timestamp": 1797900149000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "FO slams Houthi attack on Jazan Port - Dawn",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE1QX1BvQWUzd1RIRTQxNTlZTm9RVWYyYzA1aWRiRWZSX3Eyd1A1UVZrS212NFd0ZldiaDVMX0pkT183NTB6RjdkdnAxcmVKZkRJdHhFR2NmUF9yNWxsLVZrZTRncFJPaDUzYzF4ekxFTGRyREgtWG1BMUlR?oc=5\" target=\"_blank\">FO slams Houthi attack on Jazan Port</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dawn</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1QX1BvQWUzd1RIRTQxNTlZTm9RVWYyYzA1aWRiRWZSX3Eyd1A1UVZrS212NFd0ZldiaDVMX0pkT183NTB6RjdkdnAxcmVKZkRJdHhFR2NmUF9yNWxsLVZrZTRncFJPaDUzYzF4ekxFTGRyREgtWG1BMUlR?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-22T05:05:13.972Z"
     },
     {
       "id": "rss_853281afa43fc899",
@@ -10962,53 +11004,6 @@
       "confidence": 0.51,
       "source_weight": 0.85,
       "fetched_at": "2026-11-19T15:07:29.959Z"
-    },
-    {
-      "id": "rss_7e87050a41b086b4",
-      "timestamp": 1795050346000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "defensive",
-      "intensity": 2,
-      "text_summary": "Saudi-led coalition says it intercepted Houthi ballistic missile, destroyed launcher - Anadolu Ajansı",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxOVkNnajc5RnF0bW5jX3VkdzZaNjdBOTRPNnlWUE1WUWtXX3I2NXZORFlxYmVUeHg2WW9ySUJGcFQybjZVR05ndUplcmdvOUZ1aTVLQkMtLVVoaXVReVNyV2FqQmJNMWJ6bEVldkhJWGZIbUFLOTV3WTByTmFEZUtoYjhES3MzcDBmUTFpQUpMb25CMDdIb0tpRWpqY3ozN29iYmd3VHdnOVRpWmFLbHpJRXlBQ2lMOV9OcXF5RTg4czN5VkdDRHRZ?oc=5\" target=\"_blank\">Saudi-led coalition says it intercepted Houthi ballistic missile, destroyed launcher</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anadolu Ajansı</font>",
-      "tags": [
-        "missile",
-        "coalition"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVkNnajc5RnF0bW5jX3VkdzZaNjdBOTRPNnlWUE1WUWtXX3I2NXZORFlxYmVUeHg2WW9ySUJGcFQybjZVR05ndUplcmdvOUZ1aTVLQkMtLVVoaXVReVNyV2FqQmJNMWJ6bEVldkhJWGZIbUFLOTV3WTByTmFEZUtoYjhES3MzcDBmUTFpQUpMb25CMDdIb0tpRWpqY3ozN29iYmd3VHdnOVRpWmFLbHpJRXlBQ2lMOV9OcXF5RTg4czN5VkdDRHRZ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-19T05:40:44.172Z"
-    },
-    {
-      "id": "rss_d47668747dc79af1",
-      "timestamp": 1795047900000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 2,
-      "text_summary": "Houthi strikes target Riyadh airport with cruise missiles, group says - DNE Africa",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9sVzY0eW5FeG45VTRVV1NmbV9RNVZORFdzcWo3ckNXRkE2bTN3S1pQTDY0RE9jNFl3dzlOR29ua2pialU5aWNhTDdOdmJ0bUlGMmlNVEQtZHFKRG5wMzkyT3ZibmJQOEVIRkRqdGRBdGhqUQ?oc=5\" target=\"_blank\">Houthi strikes target Riyadh airport with cruise missiles, group says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DNE Africa</font>",
-      "tags": [
-        "missile"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sVzY0eW5FeG45VTRVV1NmbV9RNVZORFdzcWo3ckNXRkE2bTN3S1pQTDY0RE9jNFl3dzlOR29ua2pialU5aWNhTDdOdmJ0bUlGMmlNVEQtZHFKRG5wMzkyT3ZibmJQOEVIRkRqdGRBdGhqUQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-19T05:40:44.172Z"
     }
   ]
 }
