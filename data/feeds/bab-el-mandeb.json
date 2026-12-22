@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-22T18:05:57.392Z",
+  "last_fetch": "2026-12-22T18:32:37.104Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_a705bd015ecb9a5a",
+      "timestamp": 1797961589000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "17 reportedly killed in Sanaa attack as Houthi rebels blame Saudi Arabia - Nacionale",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQWGp0WVJPeUg5UTJLbUJpYmU3OTUta2FLUlhTaGpCOXVTLTNueFc3Z3c1ZUFCZWlFa3NGem1VMXJmaVFzdGs0RThybHlwb29lWWtTMTdHRGZfZTlqRVNpSTVWMDJmUm1TLVdfb2JCMVRINEQtNGo3NFFoTUxTQ295WTN3eGZQYmZKNDVJOGlvMGEzNWJ6OGtNQ2ZTWEZMNVk?oc=5\" target=\"_blank\">17 reportedly killed in Sanaa attack as Houthi rebels blame Saudi Arabia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nacionale</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWGp0WVJPeUg5UTJLbUJpYmU3OTUta2FLUlhTaGpCOXVTLTNueFc3Z3c1ZUFCZWlFa3NGem1VMXJmaVFzdGs0RThybHlwb29lWWtTMTdHRGZfZTlqRVNpSTVWMDJmUm1TLVdfb2JCMVRINEQtNGo3NFFoTUxTQ295WTN3eGZQYmZKNDVJOGlvMGEzNWJ6OGtNQ2ZTWEZMNVk?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-22T18:32:35.677Z"
+    },
     {
       "id": "rss_58eddde6818472eb",
       "timestamp": 1797955500000,
@@ -10985,27 +11006,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-19T15:07:29.960Z"
-    },
-    {
-      "id": "rss_7b62f7663d7a1a9c",
-      "timestamp": 1795081020000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Houthi Attack Damages Saudi Capital’s Tallest Tower - WSJ",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOa0hZSmpRQXJwM2pNbUxHY01JZUd1TkdjdU5YNGZYd1hqMmNES3RoTWRCVm9GYjMwX0x5NkMwb2FicHNjWkhMZ1dQUVNsUW1hblVuQjVLVkhlVUZZRDFiMlcxdWNweTV0NjR6TG43MmFYMjczckZ1SmhzSlZtOFdtZVVsNHZpSk1UVWdRZ0phakNPT05NRUxmOFFmNGtMZw?oc=5\" target=\"_blank\">Houthi Attack Damages Saudi Capital’s Tallest Tower</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa0hZSmpRQXJwM2pNbUxHY01JZUd1TkdjdU5YNGZYd1hqMmNES3RoTWRCVm9GYjMwX0x5NkMwb2FicHNjWkhMZ1dQUVNsUW1hblVuQjVLVkhlVUZZRDFiMlcxdWNweTV0NjR6TG43MmFYMjczckZ1SmhzSlZtOFdtZVVsNHZpSk1UVWdRZ0phakNPT05NRUxmOFFmNGtMZw?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-19T15:07:29.959Z"
     }
   ]
 }
