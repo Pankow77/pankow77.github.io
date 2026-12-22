@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-22T08:05:58.348Z",
+  "last_fetch": "2026-12-22T08:32:29.656Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -867,6 +867,30 @@
       "confidence": 0.51,
       "source_weight": 0.85,
       "fetched_at": "2026-12-21T08:07:24.742Z"
+    },
+    {
+      "id": "rss_84397bd03af5e66f",
+      "timestamp": 1797789061000,
+      "source": "OSINT",
+      "actor": "other",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Ship Sinks after Unidentified Drone Attack in Red Sea; Four Missing, Including Pakistani Engineer - sabahnews.net",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxNSzgyOXRZbXFwUG9kYy1VNElwaWVZVVBxY1UwX0hkVElSb2c4ajJGTXdpam1ZWFFtb2ZpQzEzRDA1SHhFY3FTMFRsekpDYUhiZXJlbXF3b0tIZ3BjbFdnQzIwT2FfY2JYak8yQkk5MjdidzBrVUFXeDFVQ1dSN1VNZ0dFYzlKY0FqVnNPWTNWenhHclZlUW5sQko5X09JMWstTFlfSUV3a1hqUk9fSWVtYUlTRjNoMzNrNmlROWVZUmtfbTVOVVdmZjk5Zw?oc=5\" target=\"_blank\">Ship Sinks after Unidentified Drone Attack in Red Sea; Four Missing, Including Pakistani Engineer</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">sabahnews.net</fon",
+      "tags": [
+        "drone",
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSzgyOXRZbXFwUG9kYy1VNElwaWVZVVBxY1UwX0hkVElSb2c4ajJGTXdpam1ZWFFtb2ZpQzEzRDA1SHhFY3FTMFRsekpDYUhiZXJlbXF3b0tIZ3BjbFdnQzIwT2FfY2JYak8yQkk5MjdidzBrVUFXeDFVQ1dSN1VNZ0dFYzlKY0FqVnNPWTNWenhHclZlUW5sQko5X09JMWstTFlfSUV3a1hqUk9fSWVtYUlTRjNoMzNrNmlROWVZUmtfbTVOVVdmZjk5Zw?oc=5",
+      "feed_id": "gn-shipping-redsea",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-22T08:32:29.651Z"
     },
     {
       "id": "rss_7375c49eed07ab3e",
@@ -10978,29 +11002,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-19T15:07:29.960Z"
-    },
-    {
-      "id": "rss_7d7205e00dc1b7b4",
-      "timestamp": 1795065300000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "warning",
-      "intensity": 2,
-      "text_summary": "‘Extremely loud’ explosions in Riyadh and smoke near airport as Houthi missile threat triggers alert - The Independent",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNX2swNkJ1VEx6YjcxRHd6ZWFjejRKaXdfMmtCYTVXdHBwWFFEVHp3ckZvckRMZjFEbE0zOHo2VGNjckFpbFJ2Mk0xTmVuelhhQVhxdkIxNGdMUUs3NENOTS0yVi1pM1FTc29KdTRwTWpvVnhBQ0VSdVcxMjFOV1o3SmdsbWZNQnM5TXBhWjJyZmxhcWduZmZLaVFCdjh4WlNvbHNyZ0ZHQVFudnE0cGp3azBGdkZzNjRJZUlCWWk1c1pRWEVx?oc=5\" target=\"_blank\">‘Extremely loud’ explosions in Riyadh and smoke near airport as Houthi missile threat triggers alert</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Independent</font>",
-      "tags": [
-        "missile"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNX2swNkJ1VEx6YjcxRHd6ZWFjejRKaXdfMmtCYTVXdHBwWFFEVHp3ckZvckRMZjFEbE0zOHo2VGNjckFpbFJ2Mk0xTmVuelhhQVhxdkIxNGdMUUs3NENOTS0yVi1pM1FTc29KdTRwTWpvVnhBQ0VSdVcxMjFOV1o3SmdsbWZNQnM5TXBhWjJyZmxhcWduZmZLaVFCdjh4WlNvbHNyZ0ZHQVFudnE0cGp3azBGdkZzNjRJZUlCWWk1c1pRWEVx?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-19T15:07:29.961Z"
     }
   ]
 }
