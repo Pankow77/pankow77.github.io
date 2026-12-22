@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-22T06:39:32.686Z",
+  "last_fetch": "2026-12-22T07:05:06.906Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_b2b51fb00d3718ef",
+      "timestamp": 1797921933000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Filipino worker killed in Houthi attack on Saudi port of Jazan - www.thenationalnews.com",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQQy1TSlVkaHJNN01UVDhtcWFuQ0draDNxcXJrSXJfVm9yOEs1WUVuQ21mNHo0dVRZa1FvTW9NQ1hDcHRqVGJlWVFkVXRXcTU2YUZ1QU9XdGtZdlgwU0JRQW1fc2pPd3RtR25DRTZXWGpIYklrQXRWUUVqRC0zWXpvaUN5cko3S3dJM3lwbXVfdjZsWHJ5bVAwYUxjMUZlTUNMUUF6OGY1enQ2dWx1YWRXbWhPdGVqZVU?oc=5\" target=\"_blank\">Filipino worker killed in Houthi attack on Saudi port of Jazan</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.thenationalnews.com</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQy1TSlVkaHJNN01UVDhtcWFuQ0draDNxcXJrSXJfVm9yOEs1WUVuQ21mNHo0dVRZa1FvTW9NQ1hDcHRqVGJlWVFkVXRXcTU2YUZ1QU9XdGtZdlgwU0JRQW1fc2pPd3RtR25DRTZXWGpIYklrQXRWUUVqRC0zWXpvaUN5cko3S3dJM3lwbXVfdjZsWHJ5bVAwYUxjMUZlTUNMUUF6OGY1enQ2dWx1YWRXbWhPdGVqZVU?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-22T07:05:05.679Z"
+    },
     {
       "id": "rss_160f0e1c07ead782",
       "timestamp": 1797921060000,
@@ -10980,30 +11001,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-19T15:07:29.961Z"
-    },
-    {
-      "id": "rss_f8317c0ba7d7c5d5",
-      "timestamp": 1795059106000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 2,
-      "text_summary": "Coalition forces intercept Houthi missile launched towards Riyadh, debris causes damage - Arab News",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQa1k5ZGNHU2J3TkNRSFpMaTVWSjdvbG4wcUpubFh4Nnltb2MxYnBXQVhHaEpBSHRvQkpkYVFQSkpwUDVKWE50ZW5IRGs0TVZNM09zRVhHUk1iMUNnTG0tUm9jb0UzejVOXzJsYlpQRzJ1dWpwcFhNMHgxZUVjZjlXMFZfSWVORFVKUVFVNFptTzE0eDZXUExwaWF1RDZoZUZxTW9TLTNWRVF2WWNLWUMxS2RHbWZpU0JHNlpQamJNOHpyME9SX0YtY1JKejY?oc=5\" target=\"_blank\">Coalition forces intercept Houthi missile launched towards Riyadh, debris causes damage</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Arab News</font>",
-      "tags": [
-        "missile",
-        "coalition"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQa1k5ZGNHU2J3TkNRSFpMaTVWSjdvbG4wcUpubFh4Nnltb2MxYnBXQVhHaEpBSHRvQkpkYVFQSkpwUDVKWE50ZW5IRGs0TVZNM09zRVhHUk1iMUNnTG0tUm9jb0UzejVOXzJsYlpQRzJ1dWpwcFhNMHgxZUVjZjlXMFZfSWVORFVKUVFVNFptTzE0eDZXUExwaWF1RDZoZUZxTW9TLTNWRVF2WWNLWUMxS2RHbWZpU0JHNlpQamJNOHpyME9SX0YtY1JKejY?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-19T05:40:44.173Z"
     }
   ]
 }
