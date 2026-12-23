@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-23T20:04:37.721Z",
+  "last_fetch": "2026-12-23T20:32:45.561Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -321,6 +321,27 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-22T05:05:13.972Z"
+    },
+    {
+      "id": "rss_04a661a7e15d6fa3",
+      "timestamp": 1797890869000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "warning",
+      "intensity": 2,
+      "text_summary": "Another Hormuz? What to Know About the Houthi Threat to the Red Sea - Council on Foreign Relations",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPVGJwUm9MbzR1RUREblM3dEQxcEVsSG11NGVPN1JTczJwY1JhNlIwaDE4MVFrTWo2WWZ6RTI0SlBwNGNEV1pjWlJPZmZLUHZpd3RpWjJZWnJRdlV3akNLR2lrS0N0VlFPRWg5OHc1bVhFdWE1NUhzQW8zRVRVdW1fd1J0bWxtdGFTeVNCV1RR?oc=5\" target=\"_blank\">Another Hormuz? What to Know About the Houthi Threat to the Red Sea</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Council on Foreign Relations</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVGJwUm9MbzR1RUREblM3dEQxcEVsSG11NGVPN1JTczJwY1JhNlIwaDE4MVFrTWo2WWZ6RTI0SlBwNGNEV1pjWlJPZmZLUHZpd3RpWjJZWnJRdlV3akNLR2lrS0N0VlFPRWg5OHc1bVhFdWE1NUhzQW8zRVRVdW1fd1J0bWxtdGFTeVNCV1RR?oc=5",
+      "feed_id": "gn-shipping-redsea",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-23T20:32:45.556Z"
     },
     {
       "id": "rss_853281afa43fc899",
@@ -10983,27 +11004,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-19T22:42:44.886Z"
-    },
-    {
-      "id": "rss_830672dd01867a6b",
-      "timestamp": 1795091160000,
-      "source": "OSINT",
-      "actor": "other",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Egypt’s FM emphasizes need to ensure freedom of maritime navigation in Red Sea and Bab el-Mandeb - Egypt Today",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQREdsZlRYSkNRWmFXRllSSzlrY3cwQ2FWeGNCbjFJakFZeGdoaGpISWpvTV85WmdhcTlteS1vLWpQU1FRRHJxQ0RiRU1sZGoza0hfRGU4T3BXRnhXY0RsU2djMnUtbk03X0JMaVRMaGtJZnYtbTVSbTNhT1hYOFc4eWhOYWh0RkZ1SFF2X2IwNzVwUWxZa0JndEo3QlNCcjY2Mzd1TDJ3OU5LaEZXd3BVSVNRcHRMenZKcjZR?oc=5\" target=\"_blank\">Egypt’s FM emphasizes need to ensure freedom of maritime navigation in Red Sea and Bab el-Mandeb</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Egypt Today</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQREdsZlRYSkNRWmFXRllSSzlrY3cwQ2FWeGNCbjFJakFZeGdoaGpISWpvTV85WmdhcTlteS1vLWpQU1FRRHJxQ0RiRU1sZGoza0hfRGU4T3BXRnhXY0RsU2djMnUtbk03X0JMaVRMaGtJZnYtbTVSbTNhT1hYOFc4eWhOYWh0RkZ1SFF2X2IwNzVwUWxZa0JndEo3QlNCcjY2Mzd1TDJ3OU5LaEZXd3BVSVNRcHRMenZKcjZR?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-19T15:07:29.960Z"
     }
   ]
 }
