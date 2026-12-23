@@ -1,8 +1,31 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-23T21:04:24.981Z",
+  "last_fetch": "2026-12-23T21:32:26.790Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_4f267f75eaa1d24c",
+      "timestamp": 1797997213000,
+      "source": "OSINT",
+      "actor": "other",
+      "action_type": "warning",
+      "intensity": 2,
+      "text_summary": "Saudi Port threat puts Red Sea Shipping Costs in Focus - India Shipping News",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPWVVFSndGd20wSmdDSm5zRFVtZ1VrV3JUdGRaU3Flc1FpTVdhMkRkVG1tMzR2U3Vtenpld1RGTlJXOGQyaWxnb1ZaOGdhM3lHZHlJRzQ3VU4tWUFpMXNaTEUxS2hGTDZOUFpVSF9yVURrZmRMT2ZmaTZqaVpUQ3Vpbko1N2dWdlEzR2Y4SDBDeEFpbDVPMXR1V0NvMWQtQ045OVBIa3MxTERxcGtF?oc=5\" target=\"_blank\">Saudi Port threat puts Red Sea Shipping Costs in Focus</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">India Shipping News</font>",
+      "tags": [
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWVVFSndGd20wSmdDSm5zRFVtZ1VrV3JUdGRaU3Flc1FpTVdhMkRkVG1tMzR2U3Vtenpld1RGTlJXOGQyaWxnb1ZaOGdhM3lHZHlJRzQ3VU4tWUFpMXNaTEUxS2hGTDZOUFpVSF9yVURrZmRMT2ZmaTZqaVpUQ3Vpbko1N2dWdlEzR2Y4SDBDeEFpbDVPMXR1V0NvMWQtQ045OVBIa3MxTERxcGtF?oc=5",
+      "feed_id": "gn-shipping-redsea",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-23T21:32:26.785Z"
+    },
     {
       "id": "rss_94b22d9a69bf7806",
       "timestamp": 1797970598000,
@@ -86,6 +109,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-23T00:12:16.126Z"
+    },
+    {
+      "id": "rss_f272ba0f907fc9bb",
+      "timestamp": 1797957263000,
+      "source": "OSINT",
+      "actor": "other",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "LNG Tanker Set Ablaze as Fresh Attacks Rock Middle East Shipping - gCaptain",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ0VtNjJGUWFmRy1lZHEySHlXN2xQNFZqU2xOc3NOOEVUY2NDWXI5QVdnUWt3Z3dxWDBmbTBfRDU3aFNQSUJOX0tHWE03Z1hfVHFtdVdyMDJWdFVsQkxfWnl3REI1azhaTG40LVlSUUh0S0x2WmljSTUyUWRpdExiZlBvdEVWODk3TnBfeFFHWQ?oc=5\" target=\"_blank\">LNG Tanker Set Ablaze as Fresh Attacks Rock Middle East Shipping</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">gCaptain</font>",
+      "tags": [
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ0VtNjJGUWFmRy1lZHEySHlXN2xQNFZqU2xOc3NOOEVUY2NDWXI5QVdnUWt3Z3dxWDBmbTBfRDU3aFNQSUJOX0tHWE03Z1hfVHFtdVdyMDJWdFVsQkxfWnl3REI1azhaTG40LVlSUUh0S0x2WmljSTUyUWRpdExiZlBvdEVWODk3TnBfeFFHWQ?oc=5",
+      "feed_id": "gn-shipping-redsea",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-23T21:32:26.785Z"
     },
     {
       "id": "rss_58eddde6818472eb",
@@ -172,6 +218,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-22T12:06:29.797Z"
+    },
+    {
+      "id": "rss_f50dc5d060300eb5",
+      "timestamp": 1797937666000,
+      "source": "OSINT",
+      "actor": "other",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "All 40 Indian Seafarers Safe After 2 Tankers Are Attacked Near Iraq And In Red Sea - Marine Insight",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQVGdIQm1kWkRnczFlc0ZrLVRYR1BDeXN0ZExLc0JNWFdIQnlqLWRKRnBYUktYVVhnOEJwTk5uWXpSLTV3cVpuQXoybEwzOXAwTEpxb3c5YnVpQTNDUF8tZ0lpdGVrd1VmWEVzZkw0U05ETnFKaVhFRVA0OVRBLUFuZ2VJQUpRc00?oc=5\" target=\"_blank\">All 40 Indian Seafarers Safe After 2 Tankers Are Attacked Near Iraq And In Red Sea</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Marine Insight</font>",
+      "tags": [
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVGdIQm1kWkRnczFlc0ZrLVRYR1BDeXN0ZExLc0JNWFdIQnlqLWRKRnBYUktYVVhnOEJwTk5uWXpSLTV3cVpuQXoybEwzOXAwTEpxb3c5YnVpQTNDUF8tZ0lpdGVrd1VmWEVzZkw0U05ETnFKaVhFRVA0OVRBLUFuZ2VJQUpRc00?oc=5",
+      "feed_id": "gn-shipping-redsea",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-23T21:32:26.785Z"
     },
     {
       "id": "rss_7c7adb308ff4ac79",
@@ -10939,71 +11008,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-19T15:07:29.959Z"
-    },
-    {
-      "id": "rss_81af2e2f5ab1e631",
-      "timestamp": 1795096548000,
-      "source": "OSINT",
-      "actor": "other",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Major Pressure Points in the Bab el-Mandeb and Its Implications for Ethiopian Trade Security - horn review",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNTWpTQm1iYkhPN0dyeTdQQmVTLU9TQ0k5eEN5dllJalpNS1lsSW0ySllLcEVCd1RzSXV5bHdkTWc2LTJaOHZLR3ZCd3Y5RndTMnBfd01kUHRSMDEwME0yVnNSa2pEdEFsWlBoNUxZeWlsczBaQjBMaHAtUkZ0LVR5Z1daUUYwQ0hIcWl1U3JEanZ4Sy1KSmtuTWY0bU9kMHN4N1ctaThKSHl2ZENIdTZTTm1OQm93WWRxUmMzQjFQaTJ3TVhiaGc?oc=5\" target=\"_blank\">Major Pressure Points in the Bab el-Mandeb and Its Implications for Ethiopian Trade Security</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">horn review</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTWpTQm1iYkhPN0dyeTdQQmVTLU9TQ0k5eEN5dllJalpNS1lsSW0ySllLcEVCd1RzSXV5bHdkTWc2LTJaOHZLR3ZCd3Y5RndTMnBfd01kUHRSMDEwME0yVnNSa2pEdEFsWlBoNUxZeWlsczBaQjBMaHAtUkZ0LVR5Z1daUUYwQ0hIcWl1U3JEanZ4Sy1KSmtuTWY0bU9kMHN4N1ctaThKSHl2ZENIdTZTTm1OQm93WWRxUmMzQjFQaTJ3TVhiaGc?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-19T22:42:44.887Z"
-    },
-    {
-      "id": "rss_44c9a3d105cde38f",
-      "timestamp": 1795095473000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Suspected Houthi Missile Damages PIF Tower in Riyadh Financial District - https://houseofsaud.com/",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1FNWdoZUt5X1dUM3JvcUdfRmxxLVY0V005ZVRtUEwyaGFzQ1JLVVFRd0U5cUlxaDlZdnBWWFBzSmRpNW9WbTZJYjJtUUNneWk4UUhYTlk5Y0hQTGZZeUlwLVVxVFVSdFVIQWlkV2JreFZEXzR0?oc=5\" target=\"_blank\">Suspected Houthi Missile Damages PIF Tower in Riyadh Financial District</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://houseofsaud.com/</font>",
-      "tags": [
-        "missile"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FNWdoZUt5X1dUM3JvcUdfRmxxLVY0V005ZVRtUEwyaGFzQ1JLVVFRd0U5cUlxaDlZdnBWWFBzSmRpNW9WbTZJYjJtUUNneWk4UUhYTlk5Y0hQTGZZeUlwLVVxVFVSdFVIQWlkV2JreFZEXzR0?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-19T15:07:29.960Z"
-    },
-    {
-      "id": "rss_c3b6a8c865247b1f",
-      "timestamp": 1795092969000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 2,
-      "text_summary": "Houthis hit Riyadh’s tallest skyscraper in strike on Saudi wealth fund HQ - South China Morning Post",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQR1ZuMVM2bVRCbkYwTWFqaFZYWlR4VmE3U1hoZkdTVTFrajZBTlJNcksyeEx6VkthR2RvQlZzU1R1VmlhMS1BdWt6YkxDQzlGZkRCbVRkRFhYb1BTdE5kbEFhZFlzTF9QZ25vVmpXNXU0VXlLa2YwZFpXQ2x1Sk1ZM2l4Z1lNZUl3bmZQWHlhMU5lQlFDb29fblNOejFvTThMNnRQUmdJdTJUd05zRU4zbmdmSWFTWmdGdndWYkhYaXRlTC0w0gHEAUFVX3lxTE1Nbk0yend5RzlodTlYcFRKOHAyY2RQR2ZkZnp6V2trVHI5STVVcTNUa1hjQ2VPTV9CWDF5MHJ0NGtYNWl3emE5QmEwZFNXamRBdnRXV25LZVp0YWI5QXVsMUhKZmpXYmdjWmpfRHBBUFJBM0xyQV9Jc1lrak1ESFFDTmVnaDI5d0",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR1ZuMVM2bVRCbkYwTWFqaFZYWlR4VmE3U1hoZkdTVTFrajZBTlJNcksyeEx6VkthR2RvQlZzU1R1VmlhMS1BdWt6YkxDQzlGZkRCbVRkRFhYb1BTdE5kbEFhZFlzTF9QZ25vVmpXNXU0VXlLa2YwZFpXQ2x1Sk1ZM2l4Z1lNZUl3bmZQWHlhMU5lQlFDb29fblNOejFvTThMNnRQUmdJdTJUd05zRU4zbmdmSWFTWmdGdndWYkhYaXRlTC0w0gHEAUFVX3lxTE1Nbk0yend5RzlodTlYcFRKOHAyY2RQR2ZkZnp6V2trVHI5STVVcTNUa1hjQ2VPTV9CWDF5MHJ0NGtYNWl3emE5QmEwZFNXamRBdnRXV25LZVp0YWI5QXVsMUhKZmpXYmdjWmpfRHBBUFJBM0xyQV9Jc1lrak1ESFFDTmVnaDI5d0h0akpoek5fTkdNMGs4eGZzTmk2YUEzQ1dCdzhPLWVQdDAzMW1DQWhwcnhsbW9Walp1RXYxN2oycmduYjU?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-19T22:42:44.886Z"
     }
   ]
 }
