@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-24T09:32:50.143Z",
+  "last_fetch": "2026-12-24T10:04:28.198Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_07a3e74781d18065",
+      "timestamp": 1798105850000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "claim",
+      "intensity": 3,
+      "text_summary": "Yemen's Houthis claim attack on Aramco gas plant - chinadailyhk",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE5rZHpMYU9sUk1PTjB4TF9NYUg1dENwMXVsd2FyZGJybW1QMUhlMWZhYXFhNUktOTFiNEVoOGlrSWZiVFlNSkNOdHVqMldqeDdBWEZKRWhQa28?oc=5\" target=\"_blank\">Yemen's Houthis claim attack on Aramco gas plant</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">chinadailyhk</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5rZHpMYU9sUk1PTjB4TF9NYUg1dENwMXVsd2FyZGJybW1QMUhlMWZhYXFhNUktOTFiNEVoOGlrSWZiVFlNSkNOdHVqMldqeDdBWEZKRWhQa28?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-24T10:04:26.608Z"
+    },
     {
       "id": "rss_e75ca6b75cc98da5",
       "timestamp": 1798098032000,
@@ -10993,27 +11014,6 @@
       "confidence": 0.51,
       "source_weight": 0.85,
       "fetched_at": "2026-11-19T22:42:44.886Z"
-    },
-    {
-      "id": "rss_31b665fb61d59ba4",
-      "timestamp": 1795105114000,
-      "source": "OSINT",
-      "actor": "centcom",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Saudi Crown Prince Meets US CENTCOM Chief Amid Escalating Houthi Hostilities - EnergyNow.com",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLUNVWF9MdU10Nlo0RVhEV2h3aDVYU0U1WERvSVgtQjFFa1hFNV9ZRVhwVlEwXy1WSXotZldKU1U5aVZsczUyT3B0dFdqQlpUZDQ0dkZFTmpSTEU5c2x1T29vOFh3QWlqdEdWNjBqbllJdU1jeGs3cFY0R3U2UEFXYksxc3Brakd6azdjWnp2Q1dLQjU1WG90djVqZXZ5U2FkUW9IRHIydW1vZHc?oc=5\" target=\"_blank\">Saudi Crown Prince Meets US CENTCOM Chief Amid Escalating Houthi Hostilities</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EnergyNow.com</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLUNVWF9MdU10Nlo0RVhEV2h3aDVYU0U1WERvSVgtQjFFa1hFNV9ZRVhwVlEwXy1WSXotZldKU1U5aVZsczUyT3B0dFdqQlpUZDQ0dkZFTmpSTEU5c2x1T29vOFh3QWlqdEdWNjBqbllJdU1jeGs3cFY0R3U2UEFXYksxc3Brakd6azdjWnp2Q1dLQjU1WG90djVqZXZ5U2FkUW9IRHIydW1vZHc?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-19T22:42:44.887Z"
     }
   ]
 }
