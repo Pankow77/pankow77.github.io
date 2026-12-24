@@ -1,8 +1,53 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-24T07:32:59.978Z",
+  "last_fetch": "2026-12-24T08:06:20.079Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_27a4244afff8be52",
+      "timestamp": 1798087770000,
+      "source": "Al Jazeera",
+      "actor": "houthi",
+      "action_type": "claim",
+      "intensity": 2,
+      "text_summary": "Saudi forces down missile, drones as Houthis claim hits on energy sites - Al Jazeera",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNNjMwenUwdjlxckc2UjRuUldjNFl4WTI4VjltX3ptVHg5QW9SN255X0VvR0pBdUU1OGVJVmg1XzF5bTlkSjF4RzVLU1VuN3M4aHhsRjVaTnVrLUlabUpraTIwTE9rU2YtVGoxT280UWI1eFpmLXJQVDRwNl91NW51TUswVmRiNmE4YVRXRkJRdFpldVc3czA2RkNNTFVnQWVObkJ6TGlyVjFTTFFvN25ZMXR30gG3AUFVX3lxTE1QT2RNVmNoN2Nnc0taTWRlVHBWV194MjFQRldOWHNUR1NUWnM1UnYxcGhjVGtpTlJxWWJzOWpJWHllV2htVk9PaXBtSWdGemgxXzR5cEV6SVF3SV85TmU5Yi0tODBmTTF3dlZNc1Fva1VFUV9qZ1c4SGotenQtSGNnTzhMYmdUX1ozNnlxaUdGTTFLcmMwb0F1MW",
+      "tags": [
+        "missile",
+        "drone"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNjMwenUwdjlxckc2UjRuUldjNFl4WTI4VjltX3ptVHg5QW9SN255X0VvR0pBdUU1OGVJVmg1XzF5bTlkSjF4RzVLU1VuN3M4aHhsRjVaTnVrLUlabUpraTIwTE9rU2YtVGoxT280UWI1eFpmLXJQVDRwNl91NW51TUswVmRiNmE4YVRXRkJRdFpldVc3czA2RkNNTFVnQWVObkJ6TGlyVjFTTFFvN25ZMXR30gG3AUFVX3lxTE1QT2RNVmNoN2Nnc0taTWRlVHBWV194MjFQRldOWHNUR1NUWnM1UnYxcGhjVGtpTlJxWWJzOWpJWHllV2htVk9PaXBtSWdGemgxXzR5cEV6SVF3SV85TmU5Yi0tODBmTTF3dlZNc1Fva1VFUV9qZ1c4SGotenQtSGNnTzhMYmdUX1ozNnlxaUdGTTFLcmMwb0F1MWVzTDFYVFdqUDBZN2lOZ01HdFNUQklvSl96UXQ1RQ?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.48,
+      "source_weight": 0.8,
+      "fetched_at": "2026-12-24T08:06:18.710Z"
+    },
+    {
+      "id": "rss_991eadd772249cf5",
+      "timestamp": 1798085352000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Two Seafarers Injured in Houthi Strike on Jizan - The Maritime Executive",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPVWlRREhtNmZuZFlPbkpLSW9Ma0pVWV9UQVo4eTF5UWVSV0g3SUJ2S05TU0ZIX09lX0h5NWMxRkdHX1VQQ3B2QklaQ0VPbFpaRHg4Wjl5d1h5WXAySzNTcndsVmVSQ19uWXNNaWV0VmJvZDlIdFduMUpmTE1EZ3FiWWFSYVRyYi02WFAtTXpsaw?oc=5\" target=\"_blank\">Two Seafarers Injured in Houthi Strike on Jizan</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Maritime Executive</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVWlRREhtNmZuZFlPbkpLSW9Ma0pVWV9UQVo4eTF5UWVSV0g3SUJ2S05TU0ZIX09lX0h5NWMxRkdHX1VQQ3B2QklaQ0VPbFpaRHg4Wjl5d1h5WXAySzNTcndsVmVSQ19uWXNNaWV0VmJvZDlIdFduMUpmTE1EZ3FiWWFSYVRyYi02WFAtTXpsaw?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-24T08:06:18.710Z"
+    },
     {
       "id": "rss_83be11ff0ab5d4f8",
       "timestamp": 1798084304000,
@@ -10961,48 +11006,6 @@
         "geo"
       ],
       "article_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLXBFaU9aQmdCV01XbHVIVE45S0duY1ZVTEZZOTkyVlVuN2p0ZDNreExFbV92MURsN2xFcUh4WnAyM1prQTQ2TTdsUUJEYUZJbXl6TWtBS3pmcUozNmdoWnVhT3k1VGFJRGFveWN4b1k3ZlFzMEZtb2JxcnFtS0Jtc29URl8xTklIeGZqSVN1V0Q2dWk1bDhqdXA2bml3SnVQTndoelkyOGEybDloa0RoZ2FPVkpGTFdjdERnZi1sdXh6Z0xTSHhZ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-19T22:42:44.886Z"
-    },
-    {
-      "id": "rss_6ab68261677446df",
-      "timestamp": 1795102200000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Houthi attack damages tower in Riyadh financial centre - Middle East Eye",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQSkR0d3FmaUx1b3VWUnlWTVh0amoyMXlWVHpiQldFc2hvQUdZckVzdkZNWFdYNW44VldyN0t3QUdYTF9BblU0LTBhVUxJUVdiM1RvalV3RE1XRjNCQkJrMndnOUwyeGZJZVBSTkRVQm1ULVAxNVY3dUhXMm9tcU1rVURZU0c5TUEyRXZUTHd6SzB4VjBvZWNlVzBrb1VuY3V0MjVTUmRMclRhSWdi?oc=5\" target=\"_blank\">Houthi attack damages tower in Riyadh financial centre</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Middle East Eye</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSkR0d3FmaUx1b3VWUnlWTVh0amoyMXlWVHpiQldFc2hvQUdZckVzdkZNWFdYNW44VldyN0t3QUdYTF9BblU0LTBhVUxJUVdiM1RvalV3RE1XRjNCQkJrMndnOUwyeGZJZVBSTkRVQm1ULVAxNVY3dUhXMm9tcU1rVURZU0c5TUEyRXZUTHd6SzB4VjBvZWNlVzBrb1VuY3V0MjVTUmRMclRhSWdi?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-19T22:42:44.886Z"
-    },
-    {
-      "id": "rss_560cd99e07d68025",
-      "timestamp": 1795101664000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Saudi Arabia says Houthi attack hit wealth fund PIF tower in Riyadh - The National",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQcnJpVEVtcm54VjNDYUMwVllhUVJnRElXT1pPLXZ3UllTVzlYV0dPWkJjLWx3X055c0Z6MXNNc0h2OXdkdFh0RVE3Yk96NkZHWHloY0xzS1VzVkJLbkdsamtUWEpOQ1EwWTRjQ3VENXlFVG5DVGVnVTZ0cUpWUEhhR2FlU1Y4cTE0Q0hINzc4WllJVWQ4ZElXSjM1VjlvTGdqTnYtYzlCYlM4emozU2JvaTl4M0pGZDlkQXRiYVA0NA?oc=5\" target=\"_blank\">Saudi Arabia says Houthi attack hit wealth fund PIF tower in Riyadh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The National</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcnJpVEVtcm54VjNDYUMwVllhUVJnRElXT1pPLXZ3UllTVzlYV0dPWkJjLWx3X055c0Z6MXNNc0h2OXdkdFh0RVE3Yk96NkZHWHloY0xzS1VzVkJLbkdsamtUWEpOQ1EwWTRjQ3VENXlFVG5DVGVnVTZ0cUpWUEhhR2FlU1Y4cTE0Q0hINzc4WllJVWQ4ZElXSjM1VjlvTGdqTnYtYzlCYlM4emozU2JvaTl4M0pGZDlkQXRiYVA0NA?oc=5",
       "feed_id": "gn-redsea-houthi",
       "origin": "rss",
       "confidence": 0.3,
