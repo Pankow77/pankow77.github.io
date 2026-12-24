@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-24T11:32:36.496Z",
+  "last_fetch": "2026-12-24T12:06:36.689Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -134,6 +134,27 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-24T05:05:13.474Z"
+    },
+    {
+      "id": "rss_18476f8edb132777",
+      "timestamp": 1798055954000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Houthi attack hits Saudi power plant in Jazan - DD News",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE12T1VPZDRhbTB4NzVuclhtdlZ5RDlFS081aFlRaEY2eW9ZS0RCVFg5VDNtM2lkYVdZMDZqYUtRNzVoaFpRSWkwN0IzNGtCRjVXc042TFprdGZSc0RSSkRuWngtZGpfOWhsOG9wNUFkdXlUeFU5M0YwaW5QYw?oc=5\" target=\"_blank\">Houthi attack hits Saudi power plant in Jazan</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DD News</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE12T1VPZDRhbTB4NzVuclhtdlZ5RDlFS081aFlRaEY2eW9ZS0RCVFg5VDNtM2lkYVdZMDZqYUtRNzVoaFpRSWkwN0IzNGtCRjVXc042TFprdGZSc0RSSkRuWngtZGpfOWhsOG9wNUFkdXlUeFU5M0YwaW5QYw?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-24T12:06:35.345Z"
     },
     {
       "id": "rss_4f267f75eaa1d24c",
@@ -10992,27 +11013,6 @@
       "origin": "rss",
       "confidence": 0.48,
       "source_weight": 0.8,
-      "fetched_at": "2026-11-19T22:42:44.886Z"
-    },
-    {
-      "id": "rss_be2cb80676ea055b",
-      "timestamp": 1795105238000,
-      "source": "Reuters",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Houthi attacks on Saudi Arabia - Reuters",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTXVIQUMwVTA5TllQb203X3V6XzNUVlNqaHhXd3NlNjJ0VF9rVUp1OTdRRjBWaVFMREswSVlfNjVESFAwb2w0NGMyVk5LeWNjTU42RnBIOWRsR05kWFktNFhrNnJtMm84cGNmekdUYmlvREJLQkt6NjUxMEZ2Sy1wUjVQbnhMS2JG?oc=5\" target=\"_blank\">Houthi attacks on Saudi Arabia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTXVIQUMwVTA5TllQb203X3V6XzNUVlNqaHhXd3NlNjJ0VF9rVUp1OTdRRjBWaVFMREswSVlfNjVESFAwb2w0NGMyVk5LeWNjTU42RnBIOWRsR05kWFktNFhrNnJtMm84cGNmekdUYmlvREJLQkt6NjUxMEZ2Sy1wUjVQbnhMS2JG?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.51,
-      "source_weight": 0.85,
       "fetched_at": "2026-11-19T22:42:44.886Z"
     }
   ]
