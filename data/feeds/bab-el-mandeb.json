@@ -1,8 +1,31 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-25T17:32:36.470Z",
+  "last_fetch": "2026-12-25T18:05:42.532Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_f520ce7722321370",
+      "timestamp": 1798220880000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Latest war news. Yemen: 987 Houthi fighters neutralised. Kuwait: drone attack from Iraq - Il Sole 24 ORE",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFJlaWdNcWw3bWZoQzM5MV9TOENHSXc4S3dKY1BlSG1VRVVpNDMyS2RZRGlEVm9QU2JMT08tOTEtakliY1dSWkwxZGFKNXVsNzllUVJxbnhDSm9lZXJXczdTZnhMNk43U1Y3c2oyNlZXTHRZVUtFY3VSM2VnTF9NdGFvbkNiYndPd2k3OTFTMXVvNzZneUppNXBlbFdIWjhBVmpDdjZFUDlzdWt6dGN6RmRHUUxZeXNpdFE?oc=5\" target=\"_blank\">Latest war news. Yemen: 987 Houthi fighters neutralised. Kuwait: drone attack from Iraq</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Il Sole 24 ORE</font>",
+      "tags": [
+        "drone"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFJlaWdNcWw3bWZoQzM5MV9TOENHSXc4S3dKY1BlSG1VRVVpNDMyS2RZRGlEVm9QU2JMT08tOTEtakliY1dSWkwxZGFKNXVsNzllUVJxbnhDSm9lZXJXczdTZnhMNk43U1Y3c2oyNlZXTHRZVUtFY3VSM2VnTF9NdGFvbkNiYndPd2k3OTFTMXVvNzZneUppNXBlbFdIWjhBVmpDdjZFUDlzdWt6dGN6RmRHUUxZeXNpdFE?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-25T18:05:41.238Z"
+    },
     {
       "id": "rss_ef6ff8061dc7b38c",
       "timestamp": 1798216374000,
@@ -10992,27 +11015,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-19T22:42:44.887Z"
-    },
-    {
-      "id": "rss_2c4f9908763a6061",
-      "timestamp": 1795124006000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "The Treacherous Houthi Attack on One of the Towers of the Financial Centre in Riyadh Is Heinous Terrorist Crime Requiring an Immediate and Resolute International Stance to Hold the Houthi Militia Accountable - الأمانة العامة لمجلس التعاون لدول الخليج العربية",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFBueFNrTk4ySFF0QU1Yck5UVFE4aE9CUUlnbjJtUjZWZ1ZaQmFYRnFPVGthbE5BRlJhcm5pVXJEYlBvSlFQclpJcmVUbzdMb3A5OUlVU0VPamZfdGZzcUdkaHdYdk1xeHRhOFZuMGNTUDVIMEtlWUwtV3F3?oc=5\" target=\"_blank\">The Treacherous Houthi Attack on One of the Towers of the Financial Centre in Riyadh Is Heinous Terrorist Crime Requiring an Immediate and Resolute International Stance to Hold the Houthi Militia Accountable</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">الأمانة العامة لمج",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBueFNrTk4ySFF0QU1Yck5UVFE4aE9CUUlnbjJtUjZWZ1ZaQmFYRnFPVGthbE5BRlJhcm5pVXJEYlBvSlFQclpJcmVUbzdMb3A5OUlVU0VPamZfdGZzcUdkaHdYdk1xeHRhOFZuMGNTUDVIMEtlWUwtV3F3?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-24T01:30:13.049Z"
     }
   ]
 }
