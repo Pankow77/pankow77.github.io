@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-25T08:06:01.633Z",
+  "last_fetch": "2026-12-25T08:32:30.231Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -478,6 +478,27 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-22T06:39:31.399Z"
+    },
+    {
+      "id": "rss_6df31f1c83d09fcd",
+      "timestamp": 1797915036000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "One killed in Houthi strike on Saudi Arabia's Jazan industrial port - Baird Maritime",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPNlI1V2JTaEJCUzJOSmx6ek9NRHdnWS1sQkQ1WkFjWHpNb055Qm5OZDVHbXY3NHBzc0xtamg1eXRBcTVXQ19Hcjh1S3l5NzVqZzhiM294bVpaaG9PbHFqdDZkUmZwRTdpX0ltR2J0b25wX3lXRnF4ZXdiMXZSSFRFaU45T3pDV0R4NGxjQTR4N0EzVjdpaFdybldrZnfSAaoBQVVfeXFMUGdPOW9BUkdPZmtVTGxTVWtILWtObTlsSi1KOUxSX2FlcTdITmgzZDJxd0t6M2VPNnFhdVlDcDBmR0NUSWNKTWpVVEx6MzRjV3lpbWVwX2lvQ3FRR2g0UW1qQUl2LXY0Q1cxSF9NaEtsd2dYRXRVbVlCVmxPV01KVGg5TUZBN1ItOG5XUHFCak4wS3Ffa1RHU1E1bldvUnZOd1l2dFZDTXFxSUE?oc=5\" ",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNlI1V2JTaEJCUzJOSmx6ek9NRHdnWS1sQkQ1WkFjWHpNb055Qm5OZDVHbXY3NHBzc0xtamg1eXRBcTVXQ19Hcjh1S3l5NzVqZzhiM294bVpaaG9PbHFqdDZkUmZwRTdpX0ltR2J0b25wX3lXRnF4ZXdiMXZSSFRFaU45T3pDV0R4NGxjQTR4N0EzVjdpaFdybldrZnfSAaoBQVVfeXFMUGdPOW9BUkdPZmtVTGxTVWtILWtObTlsSi1KOUxSX2FlcTdITmgzZDJxd0t6M2VPNnFhdVlDcDBmR0NUSWNKTWpVVEx6MzRjV3lpbWVwX2lvQ3FRR2g0UW1qQUl2LXY0Q1cxSF9NaEtsd2dYRXRVbVlCVmxPV01KVGg5TUZBN1ItOG5XUHFCak4wS3Ffa1RHU1E1bldvUnZOd1l2dFZDTXFxSUE?oc=5",
+      "feed_id": "gn-shipping-redsea",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-25T08:32:30.228Z"
     },
     {
       "id": "rss_526ad9efb666154d",
@@ -10995,27 +11016,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-19T22:42:44.886Z"
-    },
-    {
-      "id": "rss_55af80cbd09d6ba4",
-      "timestamp": 1795111680000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Houthis hit Saudi Arabia's sovereign wealth fund skyscraper - Middle East Eye",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQRWI1ems0cEZ6LU04d0xSRTBQU0puQnItOHliREh1MFhwMnp4YnFxVEJwVGFSMDJ2ZFNRRVY3d0loZm5TZ2dBeHZSczhvWk5Xa19UR00tS1ZmUTZKMGdhVlh0YnBPcTBXUHpMNmVqY0pJclowdWMwSldIcmtFeUd0cVNNb3ZDekZxOGUzbURpNkJuS1k?oc=5\" target=\"_blank\">Houthis hit Saudi Arabia's sovereign wealth fund skyscraper</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Middle East Eye</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRWI1ems0cEZ6LU04d0xSRTBQU0puQnItOHliREh1MFhwMnp4YnFxVEJwVGFSMDJ2ZFNRRVY3d0loZm5TZ2dBeHZSczhvWk5Xa19UR00tS1ZmUTZKMGdhVlh0YnBPcTBXUHpMNmVqY0pJclowdWMwSldIcmtFeUd0cVNNb3ZDekZxOGUzbURpNkJuS1k?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-20T03:50:28.526Z"
     }
   ]
 }
