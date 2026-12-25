@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-25T07:05:20.935Z",
+  "last_fetch": "2026-12-25T07:32:48.493Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -585,6 +585,27 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-23T20:32:45.556Z"
+    },
+    {
+      "id": "rss_6b3e821ca68db427",
+      "timestamp": 1797889380000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Houthi Strike Kills One Worker at Saudi Port of Jazan - The Maritime Executive",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOQTBLZWMyeVdnT1hvRUU5RV92dk1QUy1kcWtxUVNFWHM3NzFWMndkeTFsZndwdFQxSDlzb2J1dW1Ud2o4SDFSMFFHTWxqb29ZWFJid1NBWDhwMTdOQnBmcVF0RHNEbFRXcGlOTTloRGtSY09JSWZUVEViZE5xUkx3TWpxaGE1TFphd21CMnpfbTlVLW9ydzVJ?oc=5\" target=\"_blank\">Houthi Strike Kills One Worker at Saudi Port of Jazan</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Maritime Executive</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQTBLZWMyeVdnT1hvRUU5RV92dk1QUy1kcWtxUVNFWHM3NzFWMndkeTFsZndwdFQxSDlzb2J1dW1Ud2o4SDFSMFFHTWxqb29ZWFJid1NBWDhwMTdOQnBmcVF0RHNEbFRXcGlOTTloRGtSY09JSWZUVEViZE5xUkx3TWpxaGE1TFphd21CMnpfbTlVLW9ydzVJ?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-25T07:32:47.274Z"
     },
     {
       "id": "rss_853281afa43fc899",
@@ -10995,27 +11016,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-20T03:50:28.526Z"
-    },
-    {
-      "id": "rss_1883809363f8c244",
-      "timestamp": 1795111095000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Yemen : Houthi Attack Targets Financial District Tower in Riyadh, No Casualties Reported - Yemen Online",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTFBSalB6V3FWMDllc1lNM01kRlpqWERITWtGakFySTR4aU9Yby0wTTc1SXdid1RQeFN2TWQzU2F2R0ZmWUtIbTZYRmoxRWpVVDZpSFJiNG1ESkM?oc=5\" target=\"_blank\">Yemen : Houthi Attack Targets Financial District Tower in Riyadh, No Casualties Reported</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yemen Online</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBSalB6V3FWMDllc1lNM01kRlpqWERITWtGakFySTR4aU9Yby0wTTc1SXdid1RQeFN2TWQzU2F2R0ZmWUtIbTZYRmoxRWpVVDZpSFJiNG1ESkM?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-19T22:42:44.886Z"
     }
   ]
 }
