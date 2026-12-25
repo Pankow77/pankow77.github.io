@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-25T09:05:28.625Z",
+  "last_fetch": "2026-12-25T09:32:35.651Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_1dffbfb81450e098",
+      "timestamp": 1798189200000,
+      "source": "OSINT",
+      "actor": "other",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Red Sea attack lifts container futures, but oversupply still clouds 2027 outlook - Kuehne+Nagel",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQUTZuOWE1ZEFaUmlqQnc5YU1uUjk5WGllR0w1NzJfbkNWSnYwbDZWMGkwRzZtNVJlQlJiV2k5RnJGWjBSNy1XWWtwQXRBLTFZSVEzZXU5S2haOFdpaGswSkJiMi1xWnRSVjVnd2dwZVNNZ1Z0MUtLY0tfUFRBRkRmMV83V1J4YnhJZGFvYXR3?oc=5\" target=\"_blank\">Red Sea attack lifts container futures, but oversupply still clouds 2027 outlook</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kuehne+Nagel</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUTZuOWE1ZEFaUmlqQnc5YU1uUjk5WGllR0w1NzJfbkNWSnYwbDZWMGkwRzZtNVJlQlJiV2k5RnJGWjBSNy1XWWtwQXRBLTFZSVEzZXU5S2haOFdpaGswSkJiMi1xWnRSVjVnd2dwZVNNZ1Z0MUtLY0tfUFRBRkRmMV83V1J4YnhJZGFvYXR3?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-25T09:32:34.302Z"
+    },
     {
       "id": "rss_07a3e74781d18065",
       "timestamp": 1798105850000,
@@ -10988,29 +11009,6 @@
         "geo"
       ],
       "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNR2xYNjZSWDQ5Y3BnOVk5cExzSGRiS1BfdFVWbVpJMXFUdVAtUFFpRU9ZWVNUWGg3MFNBSzk1ZGVmTjJZSUc3bTBoUllGNFE2c3lTY2hiWXZEOWtSTWh2MDZDNEI2V1pvNV94WmhtZVZoZDUzTmhmSU1VRWh1bkxFdmhTa2FOQ2dvVEMzMHlLSVEyUENWXzI3TE5oeUV1OHc1QkFKUnVvaFdvZ21GOXFvXzl4cG5DUGlxZEJLRmZn0gHDAUFVX3lxTE96UnVJenliRkFrNF9Belg4VndiT29zb05aVlBveVZxUFIwLUJuUDNZRDhlSWVQSFNxdUdESDZEV0JDenE4TXdKRHFTQzBCVVp1bGtEaERBMmZfTUFXNVJYUzZLS29oalRSNnVCc1dMN3pCbjJUNzlTX2tGaDhBS1duZmlpWk1xbGJ4bDQ2cG5JVFJNNVk3X2ZQUDhBOElSQTItNmQ1S3o1am5DTFNXaFR5bG4xcGR0a2NmMGU3ZjJFVXdBOA?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-19T22:42:44.886Z"
-    },
-    {
-      "id": "rss_023154e6ba37cc0e",
-      "timestamp": 1795113137000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Iran-backed Houthi 'terrorist attack' hits Riyadh's tallest skyscraper and HQ of Saudi Public Investment Fund - Fox News",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxPcUFEc1E0bk1uQktYdVhFYS1CSzVtNFVDaE1DUHV4QVBXUUZnckxQLS0xZVJ3enVwbW9NSnd6ODkwN0dtTkFzSUlZQjJrNzZoYXAtbjF5aVlXWE0weEE4Ulk1eFBJTC1ZaWdTeTlBMDZQLTFtcnVMTVJ6dzREVXd5Z0ZTWS1zcFdqMk9lRzE0WHdGcFd4QmtJWGJwTTY5c0N6aEI2UVhGSmoxOW5TWF9QdEJtQVJFWDZQRjVqZzUzYmREZ2xiMks40gHMAUFVX3lxTE5hZlhkY2pqSGhGa3RGUUF2NnhhbDIteG9id1FMcURCVXQ4SEFKUEZWamZOOVZPSXdmMnpmQjhZMndPZm5oWVdzTG5IVnZHYzg3UTJ3ejEzZVk0NjJ5Wkg5aC1UTlZrd3ZfTWFQQkdhV2F5UlRzV1J6WDdaQjVhQlI2U3hDQj",
-      "tags": [
-        "iran-proxy"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcUFEc1E0bk1uQktYdVhFYS1CSzVtNFVDaE1DUHV4QVBXUUZnckxQLS0xZVJ3enVwbW9NSnd6ODkwN0dtTkFzSUlZQjJrNzZoYXAtbjF5aVlXWE0weEE4Ulk1eFBJTC1ZaWdTeTlBMDZQLTFtcnVMTVJ6dzREVXd5Z0ZTWS1zcFdqMk9lRzE0WHdGcFd4QmtJWGJwTTY5c0N6aEI2UVhGSmoxOW5TWF9QdEJtQVJFWDZQRjVqZzUzYmREZ2xiMks40gHMAUFVX3lxTE5hZlhkY2pqSGhGa3RGUUF2NnhhbDIteG9id1FMcURCVXQ4SEFKUEZWamZOOVZPSXdmMnpmQjhZMndPZm5oWVdzTG5IVnZHYzg3UTJ3ejEzZVk0NjJ5Wkg5aC1UTlZrd3ZfTWFQQkdhV2F5UlRzV1J6WDdaQjVhQlI2U3hDQjU5eUxxb0d3MXJSak4wUG4xLUE2MVBwUGpkZVhlOHZBM0t2QTJDLUtpU0lYOXdubnZxNm4wbHV2S1NUQ2NHZkRENFlVYWpPcA?oc=5",
       "feed_id": "gn-redsea-houthi",
       "origin": "rss",
       "confidence": 0.3,
