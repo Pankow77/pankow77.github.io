@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-25T16:32:32.813Z",
+  "last_fetch": "2026-12-25T17:03:57.902Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_ef6ff8061dc7b38c",
+      "timestamp": 1798216374000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Yemen's Ras Isa port hit in air attack, Houthis say two killed in Saudi strike - The Jerusalem Post",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CRkVFQ051MWVhMFZqalJsVjVIQTc1ZFFYRjh4dnJrbjJlLWlJWE9NS2FjWVhoajdDdXpOSVJqelZiVDltSXpaZU5Qbml1VEh5dnpYS2lvSU5rbzRz?oc=5\" target=\"_blank\">Yemen's Ras Isa port hit in air attack, Houthis say two killed in Saudi strike</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Jerusalem Post</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CRkVFQ051MWVhMFZqalJsVjVIQTc1ZFFYRjh4dnJrbjJlLWlJWE9NS2FjWVhoajdDdXpOSVJqelZiVDltSXpaZU5Qbml1VEh5dnpYS2lvSU5rbzRz?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-25T17:03:56.661Z"
+    },
     {
       "id": "rss_afee4a057ab83ca4",
       "timestamp": 1798194787000,
@@ -10992,30 +11013,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-24T01:30:13.049Z"
-    },
-    {
-      "id": "rss_b514b40ce3e4df7c",
-      "timestamp": 1795116788000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Houthi missile attack damages Riyadh’s tallest building - Iran International",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtM0pINzl0MlU5X0prTF96Rk1KaTdBMmNZQ3FKN2tTQklWSzRyMFdUNjM0dmpIWk9wYmdsWklXdmZVS1lWQWMwTlplbkRaaXpmaWc?oc=5\" target=\"_blank\">Houthi missile attack damages Riyadh’s tallest building</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Iran International</font>",
-      "tags": [
-        "iran-proxy",
-        "missile"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtM0pINzl0MlU5X0prTF96Rk1KaTdBMmNZQ3FKN2tTQklWSzRyMFdUNjM0dmpIWk9wYmdsWklXdmZVS1lWQWMwTlplbkRaaXpmaWc?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-19T22:42:44.886Z"
     }
   ]
 }
