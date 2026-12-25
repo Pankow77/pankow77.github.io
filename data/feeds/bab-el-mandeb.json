@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-25T19:32:36.571Z",
+  "last_fetch": "2026-12-25T20:04:15.150Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -264,6 +264,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-24T12:06:35.345Z"
+    },
+    {
+      "id": "rss_d250158901830c82",
+      "timestamp": 1798023036000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "warning",
+      "intensity": 2,
+      "text_summary": "US approves $12-billion missile warning system deal for Saudi Arabia as Houthi attacks resume - Euronews.com",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQYmpqbXhtczd2dFk1MUNEOXJ6RGpPN25XSDB6MC1JM3dxYjZGaFJCZDZvbFEtbkNyR3JPZW5oYy1ISEp6TkFwX1NQQmpkazlJYW1RdURNS3h4cktRVGh2clBQVEFfVldOZUQtVDFsODBnaFA4dk9zelVOMDllX2pheHVPYXhORHVSZXc4bFNmUDJsVE9Ud2tlTUNqQVdKVF9PYzNBbk9paTFEU19fZjZpa3FVVnVic2FjWXlDWnFXTGpwV0VT?oc=5\" target=\"_blank\">US approves $12-billion missile warning system deal for Saudi Arabia as Houthi attacks resume</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Euronews.com</font>",
+      "tags": [
+        "missile"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYmpqbXhtczd2dFk1MUNEOXJ6RGpPN25XSDB6MC1JM3dxYjZGaFJCZDZvbFEtbkNyR3JPZW5oYy1ISEp6TkFwX1NQQmpkazlJYW1RdURNS3h4cktRVGh2clBQVEFfVldOZUQtVDFsODBnaFA4dk9zelVOMDllX2pheHVPYXhORHVSZXc4bFNmUDJsVE9Ud2tlTUNqQVdKVF9PYzNBbk9paTFEU19fZjZpa3FVVnVic2FjWXlDWnFXTGpwV0VT?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-25T20:04:13.710Z"
     },
     {
       "id": "rss_4f267f75eaa1d24c",
@@ -10994,27 +11017,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-19T22:42:44.887Z"
-    },
-    {
-      "id": "rss_3d404ce1a90203b2",
-      "timestamp": 1795124618000,
-      "source": "Reuters",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 2,
-      "text_summary": "Houthi strike damages Riyadh’s tallest skyscraper - Reuters",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlellNcl9iOFk5YURTaUJXSTRKZkVTWk13NUhyS3ptX3VUOVMzVkV4VFdGQjZpQU9DMFdkNUNXMUZuNWl5SWxxdTZUcXIyNE1NM3VaOHBGWG41RThNQjJ3WjA1Tm0zU28?oc=5\" target=\"_blank\">Houthi strike damages Riyadh’s tallest skyscraper</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlellNcl9iOFk5YURTaUJXSTRKZkVTWk13NUhyS3ptX3VUOVMzVkV4VFdGQjZpQU9DMFdkNUNXMUZuNWl5SWxxdTZUcXIyNE1NM3VaOHBGWG41RThNQjJ3WjA1Tm0zU28?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.51,
-      "source_weight": 0.85,
-      "fetched_at": "2026-11-19T22:42:44.886Z"
     }
   ]
 }
