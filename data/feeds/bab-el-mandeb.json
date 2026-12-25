@@ -1,8 +1,31 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-25T10:32:30.248Z",
+  "last_fetch": "2026-12-25T11:04:06.316Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_afee4a057ab83ca4",
+      "timestamp": 1798194787000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "defensive",
+      "intensity": 2,
+      "text_summary": "Shafaq News..Saudi Arabia intercepts Houthi drone as fighting intensifies in Yemen - شفق نيوز",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQenkxVURyRGJRRjJwODZjY2xxVWFTQjJLNTAxWDhweGZac3cwUURhREdtcGl3X1BKLU93TEpLZ29zbjlQNXRJa0RjczBBWi1wTTBPSHFla0pUaFdSMGJ4XzhSZ3JOYm5jOTJPSWJGQk9MRU9IMm5aU2ZNTXpLdExzTTZvODJiRUd3eEp5V18zdGdwVFRSRk5HalZOREJfekZmbnVNZVdB?oc=5\" target=\"_blank\">Shafaq News..Saudi Arabia intercepts Houthi drone as fighting intensifies in Yemen</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">شفق نيوز</font>",
+      "tags": [
+        "drone"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQenkxVURyRGJRRjJwODZjY2xxVWFTQjJLNTAxWDhweGZac3cwUURhREdtcGl3X1BKLU93TEpLZ29zbjlQNXRJa0RjczBBWi1wTTBPSHFla0pUaFdSMGJ4XzhSZ3JOYm5jOTJPSWJGQk9MRU9IMm5aU2ZNTXpLdExzTTZvODJiRUd3eEp5V18zdGdwVFRSRk5HalZOREJfekZmbnVNZVdB?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-25T11:04:05.117Z"
+    },
     {
       "id": "rss_1dffbfb81450e098",
       "timestamp": 1798189200000,
@@ -10988,27 +11011,6 @@
         "geo"
       ],
       "article_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtM0pINzl0MlU5X0prTF96Rk1KaTdBMmNZQ3FKN2tTQklWSzRyMFdUNjM0dmpIWk9wYmdsWklXdmZVS1lWQWMwTlplbkRaaXpmaWc?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-19T22:42:44.886Z"
-    },
-    {
-      "id": "rss_3e4601de54ca6e48",
-      "timestamp": 1795113840000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Houthi attack damages tower in Riyadh’s financial district: Saudi Civil Defense - Middle East Monitor",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNR2xYNjZSWDQ5Y3BnOVk5cExzSGRiS1BfdFVWbVpJMXFUdVAtUFFpRU9ZWVNUWGg3MFNBSzk1ZGVmTjJZSUc3bTBoUllGNFE2c3lTY2hiWXZEOWtSTWh2MDZDNEI2V1pvNV94WmhtZVZoZDUzTmhmSU1VRWh1bkxFdmhTa2FOQ2dvVEMzMHlLSVEyUENWXzI3TE5oeUV1OHc1QkFKUnVvaFdvZ21GOXFvXzl4cG5DUGlxZEJLRmZn0gHDAUFVX3lxTE96UnVJenliRkFrNF9Belg4VndiT29zb05aVlBveVZxUFIwLUJuUDNZRDhlSWVQSFNxdUdESDZEV0JDenE4TXdKRHFTQzBCVVp1bGtEaERBMmZfTUFXNVJYUzZLS29oalRSNnVCc1dMN3pCbjJUNzlTX2tGaDhBS1duZmlpWk1xbGJ4bDQ2cG",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNR2xYNjZSWDQ5Y3BnOVk5cExzSGRiS1BfdFVWbVpJMXFUdVAtUFFpRU9ZWVNUWGg3MFNBSzk1ZGVmTjJZSUc3bTBoUllGNFE2c3lTY2hiWXZEOWtSTWh2MDZDNEI2V1pvNV94WmhtZVZoZDUzTmhmSU1VRWh1bkxFdmhTa2FOQ2dvVEMzMHlLSVEyUENWXzI3TE5oeUV1OHc1QkFKUnVvaFdvZ21GOXFvXzl4cG5DUGlxZEJLRmZn0gHDAUFVX3lxTE96UnVJenliRkFrNF9Belg4VndiT29zb05aVlBveVZxUFIwLUJuUDNZRDhlSWVQSFNxdUdESDZEV0JDenE4TXdKRHFTQzBCVVp1bGtEaERBMmZfTUFXNVJYUzZLS29oalRSNnVCc1dMN3pCbjJUNzlTX2tGaDhBS1duZmlpWk1xbGJ4bDQ2cG5JVFJNNVk3X2ZQUDhBOElSQTItNmQ1S3o1am5DTFNXaFR5bG4xcGR0a2NmMGU3ZjJFVXdBOA?oc=5",
       "feed_id": "gn-redsea-houthi",
       "origin": "rss",
       "confidence": 0.3,
