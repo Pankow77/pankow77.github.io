@@ -1,8 +1,31 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-26T02:32:29.044Z",
+  "last_fetch": "2026-12-26T03:05:25.465Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_23df909dcad0d192",
+      "timestamp": 1798253412000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Fuel vessel struck at Yemen's Ras Isa port amid ongoing Houthi conflict - Business Standard",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaHNYUFI3Tkk0VUZmRjM4VjRjamtBVFVHdzBubU1oT1V2ekJmOXNUUTg2T21nel9mbU1DOXdHM3NyZ0cxVkZ2OXpGb0MyVU5pOExtaElzYVF6b2w3aWJCc1RvVlNGbUNEbl9lb0toWk1QaW1IYTl4Y09kalR0ZjhDQnRJYWJpZGNJYXVHandxTm1nVl9vSTQtekVhb25wR3l3aEZ5ZHh1YVRqOE9GRHQ1aERld0IxRDA4UjJzT0RLMlF6cVozR2pjQ1YtY0pqTTVEaVHSAdcBQVVfeXFMTlplbW1aVmVneFRIVmVvMFNvRE9rX2FXcEJUdlYtbVh3SmdocFRndlFnZGxwODh0WkJJTnRuOTJ5d2FKVEZ5SUtzell1ZVlvb3FyR1d3bkxab0ptSUNueHVUbmRWbWFKVUFQb01xYi01S3dfQ2FBUTVOR0",
+      "tags": [
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaHNYUFI3Tkk0VUZmRjM4VjRjamtBVFVHdzBubU1oT1V2ekJmOXNUUTg2T21nel9mbU1DOXdHM3NyZ0cxVkZ2OXpGb0MyVU5pOExtaElzYVF6b2w3aWJCc1RvVlNGbUNEbl9lb0toWk1QaW1IYTl4Y09kalR0ZjhDQnRJYWJpZGNJYXVHandxTm1nVl9vSTQtekVhb25wR3l3aEZ5ZHh1YVRqOE9GRHQ1aERld0IxRDA4UjJzT0RLMlF6cVozR2pjQ1YtY0pqTTVEaVHSAdcBQVVfeXFMTlplbW1aVmVneFRIVmVvMFNvRE9rX2FXcEJUdlYtbVh3SmdocFRndlFnZGxwODh0WkJJTnRuOTJ5d2FKVEZ5SUtzell1ZVlvb3FyR1d3bkxab0ptSUNueHVUbmRWbWFKVUFQb01xYi01S3dfQ2FBUTVOR0NWTmV3TjN2aW9JcWYwTmREZHQ1Y3JVbV9SbGxHRU1xYTVMTC1GOVBmOVducVFWZzJmQjhmbmxYeExITWgtNjNaVE5rNTVzZF95RTBSMUNOb0JvV21mY3diZGd5bm8?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-26T03:05:24.123Z"
+    },
     {
       "id": "rss_0dfa72c1ddeb7b2d",
       "timestamp": 1798231380000,
@@ -10996,27 +11019,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-20T03:50:28.525Z"
-    },
-    {
-      "id": "rss_4fd35286c19f173f",
-      "timestamp": 1795133683000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Houthi Attack Targets Saudi Arabia’s Financial Hub as Riyadh Braces for Protracted Conflict - الحرة",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiQkFVX3lxTE9wTTBDZDZEMVZoV01iUlhzdU9zZVpxbHRaVXdxS1VrRTZtOTBDOFgwN1p2OU83X3VBM1ZhNVlPZkFqZw?oc=5\" target=\"_blank\">Houthi Attack Targets Saudi Arabia’s Financial Hub as Riyadh Braces for Protracted Conflict</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">الحرة</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9wTTBDZDZEMVZoV01iUlhzdU9zZVpxbHRaVXdxS1VrRTZtOTBDOFgwN1p2OU83X3VBM1ZhNVlPZkFqZw?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-20T03:50:28.526Z"
     }
   ]
 }
