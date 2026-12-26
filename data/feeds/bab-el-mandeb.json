@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-26T19:32:27.037Z",
+  "last_fetch": "2026-12-26T20:04:10.186Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_3f08cd138f21747f",
+      "timestamp": 1798314112000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "The UAE condemns the Houthi attack on Riyadh and considers it a blatant violation of the Kingdom's sovereignty - صوت الإمارات",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxNOURXNnhHamxQT3R3c1ZUSmNxdml0cklJTV82blRabnpzdFpUWjdlSEdPTjZEN0xKdFB2Vm9tLVN1TjlPR0JzbUE1YTB1ak8ycl9naUxQMnI0LUJUVWVTd3didmx3eDhDeTdDRUVKODdtQ1MyT1M2NUJydGtNNkcwemM2dlBqSEg3MnFzdkR6d3ZHdHVQVkRSS2tCU1FmdkFqLWhlVERZaDd1MzZvRjBrQno3Zi1nZDNrRzBISmthejFnWHp4X3hlVmhucmcwSk0tQWI0VDdacnNIaHo5Q2NRbmRNVWF4M2o4WHg4UXRXTVM2YmM?oc=5\" target=\"_blank\">The UAE condemns the Houthi attack on Riyadh and considers it a blatant violation of the Kingdom's s",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNOURXNnhHamxQT3R3c1ZUSmNxdml0cklJTV82blRabnpzdFpUWjdlSEdPTjZEN0xKdFB2Vm9tLVN1TjlPR0JzbUE1YTB1ak8ycl9naUxQMnI0LUJUVWVTd3didmx3eDhDeTdDRUVKODdtQ1MyT1M2NUJydGtNNkcwemM2dlBqSEg3MnFzdkR6d3ZHdHVQVkRSS2tCU1FmdkFqLWhlVERZaDd1MzZvRjBrQno3Zi1nZDNrRzBISmthejFnWHp4X3hlVmhucmcwSk0tQWI0VDdacnNIaHo5Q2NRbmRNVWF4M2o4WHg4UXRXTVM2YmM?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-26T20:04:08.859Z"
+    },
     {
       "id": "rss_e25a1d49b78ec557",
       "timestamp": 1798310703000,
@@ -11002,30 +11023,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-21T09:13:09.763Z"
-    },
-    {
-      "id": "rss_993fbe9ac802c11b",
-      "timestamp": 1795205943000,
-      "source": "OSINT",
-      "actor": "other",
-      "action_type": "defensive",
-      "intensity": 2,
-      "text_summary": "Saudi coalition hits Hodeidah port, intercepts missiles - The Jerusalem Post",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE54bXcxUHNaSWtJNUhGTTlmVUtkWmgzTGpZbzhRV3EyY1lzcnAtWGhJSHNnNjBLMDNFcmd4QnBaZ3BPV0t2QmRNdEplQ3Vidldud2RXRkZjNGJqRi0w?oc=5\" target=\"_blank\">Saudi coalition hits Hodeidah port, intercepts missiles</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Jerusalem Post</font>",
-      "tags": [
-        "missile",
-        "coalition"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54bXcxUHNaSWtJNUhGTTlmVUtkWmgzTGpZbzhRV3EyY1lzcnAtWGhJSHNnNjBLMDNFcmd4QnBaZ3BPV0t2QmRNdEplQ3Vidldud2RXRkZjNGJqRi0w?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-20T20:37:51.575Z"
     }
   ]
 }
