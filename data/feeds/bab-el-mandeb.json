@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-26T17:32:32.722Z",
+  "last_fetch": "2026-12-26T18:05:24.261Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_b21b1d2d88f603c8",
+      "timestamp": 1798305975000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Houthi attacks cause deaths and injuries in Saudi Arabia and Yemen - The National",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPWmpzMFh1dExsRm1ia2xYYjZXSTR3SG5DcmlBNWNUU0Q3LU5wNlJtd1plcGhjdnBpSjlHb0xrcHk0Y29tbmxJRVRoU09TV0haNDAtcFNSRGFsY0IzNUtaNlgzNXhidklCbmZOTzdhX1g0clY2eVppMld0TW41bFZpV1NWUGdxVVRpcFVPZ1JXcENMTElwNXRlLTBaYjNaTkx1azBEZjFpWmNTV3VpbE1FZkFnMFZiUQ?oc=5\" target=\"_blank\">Houthi attacks cause deaths and injuries in Saudi Arabia and Yemen</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The National</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWmpzMFh1dExsRm1ia2xYYjZXSTR3SG5DcmlBNWNUU0Q3LU5wNlJtd1plcGhjdnBpSjlHb0xrcHk0Y29tbmxJRVRoU09TV0haNDAtcFNSRGFsY0IzNUtaNlgzNXhidklCbmZOTzdhX1g0clY2eVppMld0TW41bFZpV1NWUGdxVVRpcFVPZ1JXcENMTElwNXRlLTBaYjNaTkx1azBEZjFpWmNTV3VpbE1FZkFnMFZiUQ?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-26T18:05:22.906Z"
+    },
     {
       "id": "rss_1155449c6a0074a8",
       "timestamp": 1798305712000,
@@ -10998,29 +11019,6 @@
         "geo"
       ],
       "article_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQlQyb2JrclMxVlExSGhHanZuUEwxV2lPZmdHNm9WWkNpQkdpMVEwa19HbTB2T3NSZDBMd2hSS0VEUzBQNWxnQTBWVDZiVVN2Y3pUWVowOVoxSHF2cTNpR3B5aExuYnFXTUFpd0FiUlEwYkJvNG1teVI3aWszZDVMcXNvRTlvSW5JeGRMVS1sa2tXYTJ1Smp5c2p4ckxaRW5XU1ROaTNoUHRrXzhWNktR?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-20T20:37:51.575Z"
-    },
-    {
-      "id": "rss_88dd94c18048e78b",
-      "timestamp": 1795183453000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 2,
-      "text_summary": "Iran-aligned Houthi terrorists prepare to strike Saudi Red Sea ports - The Jerusalem Post",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsSE01Slg2cWdST3c0R3lkUUJzUUI5V2ptMHRDa05mcGhmZmdBbkRSXzZnTDhIeVo1WC1jVHhIdlM4ZGpXcUU2b01hOXR0OVZPTGhYa3c4WjhjVmh0?oc=5\" target=\"_blank\">Iran-aligned Houthi terrorists prepare to strike Saudi Red Sea ports</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Jerusalem Post</font>",
-      "tags": [
-        "iran-proxy"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsSE01Slg2cWdST3c0R3lkUUJzUUI5V2ptMHRDa05mcGhmZmdBbkRSXzZnTDhIeVo1WC1jVHhIdlM4ZGpXcUU2b01hOXR0OVZPTGhYa3c4WjhjVmh0?oc=5",
       "feed_id": "gn-redsea-houthi",
       "origin": "rss",
       "confidence": 0.3,
