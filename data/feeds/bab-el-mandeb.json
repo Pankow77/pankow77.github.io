@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-26T10:04:03.455Z",
+  "last_fetch": "2026-12-26T10:32:35.956Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -331,6 +331,27 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-25T20:04:13.710Z"
+    },
+    {
+      "id": "rss_53cc51126de9ac87",
+      "timestamp": 1798002601000,
+      "source": "OSINT",
+      "actor": "eunavfor",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Operation Aspides keeps Greece at the centre of Red Sea security - Greek City Times",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNeWRjcGZibGhtb0RoMVdsUUZLQ2ZZaG5QcDY5X1pKSEdRY3NsZnZnVW5pOU5mbFdRSXpKX05VY204Q3hlcWYxN0paaVpEXzh4NHFJMmhZMURFb0tDbzhEdDRVN3AwbkNySlpxWmduSy1IblVOTUxjSlhDcERKR3ZzemYwNERJMzhfd0E?oc=5\" target=\"_blank\">Operation Aspides keeps Greece at the centre of Red Sea security</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Greek City Times</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeWRjcGZibGhtb0RoMVdsUUZLQ2ZZaG5QcDY5X1pKSEdRY3NsZnZnVW5pOU5mbFdRSXpKX05VY204Q3hlcWYxN0paaVpEXzh4NHFJMmhZMURFb0tDbzhEdDRVN3AwbkNySlpxWmduSy1IblVOTUxjSlhDcERKR3ZzemYwNERJMzhfd0E?oc=5",
+      "feed_id": "gn-eunavfor-aspides",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-26T10:32:35.511Z"
     },
     {
       "id": "rss_4f267f75eaa1d24c",
@@ -10998,27 +11019,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-20T12:26:13.036Z"
-    },
-    {
-      "id": "rss_f0b42eaff519f686",
-      "timestamp": 1795140846000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Houthi Attack On Tower At King Abdullah Financial District Causes Damage, Saudi Civil Defense Says - Eurasia Review",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUkZJS0I2aS1yUlcxNi1rYzNza2J0Nm41TE9QalRQdVVPb3FYYU55d2gtbHNMUW15OFpGZElpRnpuR2pTMkZsLVh4dXR1VExYQTZKeUkzZXFtazYxeW9lY1J3TEFrWWF5LXpDQ00xRG9nNlpZYjNMcWtiZ2QyR0tnM3BRM3Z5QXdzblZHeGtUWGJSZVBJY04xUGtUZEwySkJicTRkcEVpczJpRG94WjU1TXp5R3BQVENnYzQycXN0YlZTd0c3cTJkRURBLXYzZzR2bmFR?oc=5\" target=\"_blank\">Houthi Attack On Tower At King Abdullah Financial District Causes Damage, Saudi Civil Defense Says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Eurasia",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUkZJS0I2aS1yUlcxNi1rYzNza2J0Nm41TE9QalRQdVVPb3FYYU55d2gtbHNMUW15OFpGZElpRnpuR2pTMkZsLVh4dXR1VExYQTZKeUkzZXFtazYxeW9lY1J3TEFrWWF5LXpDQ00xRG9nNlpZYjNMcWtiZ2QyR0tnM3BRM3Z5QXdzblZHeGtUWGJSZVBJY04xUGtUZEwySkJicTRkcEVpczJpRG94WjU1TXp5R3BQVENnYzQycXN0YlZTd0c3cTJkRURBLXYzZzR2bmFR?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-20T03:50:28.525Z"
     }
   ]
 }
