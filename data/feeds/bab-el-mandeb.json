@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-26T22:32:25.497Z",
+  "last_fetch": "2026-12-26T23:03:51.747Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_f87da61e7ecb0fb7",
+      "timestamp": 1798324655000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Türkiye 'strongly condemns' Houthi attack targeting Saudi capital - Anadolu Ajansı",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOOEN2MXlHRXM0clVJYVc3cmptUERCOTJMTmo0UEVBZ3luT3FWUGRWU0luSHJLS1lKTGNaRS05U2RrNGFVWTRYYzZ1UWpvRlM4SkotSlFadlV6UEZTSzZfaG5FWkE5elBFRGF5aG42U19RZ1pXNzV0cTBlMERYc0ZsQjRacTI2ZzNfZENwczhxeGlyY1B3V2k1M3gtRnVGbkZFdkE?oc=5\" target=\"_blank\">Türkiye 'strongly condemns' Houthi attack targeting Saudi capital</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anadolu Ajansı</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOEN2MXlHRXM0clVJYVc3cmptUERCOTJMTmo0UEVBZ3luT3FWUGRWU0luSHJLS1lKTGNaRS05U2RrNGFVWTRYYzZ1UWpvRlM4SkotSlFadlV6UEZTSzZfaG5FWkE5elBFRGF5aG42U19RZ1pXNzV0cTBlMERYc0ZsQjRacTI2ZzNfZENwczhxeGlyY1B3V2k1M3gtRnVGbkZFdkE?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-26T23:03:50.634Z"
+    },
     {
       "id": "rss_0aacc0056cd1f6a9",
       "timestamp": 1798318189000,
@@ -10995,31 +11016,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-21T21:59:27.412Z"
-    },
-    {
-      "id": "rss_d3c44516b4f417fb",
-      "timestamp": 1795240221000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "defensive",
-      "intensity": 3,
-      "text_summary": "The Saudi-led coalition fighting Yemen's Iran-aligned Houthis said on Saturday it had intercepted and destroyed three ballistic missiles fired towards Riyadh, marking the second Houthi attack on the Saudi capital in a few days, after its tallest skyscraper was str - Facebook",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcmtqRC1zWkhPVUpyQTdzcXhyMDhxX3JHd2ExMHE3VzRXeFlaYmRTTnQzLWVNcFhhbktVT2d2ZGtDNUlhTVBXMUdBU0l1c3FXbDVSVXdPWjMwQkd4OF82OVltbWU5aWoxd3pEcU9RMWNwU0VVd19yUDFxZ3BiRE10WHBKemhNU2JSUncyQldBZW1oMmE1ZW11TGNtRk9MRFVVQVFmbmNZWVpOQl80Mm5kN2dKUEF4VnZEbFItS0luc1Q5cWVYSDZVQUxPX0hNNnotb3JWRg?oc=5\" target=\"_blank\">The Saudi-led coalition fighting Yemen's Iran-aligned Houthis said on Saturday it had intercepted and destroyed three ballistic missiles fire",
-      "tags": [
-        "iran-proxy",
-        "missile",
-        "coalition"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcmtqRC1zWkhPVUpyQTdzcXhyMDhxX3JHd2ExMHE3VzRXeFlaYmRTTnQzLWVNcFhhbktVT2d2ZGtDNUlhTVBXMUdBU0l1c3FXbDVSVXdPWjMwQkd4OF82OVltbWU5aWoxd3pEcU9RMWNwU0VVd19yUDFxZ3BiRE10WHBKemhNU2JSUncyQldBZW1oMmE1ZW11TGNtRk9MRFVVQVFmbmNZWVpOQl80Mm5kN2dKUEF4VnZEbFItS0luc1Q5cWVYSDZVQUxPX0hNNnotb3JWRg?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-21T09:13:09.764Z"
     }
   ]
 }
