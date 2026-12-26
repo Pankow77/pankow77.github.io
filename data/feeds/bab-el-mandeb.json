@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-26T19:03:38.120Z",
+  "last_fetch": "2026-12-26T19:32:27.037Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -335,6 +335,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-26T14:03:55.881Z"
+    },
+    {
+      "id": "rss_7e195daf9c2513df",
+      "timestamp": 1798269960000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Egyptian woman killed in Houthi missile attack on Riyadh - Egypt Today",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPYmRCYnlhdmNmS0tHYmhZQld0eEY0XzY5RWpHMEFNQTZkYU1GeWxDTXgxdVM0bEYyLVR2UEN5MDRGMHpURzhsNWF1Ym5Sdm5KVVhnQU9zYkVxUExyVFZDUGdHWmVST2FlOXJlU0t0SGtJdTU1bmVhZ2puY1FaTXV5NnJ2U3N4cUZjbl83MWdheEdMZF9fVW5WbVR6SDBGZThYSlE?oc=5\" target=\"_blank\">Egyptian woman killed in Houthi missile attack on Riyadh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Egypt Today</font>",
+      "tags": [
+        "missile"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYmRCYnlhdmNmS0tHYmhZQld0eEY0XzY5RWpHMEFNQTZkYU1GeWxDTXgxdVM0bEYyLVR2UEN5MDRGMHpURzhsNWF1Ym5Sdm5KVVhnQU9zYkVxUExyVFZDUGdHWmVST2FlOXJlU0t0SGtJdTU1bmVhZ2puY1FaTXV5NnJ2U3N4cUZjbl83MWdheEdMZF9fVW5WbVR6SDBGZThYSlE?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-26T19:32:25.792Z"
     },
     {
       "id": "rss_23df909dcad0d192",
@@ -11003,27 +11026,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-20T20:37:51.575Z"
-    },
-    {
-      "id": "rss_ea3cd787dd92e03b",
-      "timestamp": 1795199449000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Pakistan, Bangladesh condemn Houthi attack on Saudi financial district - Anadolu Ajansı",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ1FvMFJjbjJaV29Val9RV0Q3TC1Ld0hTc0JFcmRNZWlTdlBlN1JUMnlhZUp2U0M0eWFEcU1rYnJMbWVlN01BWUJ0Vjk0VV96M3o1UnREaUc1dF9yblBPci16Q1lBd3BETzNSLVRtNW9tdWFNdERYUzlKbXFfY1AxME8wd2ZiNFpuczJEeld3QzZaanJmcjlKNWxLeC03WDVRVGZoakE0OU9DaFdNLTRZZFRWTkU?oc=5\" target=\"_blank\">Pakistan, Bangladesh condemn Houthi attack on Saudi financial district</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anadolu Ajansı</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ1FvMFJjbjJaV29Val9RV0Q3TC1Ld0hTc0JFcmRNZWlTdlBlN1JUMnlhZUp2U0M0eWFEcU1rYnJMbWVlN01BWUJ0Vjk0VV96M3o1UnREaUc1dF9yblBPci16Q1lBd3BETzNSLVRtNW9tdWFNdERYUzlKbXFfY1AxME8wd2ZiNFpuczJEeld3QzZaanJmcjlKNWxLeC03WDVRVGZoakE0OU9DaFdNLTRZZFRWTkU?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-20T20:37:51.574Z"
     }
   ]
 }
