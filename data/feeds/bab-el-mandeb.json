@@ -1,8 +1,31 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-26T15:04:08.620Z",
+  "last_fetch": "2026-12-26T15:32:28.551Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_ce33769745b2402c",
+      "timestamp": 1798296784000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "defensive",
+      "intensity": 2,
+      "text_summary": "Two women killed, 24 injured by debris from intercepted Houthi missile in Riyadh - Gulf News",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaGRCc0g4emVGcEJKdjRmc1B1MnliNmd1UFk3RTRVSnBPRGxNdFhUMjdPX084OVp3bVA0QVd6M1QzN19ERWMtNS1IQzdtMF92dnBlYWxMXzVPSl9YQWRFSGNKVjRKRzFQY28zcUthbWdpcGEtSTRKNFREYm4yMHVCdmJwT3VfWE1taEN4VTVwUzRNblg0bFlfNWJjdjltMFUzR3c4VnUwQjQ2UGRDOFItUWhqZFQ4ZnpCb0R6SzV6cTBVeXVmYUtDVtIB3gFBVV95cUxPV2NCTHlOZ1B3ZVNQZzY3aEFReHUxbFRxLVEtLVNGbEhWckJ5OFRxSDVEQ2dwbjBjSnNyRV94WV9LYXRBcTY1NXhCeUxsTUsyU3R3WXJRTTB4bTJTZmdlQU1tWmpsR1psekdDTGFLd1Y2blZ6MHNDeTFyTTVNR2FzN1pxbH",
+      "tags": [
+        "missile"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaGRCc0g4emVGcEJKdjRmc1B1MnliNmd1UFk3RTRVSnBPRGxNdFhUMjdPX084OVp3bVA0QVd6M1QzN19ERWMtNS1IQzdtMF92dnBlYWxMXzVPSl9YQWRFSGNKVjRKRzFQY28zcUthbWdpcGEtSTRKNFREYm4yMHVCdmJwT3VfWE1taEN4VTVwUzRNblg0bFlfNWJjdjltMFUzR3c4VnUwQjQ2UGRDOFItUWhqZFQ4ZnpCb0R6SzV6cTBVeXVmYUtDVtIB3gFBVV95cUxPV2NCTHlOZ1B3ZVNQZzY3aEFReHUxbFRxLVEtLVNGbEhWckJ5OFRxSDVEQ2dwbjBjSnNyRV94WV9LYXRBcTY1NXhCeUxsTUsyU3R3WXJRTTB4bTJTZmdlQU1tWmpsR1psekdDTGFLd1Y2blZ6MHNDeTFyTTVNR2FzN1pxbHI2OXp0UnZmTFRZdnBLTVRPbnlLaWQ5MFEtWDgxeWw1SHlleVBYazQ5VzFTQ0M2bWx2SGFtMzRWYWJWTGpVbERySG5SYUc1REJ4RUZxMnJrTFNxSTdkNGJyRmc?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-26T15:32:27.407Z"
+    },
     {
       "id": "rss_9d6eddbb6fe29c86",
       "timestamp": 1798292104000,
@@ -10988,29 +11011,6 @@
         "geo"
       ],
       "article_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZZjcwMVFfbVBMUy00ZVlTNWZaeUhhdjlHLUVfSHZWYXIxSVo0LVRYbXB5RWtBQUVQc0lBcGhxVlBmVXNtSktYRTdYdlhjTHlBVHA0UTRGREdqdw?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-20T12:26:13.036Z"
-    },
-    {
-      "id": "rss_9a7fcba9c24ce63f",
-      "timestamp": 1795148891000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 2,
-      "text_summary": "Houthi Missile Strike Damages Riyadh’s Tallest Tower in Second Hit on Financial Hub - The SOFX Report",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOSjk3YzBjcXMwT2ZJSVRqY3dvRGdXQ09rT1BMM1JHVlVMTFRfcGdXN0xCMDUxZDllYUNvQ3BqSTljTjVOX01BZ19yVjJaNl9lbUxyN2pUdk1qR0RfNVA2VUtmUnp1LUxrRXV0QkQxbG9lanB4ZXJTamFEMkJVcnpTY0lEeHl1dDViaVZOVDNxdHFYb0VZMXVtdG5zUmtJNlpLWUtWQ2NRUQ?oc=5\" target=\"_blank\">Houthi Missile Strike Damages Riyadh’s Tallest Tower in Second Hit on Financial Hub</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The SOFX Report</font>",
-      "tags": [
-        "missile"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSjk3YzBjcXMwT2ZJSVRqY3dvRGdXQ09rT1BMM1JHVlVMTFRfcGdXN0xCMDUxZDllYUNvQ3BqSTljTjVOX01BZ19yVjJaNl9lbUxyN2pUdk1qR0RfNVA2VUtmUnp1LUxrRXV0QkQxbG9lanB4ZXJTamFEMkJVcnpTY0lEeHl1dDViaVZOVDNxdHFYb0VZMXVtdG5zUmtJNlpLWUtWQ2NRUQ?oc=5",
       "feed_id": "gn-redsea-houthi",
       "origin": "rss",
       "confidence": 0.3,
