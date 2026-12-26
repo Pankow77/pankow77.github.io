@@ -1,8 +1,96 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-26T20:32:41.149Z",
+  "last_fetch": "2026-12-26T21:03:51.320Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_0aacc0056cd1f6a9",
+      "timestamp": 1798318189000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Syria condemns Houthi attack on Riyadh, affirms solidarity with Saudi Arabia - سانا",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE5NMV94MGpZR1Q3Yk9NT29nbmpieHYzUWw0dlhUVlltalZmNUJhb05GMmxiWC1fYUZLcE5CcXVfUDR1TXB6VDR3UVpGcm0?oc=5\" target=\"_blank\">Syria condemns Houthi attack on Riyadh, affirms solidarity with Saudi Arabia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">سانا</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5NMV94MGpZR1Q3Yk9NT29nbmpieHYzUWw0dlhUVlltalZmNUJhb05GMmxiWC1fYUZLcE5CcXVfUDR1TXB6VDR3UVpGcm0?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-26T21:03:49.939Z"
+    },
+    {
+      "id": "rss_8483dba3b3a6b34b",
+      "timestamp": 1798317909000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say - The New York Times",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNNG55NWdSdDk4SUY1UHdFREFJLTkwYlVMcmM3WUhmMWtCQkZFYy1yak4yWTZqUWV1bnkzOUxIN1d0cU5tLUhhdlpiUmlTeS03cTQzeVM4OHlnUUtISGJJVkU3RV9Nc3FyTS1BRjVoeXRPdVl5a0lyTEJwR3F4VkQtanJJbmZoS01ON05rN2Jhd2hRZnhZ?oc=5\" target=\"_blank\">Two Killed in Houthi Attack on Saudi Capital, Authorities Say</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNG55NWdSdDk4SUY1UHdFREFJLTkwYlVMcmM3WUhmMWtCQkZFYy1yak4yWTZqUWV1bnkzOUxIN1d0cU5tLUhhdlpiUmlTeS03cTQzeVM4OHlnUUtISGJJVkU3RV9Nc3FyTS1BRjVoeXRPdVl5a0lyTEJwR3F4VkQtanJJbmZoS01ON05rN2Jhd2hRZnhZ?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-26T21:03:49.938Z"
+    },
+    {
+      "id": "rss_581ce8796956e538",
+      "timestamp": 1798317830000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "defensive",
+      "intensity": 3,
+      "text_summary": "Arab states condemn Houthi missile attack on Riyadh after interception debris kills two women - Arab News",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRlppZzdqek1xQmt0RDZzVnhmMTlLYndsdU5kSXBHQVM4c3VBYVRycXFTNGw2Wkx0MjlLM2dZNG9vVmZoOTVTY3pXakVMMEctSnRVeGI4bmU5QTdvT3hLeE0wbE0tU25xWThUNVRpZG5qQ21aOXRtZmVxMHVoRk80dXhIdk1hTTVLZjFEQVdXd2k4Ti00VmhBUm95OTNfQ3F3VEV6ZmhqR3hfaG1XUUluVGZIV044b1d6RGUtYU1RQW9CclIwNkhjNGZldHBIZ0ZGemt2MFRn?oc=5\" target=\"_blank\">Arab states condemn Houthi missile attack on Riyadh after interception debris kills two women</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Arab New",
+      "tags": [
+        "missile"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRlppZzdqek1xQmt0RDZzVnhmMTlLYndsdU5kSXBHQVM4c3VBYVRycXFTNGw2Wkx0MjlLM2dZNG9vVmZoOTVTY3pXakVMMEctSnRVeGI4bmU5QTdvT3hLeE0wbE0tU25xWThUNVRpZG5qQ21aOXRtZmVxMHVoRk80dXhIdk1hTTVLZjFEQVdXd2k4Ti00VmhBUm95OTNfQ3F3VEV6ZmhqR3hfaG1XUUluVGZIV044b1d6RGUtYU1RQW9CclIwNkhjNGZldHBIZ0ZGemt2MFRn?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-26T21:03:49.939Z"
+    },
+    {
+      "id": "rss_cd20997ca69b8729",
+      "timestamp": 1798317060000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 4,
+      "text_summary": "Pakistan condemns Houthi missile attack on Riyadh - Breakingthenews.net",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPRzh4R3dScWZfSUZIb251MzBrY2xhdXN0ejNyZERqY1lvZ3VHRXFfdnk3SjI5UTdRanlMVGVLU3Z6b0N0OFgtUWJyRUdCY1d1Y0l5c2lpbDRZUDJqUFNMVFV1b2hsajlUc1VfVXJZenVoREpiQmpzRTQ0Y2dWV2pPVEVVam1fMGNWdFhZckczTGxSTDZQZEhXQkpR?oc=5\" target=\"_blank\">Pakistan condemns Houthi missile attack on Riyadh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Breakingthenews.net</font>",
+      "tags": [
+        "missile"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRzh4R3dScWZfSUZIb251MzBrY2xhdXN0ejNyZERqY1lvZ3VHRXFfdnk3SjI5UTdRanlMVGVLU3Z6b0N0OFgtUWJyRUdCY1d1Y0l5c2lpbDRZUDJqUFNMVFV1b2hsajlUc1VfVXJZenVoREpiQmpzRTQ0Y2dWV2pPVEVVam1fMGNWdFhZckczTGxSTDZQZEhXQkpR?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-26T21:03:49.939Z"
+    },
     {
       "id": "rss_3f08cd138f21747f",
       "timestamp": 1798314112000,
@@ -90,6 +178,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-26T18:32:33.913Z"
+    },
+    {
+      "id": "rss_661fff683d295549",
+      "timestamp": 1798308073000,
+      "source": "Al Jazeera",
+      "actor": "other",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Missile debris kills two women in Riyadh as Yemen fighting intensifies - Al Jazeera",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNLUJCN1o5cXdVZ3FsSFY0Tlc3TW1KeHNkbjVfV21PRmlkQ3FfNkVFa2tHcGxMQjl2STJEQTVNVG9HNXFQcW5ERGtwaU5fajRJMC04V1BUSG1pRHUtVjRjRnZTY1RWdXdYQnlYYTBER3k0QmJHTjVnMXZzYkF1YTc1WVM3U2tsZGhNZjBySDFSRFR2Q1p6SHAyUXNQbE1CWjdHUHF3eElXRWxacWJsWW5zYzh30gG3AUFVX3lxTE5aV3VzTGYtc0EtZTZYalEwc3NIT3NJQ1cwd1hOSG43SDI5UVczdmgzSjFoUzdzVS04YmJuRE5iTzlFaFRhY2Q4cmpkMUhRX3hqYWh1NERUeC11NEpnU2NhT2ROWEVDX19uQWNCRVJwTFZ1ZU0zVjhQdFFiRHVjbkV4QUJzSGw3UnpneTNLMW95dE1vSmxxcFZRUE",
+      "tags": [
+        "missile"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLUJCN1o5cXdVZ3FsSFY0Tlc3TW1KeHNkbjVfV21PRmlkQ3FfNkVFa2tHcGxMQjl2STJEQTVNVG9HNXFQcW5ERGtwaU5fajRJMC04V1BUSG1pRHUtVjRjRnZTY1RWdXdYQnlYYTBER3k0QmJHTjVnMXZzYkF1YTc1WVM3U2tsZGhNZjBySDFSRFR2Q1p6SHAyUXNQbE1CWjdHUHF3eElXRWxacWJsWW5zYzh30gG3AUFVX3lxTE5aV3VzTGYtc0EtZTZYalEwc3NIT3NJQ1cwd1hOSG43SDI5UVczdmgzSjFoUzdzVS04YmJuRE5iTzlFaFRhY2Q4cmpkMUhRX3hqYWh1NERUeC11NEpnU2NhT2ROWEVDX19uQWNCRVJwTFZ1ZU0zVjhQdFFiRHVjbkV4QUJzSGw3UnpneTNLMW95dE1vSmxxcFZRUEdpeDc4UTZwUE4wU0xwZG9acGVmQUtFMjZRdkJRVQ?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.48,
+      "source_weight": 0.8,
+      "fetched_at": "2026-12-26T21:03:49.939Z"
     },
     {
       "id": "rss_1e509e5d4e41df08",
@@ -10909,120 +11020,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-21T09:13:09.764Z"
-    },
-    {
-      "id": "rss_5cc2b9ae14c31ee3",
-      "timestamp": 1795239601000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 2,
-      "text_summary": "Yemen’s Houthis launch strikes on Riyadh after Saudi coalition ‘special operation’ - South China Morning Post",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaUJrTmg4MkdlNHpKekZYeDliYWxKQUw0NlhaRUZhajQxMXloUnB4R0VqUzhSeEhSM2d6VXZ4QXhQbS1BbVpJN0ZTc3ZNb0hMbnp4cWdqaFBRV3dteUYtbGN5Y1Q4Y0xUM3J6a1ljZzRxTFNTWUNfbmk2WW9JWVV4cWZueUJXWjZHTVNjVXVnREVuTUxHQy1PZjRKQlBib2ltOV8wenpuVkFqX3F4ZzN5cXpXbnFYYkY3dUpuRmF5c1J4ZXlSSjNINDczeTlsRmJ1YnfSAdIBQVVfeXFMT3hVZUtNQnZnMWxNd2FMek5KU1llRkVaUUhodTgweE5MdnREYUFiNExZRnRIQndac1A1NFZhR1VCMTFWTE96Y0RZMGNZRjhCeGZEQXVaOWpPMXRYU05hVHJhYTNLdUpDQjJodW1BRUZ3Y2w5QVN0U1RsN0",
-      "tags": [
-        "coalition"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaUJrTmg4MkdlNHpKekZYeDliYWxKQUw0NlhaRUZhajQxMXloUnB4R0VqUzhSeEhSM2d6VXZ4QXhQbS1BbVpJN0ZTc3ZNb0hMbnp4cWdqaFBRV3dteUYtbGN5Y1Q4Y0xUM3J6a1ljZzRxTFNTWUNfbmk2WW9JWVV4cWZueUJXWjZHTVNjVXVnREVuTUxHQy1PZjRKQlBib2ltOV8wenpuVkFqX3F4ZzN5cXpXbnFYYkY3dUpuRmF5c1J4ZXlSSjNINDczeTlsRmJ1YnfSAdIBQVVfeXFMT3hVZUtNQnZnMWxNd2FMek5KU1llRkVaUUhodTgweE5MdnREYUFiNExZRnRIQndac1A1NFZhR1VCMTFWTE96Y0RZMGNZRjhCeGZEQXVaOWpPMXRYU05hVHJhYTNLdUpDQjJodW1BRUZ3Y2w5QVN0U1RsN010QWdZQXk5LTR5d3VqTUVubzE4NDM1RlpkbnhYTUZ5Nkw0emhRZE5TU3JGSFl3Z0FYMU5vcXJEdHpyTE1VUUpJT2h1YW4tY0lrVWxqeWhla2VhbUEtR0VR?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-22T10:02:20.178Z"
-    },
-    {
-      "id": "rss_ef28b6334afcd671",
-      "timestamp": 1795236012000,
-      "source": "Al Jazeera",
-      "actor": "houthi",
-      "action_type": "defensive",
-      "intensity": 2,
-      "text_summary": "Saudi-led coalition intercepts three Houthi missiles headed for Riyadh - Al Jazeera",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ3ZhbEhHbVN4RWdTZWVLWGlFQnl1UlkySGFjTEd3NEJHaHBDeXZuclpCc1ZLNy1Fa0oxSlVJQlRLVmhCV1hkdFpPUVZ6Y2JXcDlhMDExaGpIOHM1RUhHVmlOMmV2SXVydFU3UWtvdVUxalkxUHRNdXg2Q2JZVG1WN3otT1lKaU4yVGwyUUJVVnJ4QkREb0tnVGZCdG5TQTFyUk1SSWZHMEhrclVTeVlUenVR0gG3AUFVX3lxTFBVWGExdVo0WFJQdkYxTTRNRVpBaFdBSzdObGNjOWZQVDJtTVZyNW9yQUEwbGtHU092TW1BY0FSY3dBc25wZVp2QjFIZnRLOE9RMFhLMWpjY0R1TVhUUWhubENJaE44Z1JMdDBXQWJqMDlGNVhzT2pHWEpONXhZUFcwWWE0bUtRb2xZV1VkUXZVS00xVmcwa0x1eW",
-      "tags": [
-        "missile",
-        "coalition"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ3ZhbEhHbVN4RWdTZWVLWGlFQnl1UlkySGFjTEd3NEJHaHBDeXZuclpCc1ZLNy1Fa0oxSlVJQlRLVmhCV1hkdFpPUVZ6Y2JXcDlhMDExaGpIOHM1RUhHVmlOMmV2SXVydFU3UWtvdVUxalkxUHRNdXg2Q2JZVG1WN3otT1lKaU4yVGwyUUJVVnJ4QkREb0tnVGZCdG5TQTFyUk1SSWZHMEhrclVTeVlUenVR0gG3AUFVX3lxTFBVWGExdVo0WFJQdkYxTTRNRVpBaFdBSzdObGNjOWZQVDJtTVZyNW9yQUEwbGtHU092TW1BY0FSY3dBc25wZVp2QjFIZnRLOE9RMFhLMWpjY0R1TVhUUWhubENJaE44Z1JMdDBXQWJqMDlGNVhzT2pHWEpONXhZUFcwWWE0bUtRb2xZV1VkUXZVS00xVmcwa0x1eWx5dHpES2FwcUQwV043NExycnNQb0ltbWw2QlF6OA?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.48,
-      "source_weight": 0.8,
-      "fetched_at": "2026-11-21T09:13:09.762Z"
-    },
-    {
-      "id": "rss_95a88cfaf77faaae",
-      "timestamp": 1795221467000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 2,
-      "text_summary": "Saudi-Led Coalition Strikes Hodeidah as Houthis Threaten Jeddah, Other Red Sea Ports - الحرة",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiQkFVX3lxTE1lcVBHYUNqT3FSbUd4NnVtUXc0UnJZRjBtNGs2N2V0X0FLSzNpV3BiYk5PYU4xU3Q3MlVFRFVhWFdxUQ?oc=5\" target=\"_blank\">Saudi-Led Coalition Strikes Hodeidah as Houthis Threaten Jeddah, Other Red Sea Ports</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">الحرة</font>",
-      "tags": [
-        "coalition"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1lcVBHYUNqT3FSbUd4NnVtUXc0UnJZRjBtNGs2N2V0X0FLSzNpV3BiYk5PYU4xU3Q3MlVFRFVhWFdxUQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-21T16:53:12.715Z"
-    },
-    {
-      "id": "rss_745075e6f8ffb291",
-      "timestamp": 1795221334000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "defensive",
-      "intensity": 2,
-      "text_summary": "Saudi Arabia says it intercepts three Houthi missiles targeting Riyadh - The Jerusalem Post",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE80ZjRCNEE2cHY4aFNLRml5eVhmaTFYakU1eWhWdmx5ZUk1SG41TFRJU1NyTy1WNWFRSkkzNG9PYmhRZ0dWd2lNbndqMWFQZURLYUpQMmQwM2dhU09J?oc=5\" target=\"_blank\">Saudi Arabia says it intercepts three Houthi missiles targeting Riyadh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Jerusalem Post</font>",
-      "tags": [
-        "missile"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80ZjRCNEE2cHY4aFNLRml5eVhmaTFYakU1eWhWdmx5ZUk1SG41TFRJU1NyTy1WNWFRSkkzNG9PYmhRZ0dWd2lNbndqMWFQZURLYUpQMmQwM2dhU09J?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-21T01:56:22.946Z"
-    },
-    {
-      "id": "rss_fc4f88488b840256",
-      "timestamp": 1795212904000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Why the Saudis Find the Houthis So Hard to Defeat - Bloomberg.com",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWVJtZHNEeHFsOERJVHRnZnV4Qy11aHNRMTZrSV9mTkV5VGlzUW11OWJBc0FGQkREZEJ3dngwalJqTDJramc4NUI0QVJvVVppaktQLVJKMHRTSDkzeHlsQ2RxYXlhNlgzelR3VHlYVXVaY1lwT3lxLW5rS3lYZzF1c05iTFFYbGVDWXFyd2M5aDc5OUJldy13N21JQzVtSGdwUmoteEJucGc?oc=5\" target=\"_blank\">Why the Saudis Find the Houthis So Hard to Defeat</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWVJtZHNEeHFsOERJVHRnZnV4Qy11aHNRMTZrSV9mTkV5VGlzUW11OWJBc0FGQkREZEJ3dngwalJqTDJramc4NUI0QVJvVVppaktQLVJKMHRTSDkzeHlsQ2RxYXlhNlgzelR3VHlYVXVaY1lwT3lxLW5rS3lYZzF1c05iTFFYbGVDWXFyd2M5aDc5OUJldy13N21JQzVtSGdwUmoteEJucGc?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-21T09:13:09.763Z"
     }
   ]
 }
