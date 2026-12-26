@@ -1,8 +1,31 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-26T18:32:35.137Z",
+  "last_fetch": "2026-12-26T19:03:38.120Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_e25a1d49b78ec557",
+      "timestamp": 1798310703000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Alleged Houthi attacks kill 2 in Riyadh, 7 in Yemeni city held by Iran-backed group’s rivals - The Times of Israel",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW9UY0doaHl3NnB4OGhBUE5tUGJJb3AwUUp4YXVmU01weVpZRjJsQm9NQmlZWTdiLWx0NlVGOVJ5QVFMQ3d4STdYWnYxNFp2cGtyN0FqakF0ZGtyZ194Y3hGSGZmUnRhWWJRcWoxU1BrQUdwOGNrVWFOTm9qdWpXWndXbjRBYlNHU05EZXBPMi13VDNWMzE1ektZd3RxbDIxUUlHZHFTWE45VkJvNmxPaGRRdVZlbDZRWEh3ekp30gHDAUFVX3lxTFBsOVJXRzFxU3RBUHlMcDI5N1FNZFdBQU9oRlVXNTVKM2R1SmlreldYMW4yQlRpeERpYk1GZHJORFRsaHRBd0NlTXZFdVFXZUluNWstMHVkaXl2S3RqT25LTUpsVnhzZUswaGkxODhtNk9xMzJVSGtydHZZUzc2ZVNvUkljWXgxSk5lR3lORE",
+      "tags": [
+        "iran-proxy"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW9UY0doaHl3NnB4OGhBUE5tUGJJb3AwUUp4YXVmU01weVpZRjJsQm9NQmlZWTdiLWx0NlVGOVJ5QVFMQ3d4STdYWnYxNFp2cGtyN0FqakF0ZGtyZ194Y3hGSGZmUnRhWWJRcWoxU1BrQUdwOGNrVWFOTm9qdWpXWndXbjRBYlNHU05EZXBPMi13VDNWMzE1ektZd3RxbDIxUUlHZHFTWE45VkJvNmxPaGRRdVZlbDZRWEh3ekp30gHDAUFVX3lxTFBsOVJXRzFxU3RBUHlMcDI5N1FNZFdBQU9oRlVXNTVKM2R1SmlreldYMW4yQlRpeERpYk1GZHJORFRsaHRBd0NlTXZFdVFXZUluNWstMHVkaXl2S3RqT25LTUpsVnhzZUswaGkxODhtNk9xMzJVSGtydHZZUzc2ZVNvUkljWXgxSk5lR3lOREVkQXZtZm52aUNzb3V6WGt4c1NycGNpQzVaT1Y4TjVyYjNLRXZHbVJQam5YY2x1TzliOUQ5aw?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-26T19:03:36.529Z"
+    },
     {
       "id": "rss_975a5b7055317f77",
       "timestamp": 1798308682000,
@@ -11001,27 +11024,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-20T20:37:51.574Z"
-    },
-    {
-      "id": "rss_2cb493d1a2e2b513",
-      "timestamp": 1795199371000,
-      "source": "Reuters",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Houthi attacks add to worries over Trump Saudi nuclear power pact - Reuters",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOeERTd2VXX21mYUpEQUFyRjN2dk5Hdkl3RTZLTDUzbV9HRzE5cy1CcThnQkF3WVNsMDR0bWsxZDMxTlI1d0o2dFZwNjEtX0ZKSVBYQmFycVN2dGNYaXVTRnh3a2Y2M09uM0RkQU4wSDdGWEo3TF94ZlVySy1RNTNEaGhjZmlQZFJ4VjNzM094Rmp4Y0RJZHJZZG5MZVB1VHBkUjJxTmUwUlpBc1JFa2NhQkdGTVhOcGc?oc=5\" target=\"_blank\">Houthi attacks add to worries over Trump Saudi nuclear power pact</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeERTd2VXX21mYUpEQUFyRjN2dk5Hdkl3RTZLTDUzbV9HRzE5cy1CcThnQkF3WVNsMDR0bWsxZDMxTlI1d0o2dFZwNjEtX0ZKSVBYQmFycVN2dGNYaXVTRnh3a2Y2M09uM0RkQU4wSDdGWEo3TF94ZlVySy1RNTNEaGhjZmlQZFJ4VjNzM094Rmp4Y0RJZHJZZG5MZVB1VHBkUjJxTmUwUlpBc1JFa2NhQkdGTVhOcGc?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.51,
-      "source_weight": 0.85,
-      "fetched_at": "2026-11-21T09:13:09.763Z"
     }
   ]
 }
