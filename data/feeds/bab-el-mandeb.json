@@ -1,8 +1,98 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-26T16:32:42.194Z",
+  "last_fetch": "2026-12-26T17:03:54.508Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_f2e247749f74c8a0",
+      "timestamp": 1798303740000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Houthi Attack Kills 2 in Saudi Capital - WSJ",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPX250cHJBTlY5RkVYRzg5TW9EN0g5R3FZV2dkUHlMdlZfTWdlbFlicDlWdEZNQWZ4QV9ERVl2NnVBa0NxYjJxNHJSRElmTTZYWmVYcVJFRU5wempjTVFGMENMT2NnQVRYRXFSQTVjZU5JbUV2Zjd5MXFraDB4MDVmXzFrY014SktTUEdkSjZB?oc=5\" target=\"_blank\">Houthi Attack Kills 2 in Saudi Capital</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX250cHJBTlY5RkVYRzg5TW9EN0g5R3FZV2dkUHlMdlZfTWdlbFlicDlWdEZNQWZ4QV9ERVl2NnVBa0NxYjJxNHJSRElmTTZYWmVYcVJFRU5wempjTVFGMENMT2NnQVRYRXFSQTVjZU5JbUV2Zjd5MXFraDB4MDVmXzFrY014SktTUEdkSjZB?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-26T17:03:53.140Z"
+    },
+    {
+      "id": "rss_9ec6f619875c1b94",
+      "timestamp": 1798303544000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Jordan Condemns Houthi Cruise Missile Attack on Riyadh - وكالة الانباء الاردنية",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQVlpHbVRHUjF3SkdNa05DZzk3R2swUXdXUU5UNExYdWxKZnVzcVJ2Mnpwb194VDVGNjd4TU11dmhpcWVSTUVONGdpdmdISWhicmpCNkdJSWVGal9ZMUFkM0E0ZEdhOWZXU2tUNldsSms5eE9pVWpjX2d1UF96VTAtU21mbUtOY1hJY1pERlJ3?oc=5\" target=\"_blank\">Jordan Condemns Houthi Cruise Missile Attack on Riyadh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">وكالة الانباء الاردنية</font>",
+      "tags": [
+        "missile"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVlpHbVRHUjF3SkdNa05DZzk3R2swUXdXUU5UNExYdWxKZnVzcVJ2Mnpwb194VDVGNjd4TU11dmhpcWVSTUVONGdpdmdISWhicmpCNkdJSWVGal9ZMUFkM0E0ZEdhOWZXU2tUNldsSms5eE9pVWpjX2d1UF96VTAtU21mbUtOY1hJY1pERlJ3?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-26T17:03:53.141Z"
+    },
+    {
+      "id": "rss_3c0ecae14070f966",
+      "timestamp": 1798302120000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz - The Guardian",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPdkVoSEp3V1VoSjBMSktILWJBNVpZSC1OZVI1dnhyeGpVVS1BVmdvMzk2N2pBcHZkbzhEc0NPMWU1NEJsd2JXSGdrMXZrUlhnb3RReXltSlBrMXNpZjZrS3hzaHhlbkN2UWJySjFmUUdUNWdyb0NiTi1SWjRvbFh4SjIwYmxhWWVvWVcwWllUZU92MjZsdUkzaEpEWGcxU01hRERFWWl2VVY1dzNmbl9KMERyd2tSUnNTTUl3c2pn?oc=5\" target=\"_blank\">Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Guardian</font>",
+      "tags": [
+        "drone"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdkVoSEp3V1VoSjBMSktILWJBNVpZSC1OZVI1dnhyeGpVVS1BVmdvMzk2N2pBcHZkbzhEc0NPMWU1NEJsd2JXSGdrMXZrUlhnb3RReXltSlBrMXNpZjZrS3hzaHhlbkN2UWJySjFmUUdUNWdyb0NiTi1SWjRvbFh4SjIwYmxhWWVvWVcwWllUZU92MjZsdUkzaEpEWGcxU01hRERFWWl2VVY1dzNmbl9KMERyd2tSUnNTTUl3c2pn?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-26T17:03:53.140Z"
+    },
+    {
+      "id": "rss_4fc1462ae0eb6783",
+      "timestamp": 1798302057000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Yemen Government Says Houthi Drone Killed Seven at Taiz School: 20 outlets compared - NewsCord",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX3VLcEVGYkotbmFOdHJMTkFEVDNJV1ZsWmlWMnhNNm53YVl5cUk5V0VwM1NaV0lQM2NaUjZDU3lqVFVOQkJ3REd3dEtlbXA3VEY1VmJfd2Z3V0NWVWN0TXZJMTlNR0JwNkxjTHNzZS1uUnpBX2ZBUzBibTBZZWhTVEQ4YVpuci1OVVl5X2Q4NWhiUktLUWpXN0twMVhXcEpmMy1VNlhXdWJGc1VKZlRrQ3NkQW1sNDNGOWhSVi11Mm0wdnc2bnpoYi1BeE80YmxXMlE?oc=5\" target=\"_blank\">Yemen Government Says Houthi Drone Killed Seven at Taiz School: 20 outlets compared</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NewsCord</font>",
+      "tags": [
+        "drone"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX3VLcEVGYkotbmFOdHJMTkFEVDNJV1ZsWmlWMnhNNm53YVl5cUk5V0VwM1NaV0lQM2NaUjZDU3lqVFVOQkJ3REd3dEtlbXA3VEY1VmJfd2Z3V0NWVWN0TXZJMTlNR0JwNkxjTHNzZS1uUnpBX2ZBUzBibTBZZWhTVEQ4YVpuci1OVVl5X2Q4NWhiUktLUWpXN0twMVhXcEpmMy1VNlhXdWJGc1VKZlRrQ3NkQW1sNDNGOWhSVi11Mm0wdnc2bnpoYi1BeE80YmxXMlE?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-26T17:03:53.141Z"
+    },
     {
       "id": "rss_09e508f2487aa43f",
       "timestamp": 1798299771000,
@@ -10929,92 +11019,6 @@
         "geo"
       ],
       "article_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQVhCVnVkWmZ4T2hrT2R0ZUZIMDhyNnNfRjFWUDBIc1hqdTVPbTlpeFdoYlNsR004czRXSTh1SWI2UDQxVkFmbEYycko4NWhzZ2ZELW85WnUydE91Zms2dmdTODI1ZXRQMHY1cWRheE9PVzUzaDlQQXBnQWZyYklZdzN6bDAxd25WOTk1SFhBZE9XTGZRaU5F?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-20T12:26:13.035Z"
-    },
-    {
-      "id": "rss_165caef78926eebf",
-      "timestamp": 1795171903000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Houthi attacks damage Riyadh's tallest building - China Daily Global Edition",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNa2FndWRKbE9YRXk5OG9FRWdjRFpmNERrQzktRDVqMGRuSThRQl9LMWlMZ2FDaGhJWTltTTZMUG9jUTAtQmhqZEowT1dzRzhHc2hPSWNHcHQ5RmRKTFJ6SUZBZmJFdk9pYVJuc0ViMjRhbTFFT1FqaG9CWi1UcGRXeXRR?oc=5\" target=\"_blank\">Houthi attacks damage Riyadh's tallest building</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">China Daily Global Edition</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa2FndWRKbE9YRXk5OG9FRWdjRFpmNERrQzktRDVqMGRuSThRQl9LMWlMZ2FDaGhJWTltTTZMUG9jUTAtQmhqZEowT1dzRzhHc2hPSWNHcHQ5RmRKTFJ6SUZBZmJFdk9pYVJuc0ViMjRhbTFFT1FqaG9CWi1UcGRXeXRR?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-20T12:26:13.035Z"
-    },
-    {
-      "id": "rss_f204b60c745e915f",
-      "timestamp": 1795169492000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 2,
-      "text_summary": "Middle East latest: Saudi Arabia confirms strike on PIF tower and condemns Houthi attacks - thenationalnews.com",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPam9XS0tmcEhaa3NBUzd2bUJ5ME1FWktqN2hhaVFzd2k0MlVDaExwX0EyUW84Ylg2QkNFZ2FMTC1RbkZ2VGtUNV9xQzhMQ1lhcklId3JXbGQ1dTBHNDg3Qm0wT1RBWEZYRGFIUjZ0YVZlcHI3NUcyZV9yNFdaam9qX1FHZUtIbnFpRU5EU2dxMnRXZ2lRNlpfYTFJWQ?oc=5\" target=\"_blank\">Middle East latest: Saudi Arabia confirms strike on PIF tower and condemns Houthi attacks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">thenationalnews.com</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPam9XS0tmcEhaa3NBUzd2bUJ5ME1FWktqN2hhaVFzd2k0MlVDaExwX0EyUW84Ylg2QkNFZ2FMTC1RbkZ2VGtUNV9xQzhMQ1lhcklId3JXbGQ1dTBHNDg3Qm0wT1RBWEZYRGFIUjZ0YVZlcHI3NUcyZV9yNFdaam9qX1FHZUtIbnFpRU5EU2dxMnRXZ2lRNlpfYTFJWQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-20T12:26:13.036Z"
-    },
-    {
-      "id": "rss_6d02a736d00fc49a",
-      "timestamp": 1795167436000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Saudi Arabia condemns Houthi attacks on Riyadh after damage to financial district - Gulf Business",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxQZnVYblVZY3llamp0OXI0ZVdGMkdQU19TN1N3SHRtaEg0M05RdVdMcnR3VTc5TE9nZnFITzdlQmhxaWNoMjV0YW95Q05Rd3dGTXQ3LU1Nd1h1NTJvcWZwbGFjQ1BtaUkxUTcydGcwMkVrZUFQNm55SGR4VXoxWVZ3eHJrUjZBcU1WcmUyZFpiUF9ySzhiUDBZSko5aWNURmJZRFFPNWp0OUpBMUJpcXZ0WFdfNkFjVlVUN0U1MDJkUHZMUW9XNldF?oc=5\" target=\"_blank\">Saudi Arabia condemns Houthi attacks on Riyadh after damage to financial district</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gulf Business</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZnVYblVZY3llamp0OXI0ZVdGMkdQU19TN1N3SHRtaEg0M05RdVdMcnR3VTc5TE9nZnFITzdlQmhxaWNoMjV0YW95Q05Rd3dGTXQ3LU1Nd1h1NTJvcWZwbGFjQ1BtaUkxUTcydGcwMkVrZUFQNm55SGR4VXoxWVZ3eHJrUjZBcU1WcmUyZFpiUF9ySzhiUDBZSko5aWNURmJZRFFPNWp0OUpBMUJpcXZ0WFdfNkFjVlVUN0U1MDJkUHZMUW9XNldF?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-20T12:26:13.037Z"
-    },
-    {
-      "id": "rss_a19ed9c0d0b2e50f",
-      "timestamp": 1795165134000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 2,
-      "text_summary": "Riyadh’s tallest skyscraper struck by Houthi missile attack - NBC News",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNMjZtckI1VXpnLVVRQy1Kc3ZNTDVWT1psQWFlcGMwaUoydEtSSElOdERvN0pUUUluYU5zVXB5NWVudDhSVlRfNWNXMU9DMWJoWlllYXI2MmQ5OWVIZVBCZUtKT1c0RkZEOE44UlRZamhGTU1ZWmYwUUluaFpJYURIYUJ4Uy1lOU9WZHQxUkRObFkzUTIybDdCLXlGQVJzci1ISnUyVA?oc=5\" target=\"_blank\">Riyadh’s tallest skyscraper struck by Houthi missile attack</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NBC News</font>",
-      "tags": [
-        "missile"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMjZtckI1VXpnLVVRQy1Kc3ZNTDVWT1psQWFlcGMwaUoydEtSSElOdERvN0pUUUluYU5zVXB5NWVudDhSVlRfNWNXMU9DMWJoWlllYXI2MmQ5OWVIZVBCZUtKT1c0RkZEOE44UlRZamhGTU1ZWmYwUUluaFpJYURIYUJ4Uy1lOU9WZHQxUkRObFkzUTIybDdCLXlGQVJzci1ISnUyVA?oc=5",
       "feed_id": "gn-redsea-houthi",
       "origin": "rss",
       "confidence": 0.3,
