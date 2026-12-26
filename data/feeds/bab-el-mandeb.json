@@ -1,8 +1,54 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-26T15:32:28.551Z",
+  "last_fetch": "2026-12-26T16:04:23.075Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_09e508f2487aa43f",
+      "timestamp": 1798299771000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "defensive",
+      "intensity": 2,
+      "text_summary": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile - www.daily-sun.com",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNclZIRzU5MllfYkpTa1JPWUxPNlRxd0hlMzA4M0xsSUlYUWhkbENlS0hFemxhYjFuSU5EdjZwMmFvdFFuZUtHckowZW56bUtzTDc2RVFDRjFpS0hXUFF0cHVyQ0Z6UE5ScXBlYlJEMFgxcHRBT3o5OEpyQnlJdXlvNlJOY2xHVUtKSGNJbjRNWFRENXpNUzByeUtIYkhWTFBycHBDVDhJXzVTZjl6S2c?oc=5\" target=\"_blank\">Two women killed in Riyadh by shrapnel from intercepted Houthi missile</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.daily-sun.com</font>",
+      "tags": [
+        "missile"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNclZIRzU5MllfYkpTa1JPWUxPNlRxd0hlMzA4M0xsSUlYUWhkbENlS0hFemxhYjFuSU5EdjZwMmFvdFFuZUtHckowZW56bUtzTDc2RVFDRjFpS0hXUFF0cHVyQ0Z6UE5ScXBlYlJEMFgxcHRBT3o5OEpyQnlJdXlvNlJOY2xHVUtKSGNJbjRNWFRENXpNUzByeUtIYkhWTFBycHBDVDhJXzVTZjl6S2c?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-26T16:04:21.641Z"
+    },
+    {
+      "id": "rss_3e83c37c87fc38d7",
+      "timestamp": 1798299300000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 3,
+      "text_summary": "Seven killed, 60 wounded in Houthi drone attack on school in Yemen - bdnews24.com",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE95Nzh5M01mZWJBWlpJenh4aVNNY2hKbkVWNkxvaWQ4bnFibGFIMkc0Q2RNUUN0UTVza0dTVzFqa2o5aDlOWTJjdkVaMldMZEVVeDExazVjX2hNSjVXR2c?oc=5\" target=\"_blank\">Seven killed, 60 wounded in Houthi drone attack on school in Yemen</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">bdnews24.com</font>",
+      "tags": [
+        "drone"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95Nzh5M01mZWJBWlpJenh4aVNNY2hKbkVWNkxvaWQ4bnFibGFIMkc0Q2RNUUN0UTVza0dTVzFqa2o5aDlOWTJjdkVaMldMZEVVeDExazVjX2hNSjVXR2c?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-26T16:04:21.642Z"
+    },
     {
       "id": "rss_ce33769745b2402c",
       "timestamp": 1798296784000,
@@ -10974,48 +11020,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-20T12:26:13.035Z"
-    },
-    {
-      "id": "rss_d0cc2d64d5e9c44e",
-      "timestamp": 1795164660000,
-      "source": "OSINT",
-      "actor": "iran",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Trump says Tehran may be working on chemical or biological weapons as tension mounts - CBS News",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNczRzemtDSHlJLXZIOHl1WHVMYUZkLTFMd1Z4TDJHNWhDa2E3djdWWnM4MXlwbXpnYjNyUU9TcXR6YjhsOWRVS29ub25Dd0pLVWNZRFZWR25CdnNxeTQ4VDRYX2g1dlFqZmQ1N1o1WWowQk5XRTJvSnhwWENzaXlBSF83RW5kbE5FelFKa0J2dnlhQVJJTkE?oc=5\" target=\"_blank\">Trump says Tehran may be working on chemical or biological weapons as tension mounts</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CBS News</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNczRzemtDSHlJLXZIOHl1WHVMYUZkLTFMd1Z4TDJHNWhDa2E3djdWWnM4MXlwbXpnYjNyUU9TcXR6YjhsOWRVS29ub25Dd0pLVWNZRFZWR25CdnNxeTQ4VDRYX2g1dlFqZmQ1N1o1WWowQk5XRTJvSnhwWENzaXlBSF83RW5kbE5FelFKa0J2dnlhQVJJTkE?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-20T12:26:13.035Z"
-    },
-    {
-      "id": "rss_cf852f9453dd0ceb",
-      "timestamp": 1795162374000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Brent Rises 0.9% After Houthi Attack Damages PIF Tower in Riyadh - https://houseofsaud.com/",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZZjcwMVFfbVBMUy00ZVlTNWZaeUhhdjlHLUVfSHZWYXIxSVo0LVRYbXB5RWtBQUVQc0lBcGhxVlBmVXNtSktYRTdYdlhjTHlBVHA0UTRGREdqdw?oc=5\" target=\"_blank\">Brent Rises 0.9% After Houthi Attack Damages PIF Tower in Riyadh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://houseofsaud.com/</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZZjcwMVFfbVBMUy00ZVlTNWZaeUhhdjlHLUVfSHZWYXIxSVo0LVRYbXB5RWtBQUVQc0lBcGhxVlBmVXNtSktYRTdYdlhjTHlBVHA0UTRGREdqdw?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-20T12:26:13.036Z"
     }
   ]
 }
