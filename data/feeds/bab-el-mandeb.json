@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-27T13:32:32.513Z",
+  "last_fetch": "2026-12-27T14:03:54.486Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_d489cb43d798f84e",
+      "timestamp": 1798379813000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Riyadh's Deputy Governor Visits Wounded People Following the Houthi Attack on the Saudi Capital - Military.com",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNYmVfOVJ1d0EwUTFCV1N2ZUo2VFRXdDFNdnlORFpOT25Cd2NkXzdaaUpJYTliTTdTZ05vRlhFS3Q2SDF2cFlWendfZTB3OWVBSjZSTks5blNGclJWVlh3ekJpZzZTRDB5dE00MU8zbWROQmxYOFdfVHhxX0I2RDA3X3dycnUyaUZhb1M3Uk80UWV3WUhYNFVYeG9heHRyUHVzUnVWdEE0RVdYWVdaYmozUGxDdE5iU2lLdnRfdkJ0eWxIQVVx?oc=5\" target=\"_blank\">Riyadh's Deputy Governor Visits Wounded People Following the Houthi Attack on the Saudi Capital</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Military.com</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYmVfOVJ1d0EwUTFCV1N2ZUo2VFRXdDFNdnlORFpOT25Cd2NkXzdaaUpJYTliTTdTZ05vRlhFS3Q2SDF2cFlWendfZTB3OWVBSjZSTks5blNGclJWVlh3ekJpZzZTRDB5dE00MU8zbWROQmxYOFdfVHhxX0I2RDA3X3dycnUyaUZhb1M3Uk80UWV3WUhYNFVYeG9heHRyUHVzUnVWdEE0RVdYWVdaYmozUGxDdE5iU2lLdnRfdkJ0eWxIQVVx?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-27T14:03:53.099Z"
+    },
     {
       "id": "rss_3dabc06daf0b55ef",
       "timestamp": 1798374702000,
@@ -11001,27 +11022,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-24T21:55:18.187Z"
-    },
-    {
-      "id": "rss_b977fd8c7a63d171",
-      "timestamp": 1795512269000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "warning",
-      "intensity": 2,
-      "text_summary": "Watch: Houthi advance toward Aden threatens maritime security, increases pressure on Saudi Arabia - The Jerusalem Post",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fWjBub3c3REU3MmhsN3h1RTRyM1Q3M05PSnRUaG0yM2dzQ0NwalBYYWNBeXJSTWtLWGo3WlFReXpIMXZQY3hlX1hBWU9hLXFKa0tlVExEM1cwLUk3?oc=5\" target=\"_blank\">Watch: Houthi advance toward Aden threatens maritime security, increases pressure on Saudi Arabia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Jerusalem Post</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fWjBub3c3REU3MmhsN3h1RTRyM1Q3M05PSnRUaG0yM2dzQ0NwalBYYWNBeXJSTWtLWGo3WlFReXpIMXZQY3hlX1hBWU9hLXFKa0tlVExEM1cwLUk3?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-24T21:55:18.188Z"
     }
   ]
 }
