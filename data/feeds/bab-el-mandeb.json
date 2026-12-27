@@ -1,8 +1,31 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-27T09:04:27.165Z",
+  "last_fetch": "2026-12-27T09:32:30.600Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_08551a5a30b9fe27",
+      "timestamp": 1798363486000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Pakistan Condemns Houthi Missile Attack on Riyadh Region - Howl.link",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTE1zOGdpX0swNTRfM294emRBSDVzaUttTFJ1alpPU3RxNUtJZjlmZlVGX3o4eUI2WXZST0M0?oc=5\" target=\"_blank\">Pakistan Condemns Houthi Missile Attack on Riyadh Region</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Howl.link</font>",
+      "tags": [
+        "missile"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1zOGdpX0swNTRfM294emRBSDVzaUttTFJ1alpPU3RxNUtJZjlmZlVGX3o4eUI2WXZST0M0?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-27T09:32:29.235Z"
+    },
     {
       "id": "rss_7e885a564bef1172",
       "timestamp": 1798360088000,
@@ -10994,27 +11017,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-24T01:30:13.048Z"
-    },
-    {
-      "id": "rss_029fc65d36d56541",
-      "timestamp": 1795451400000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Yemeni government: Civilians killed, injured in Houthi attack in Lahij - Middle East Eye",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQTm1feXNzeFVOeThzbnM1TkRUYTVvdkNSem42dGtFNXlGamk0WHpIdXRXRnI3bm9pcjFxMFJMcmNsNkp3b3ozS3pDOGlHSkRfRDBmdlBWTXhkQmhNZEMtQTBLRmtUYW1iT0E3RFlodDJsZzR0TlhtV1N2RE92bXJXeUJnTWZtM3V0MFZOY1k3X2dWV1pwdlp6ZWQ3NTlsU1E5WnVJMFBwcFJFeXFiS0hRdHQzTFluQ1BBTEdCRjhpTjJnUHVx?oc=5\" target=\"_blank\">Yemeni government: Civilians killed, injured in Houthi attack in Lahij</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Middle East Eye</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTm1feXNzeFVOeThzbnM1TkRUYTVvdkNSem42dGtFNXlGamk0WHpIdXRXRnI3bm9pcjFxMFJMcmNsNkp3b3ozS3pDOGlHSkRfRDBmdlBWTXhkQmhNZEMtQTBLRmtUYW1iT0E3RFlodDJsZzR0TlhtV1N2RE92bXJXeUJnTWZtM3V0MFZOY1k3X2dWV1pwdlp6ZWQ3NTlsU1E5WnVJMFBwcFJFeXFiS0hRdHQzTFluQ1BBTEdCRjhpTjJnUHVx?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-24T01:30:13.047Z"
     }
   ]
 }
