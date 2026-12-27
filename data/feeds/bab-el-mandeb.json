@@ -1,8 +1,32 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-27T10:03:55.665Z",
+  "last_fetch": "2026-12-27T10:32:25.647Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_4cb6a38eabceb617",
+      "timestamp": 1798365996000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "defensive",
+      "intensity": 2,
+      "text_summary": "Saudi Arabia intercepts 2 Houthi drones after deadly missile attack in Riyadh - Türkiye Today",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPWXd2Y3J2aHl3NUZ4NkVQU2piVHBrTVRrS3lfaGJEcG9VU3R6Q1VNc2hyR21zQlVsTHcwYWdrMFRWemwyaEZuV3VGUVNoUzB2WWdVUW5hUzBMU2NNREczVDE3SWlkUk9LZC15THlpSEN0bmlTWW1XSWtRSngwNmtVVjFQcWtuU2ZnWnFMUzRGS3hqN2V0Q0NBbGhaN0x4eG5qbGMwYTMxaUNiQjY3bFd3LUtaZU5INzZSd2ZoamVR?oc=5\" target=\"_blank\">Saudi Arabia intercepts 2 Houthi drones after deadly missile attack in Riyadh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Türkiye Today</font>",
+      "tags": [
+        "missile",
+        "drone"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWXd2Y3J2aHl3NUZ4NkVQU2piVHBrTVRrS3lfaGJEcG9VU3R6Q1VNc2hyR21zQlVsTHcwYWdrMFRWemwyaEZuV3VGUVNoUzB2WWdVUW5hUzBMU2NNREczVDE3SWlkUk9LZC15THlpSEN0bmlTWW1XSWtRSngwNmtVVjFQcWtuU2ZnWnFMUzRGS3hqN2V0Q0NBbGhaN0x4eG5qbGMwYTMxaUNiQjY3bFd3LUtaZU5INzZSd2ZoamVR?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-27T10:32:24.342Z"
+    },
     {
       "id": "rss_08551a5a30b9fe27",
       "timestamp": 1798363486000,
@@ -10996,27 +11020,6 @@
       "confidence": 0.48,
       "source_weight": 0.8,
       "fetched_at": "2026-11-24T21:55:18.188Z"
-    },
-    {
-      "id": "rss_6b7ba57318bcb812",
-      "timestamp": 1795469675000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Houthi attacks across Yemen kill and injure civilians: Army - Anadolu Ajansı",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPc25aeHdBTVhCQThYSEEyTWs5TkZSOXJCUmowQUZfZWx4N0JyVzhac0lnZTVrMmd3Ti1mWGZnMkx2V293dWpKc0ZGOEFzcDk3WGY1aWFycmVVZl9nTFV0UVhvbXBlU1lvWlhkVFQwM1N3V1ItZnZkNjFHT0xLcTFaSWVBQkI4NGJmTUxQcHM2dGVBNEl6SUhpMWdsRVN3eU1QX19WT2N3?oc=5\" target=\"_blank\">Houthi attacks across Yemen kill and injure civilians: Army</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anadolu Ajansı</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc25aeHdBTVhCQThYSEEyTWs5TkZSOXJCUmowQUZfZWx4N0JyVzhac0lnZTVrMmd3Ti1mWGZnMkx2V293dWpKc0ZGOEFzcDk3WGY1aWFycmVVZl9nTFV0UVhvbXBlU1lvWlhkVFQwM1N3V1ItZnZkNjFHT0xLcTFaSWVBQkI4NGJmTUxQcHM2dGVBNEl6SUhpMWdsRVN3eU1QX19WT2N3?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-24T01:30:13.048Z"
     }
   ]
 }
