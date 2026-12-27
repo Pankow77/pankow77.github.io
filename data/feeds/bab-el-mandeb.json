@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-27T07:32:51.675Z",
+  "last_fetch": "2026-12-27T08:05:47.355Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -23,6 +23,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-27T07:32:50.521Z"
+    },
+    {
+      "id": "rss_876deda9d1ec31a2",
+      "timestamp": 1798355340000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Houthi Missile Attack Kills Two People, Injures Dozens in Riyadh - Bloomberg.com",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOOVpkNEJtVHdCdzd4bFZmSWRKMG54blJWQXlCUFlrOGVZMjIwUjFna0ZDVjI2eTlLckRfQ0FGeDdxT3ZXeXZIVU9jWm1QQzNkLU8tUHpMamNyNURqc19JdlhabG1COERvR3QweXhhUmNYVFJXVjNWR1hVcUd3eTBZNkJNOVlNZWZva3hoWThka0FnYVJxWU81WVNaWUZIaVRqdHdoZFNkSWJxclQ3cFpxckl0cFQ?oc=5\" target=\"_blank\">Houthi Missile Attack Kills Two People, Injures Dozens in Riyadh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
+      "tags": [
+        "missile"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOVpkNEJtVHdCdzd4bFZmSWRKMG54blJWQXlCUFlrOGVZMjIwUjFna0ZDVjI2eTlLckRfQ0FGeDdxT3ZXeXZIVU9jWm1QQzNkLU8tUHpMamNyNURqc19JdlhabG1COERvR3QweXhhUmNYVFJXVjNWR1hVcUd3eTBZNkJNOVlNZWZva3hoWThka0FnYVJxWU81WVNaWUZIaVRqdHdoZFNkSWJxclQ3cFpxckl0cFQ?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-27T08:05:45.933Z"
     },
     {
       "id": "rss_112c378e600587a0",
@@ -1389,6 +1412,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-22T09:05:29.917Z"
+    },
+    {
+      "id": "rss_839a6172d753a883",
+      "timestamp": 1797926400000,
+      "source": "OSINT",
+      "actor": "other",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Cargo ship under attack southwest of Yemen’s Al Hudaydah - Shipping Telegraph",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQTVVBWm85T1BvdUlSSUxUTWc1WGZtYUR6VU1PRkJCZmFOZkRpYnVsVFZzZXVqOF96RE12X01RVTE3Snh5Vlh2bGlTY2lObUo2cnZpYnhqeUlzRGVYRnFRV1hTZnExc21IaXVFR0EyZFBNeGw2dVVvNDlZTUI1aXVfMkNWdk9YbGhEUm5FWGM4eURVRkRzVlI0ODVLMHk4Q2c?oc=5\" target=\"_blank\">Cargo ship under attack southwest of Yemen’s Al Hudaydah</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Shipping Telegraph</font>",
+      "tags": [
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTVVBWm85T1BvdUlSSUxUTWc1WGZtYUR6VU1PRkJCZmFOZkRpYnVsVFZzZXVqOF96RE12X01RVTE3Snh5Vlh2bGlTY2lObUo2cnZpYnhqeUlzRGVYRnFRV1hTZnExc21IaXVFR0EyZFBNeGw2dVVvNDlZTUI1aXVfMkNWdk9YbGhEUm5FWGM4eURVRkRzVlI0ODVLMHk4Q2c?oc=5",
+      "feed_id": "gn-shipping-redsea",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-27T08:05:47.351Z"
     },
     {
       "id": "rss_b2b51fb00d3718ef",
@@ -10966,50 +11012,6 @@
         "geo"
       ],
       "article_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZDlXbXpiU2cwRGZTckR6TUc1RXMyUlBoS1hGd0NBdmEzYTZOQ3hLdElPbkVlU1lfX2g3RGJ4UnZVOFRCY3drMURtdGRBU1FCcDdRVm1RVkNZRS1GRlVUOHhqYmxPRXlvM1FIUzk2ejU4N0xrRW5VOWVZVUVmVFUwTEp3?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-23T13:57:40.785Z"
-    },
-    {
-      "id": "rss_c4352147f8b8aa1e",
-      "timestamp": 1795429099000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "claim",
-      "intensity": 2,
-      "text_summary": "Houthi attack claims renew pressure on Saudi oil sector - The Arab Weekly",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOOFM2bFJtME1HUVJKNjlOZkQyNmxqaXcxM0hHUmo1S3NZLTdFV3dqZDlDcFBQWVRETVkyOTBncDV5UE5WRTVnMnNoSnJJQ2VndmFmZDZPOTJ6Z0YtdWlnYk44YmlCMzhHbFZ2aXIxa0V4UC1Jbzl3azRnTEh4d21IUDllWXI?oc=5\" target=\"_blank\">Houthi attack claims renew pressure on Saudi oil sector</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Arab Weekly</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOFM2bFJtME1HUVJKNjlOZkQyNmxqaXcxM0hHUmo1S3NZLTdFV3dqZDlDcFBQWVRETVkyOTBncDV5UE5WRTVnMnNoSnJJQ2VndmFmZDZPOTJ6Z0YtdWlnYk44YmlCMzhHbFZ2aXIxa0V4UC1Jbzl3azRnTEh4d21IUDllWXI?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-23T13:57:40.784Z"
-    },
-    {
-      "id": "rss_ed6d3a074c40d0d5",
-      "timestamp": 1795424820000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "warning",
-      "intensity": 2,
-      "text_summary": "US Embassy Sounds Alarm In Bahrain! Americans Warned Of Iran-Houthi Attack Threat - The Times of India",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxObkFvZkhqd1JFNEZzWVhJWmxOTGlUQjRTMVRJQXN4Xy1aMUZSNlBVUkhIajhocFY0Rmo4Z3RUMVBFZGpiaFYteWRqZnA3bXBFOUthTjRCWE9OUjVKMEZoWmN2dm9zeU5nRlBFY2F5R0N6akkyak50NVR3WGtIQUswY0xFcWJMZnZubzEtSmFIQlNsMXVTeklMdWNFb1VBem5HSXd1QWRLVFhfR29iRjlWVTgySHBLb3NSSWNhQURfeGdKeEhySFVtN3VISGthQ3J2ck1KUFdtV2N0QUFlZlR1enVoNWc0MVVCN1hPQmhoQS0tZlHSAfgBQVVfeXFMUFc4cFVKNDMwY2FSNUxialNncHlQcjFSUXFQc2ZGQndyMTFWUVpCQnZnWFpNRzJWemVZazVNc1k1d0xSQThNS3I2Z00tUXdBZG4wd3dwczhyOU",
-      "tags": [
-        "iran-proxy"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxObkFvZkhqd1JFNEZzWVhJWmxOTGlUQjRTMVRJQXN4Xy1aMUZSNlBVUkhIajhocFY0Rmo4Z3RUMVBFZGpiaFYteWRqZnA3bXBFOUthTjRCWE9OUjVKMEZoWmN2dm9zeU5nRlBFY2F5R0N6akkyak50NVR3WGtIQUswY0xFcWJMZnZubzEtSmFIQlNsMXVTeklMdWNFb1VBem5HSXd1QWRLVFhfR29iRjlWVTgySHBLb3NSSWNhQURfeGdKeEhySFVtN3VISGthQ3J2ck1KUFdtV2N0QUFlZlR1enVoNWc0MVVCN1hPQmhoQS0tZlHSAfgBQVVfeXFMUFc4cFVKNDMwY2FSNUxialNncHlQcjFSUXFQc2ZGQndyMTFWUVpCQnZnWFpNRzJWemVZazVNc1k1d0xSQThNS3I2Z00tUXdBZG4wd3dwczhyOUJ0UlRnQ1REd3ZPUW9mV3FKaVFCVTcwdGNRa2pHeEhsd1BjcDR3eHpNSVRfUm1UTnVBck5fbWI3QldLY2dmMGFDWENKdG41LVVqVWlXSDROOEtJYm5saF9sQXdkQnhVOF82bE5zeG05UXktMmZHSXpXdzN0MUtLOW1LSXJWN3dYU0ZWOE95dEFwRDFHcmtUcnJMYmZUTzJGZldVc2VMQWs?oc=5",
       "feed_id": "gn-redsea-houthi",
       "origin": "rss",
       "confidence": 0.3,
