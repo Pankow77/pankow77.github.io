@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-27T04:32:56.748Z",
+  "last_fetch": "2026-12-27T05:04:29.612Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -25,6 +25,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-27T04:32:55.621Z"
+    },
+    {
+      "id": "rss_fa6d10609b3769e1",
+      "timestamp": 1798342185000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "2 dead, 24 hurt in Houthi missile attack on Riyadh - GMA Network",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQSmFmd1lyR2I4azYyTllHVnNyUVFOZFEwb2Juclo0UV9fQnZ4NnZRRGQwLXY0TWVQYkJmbGRPYm54NVlQdzg0X2t5NHM1Y0YwLWkwYUxqc0w3LWRGMEN6bmRkN2Nqd0FOUVYwdjJCTUk4RGdZdFZ1Smo2YUpxakN5cHBOOFNZWmN0S01hVHN3ZTBGUy1vTk9fd3RKeDNkLW5zZUFjbUZ5bkk3ejhzTW1DVzYzc9IBuAFBVV95cUxNS01lNDlIV192SVZPUnlJSHpMNnJEMWVhaTdsNlZxdXNudlA1b1l1M21Kbkd2QWYtY0h5MWZfcDNsSVoySzlfRFUyNy1DdDR3LWhMWnM0ekV4bk9nNVVpWU4xbDRxVDN6U055SjRqSy1vbFdweGtsX25nR2ZwWVVWNlFLOU82OW5wX1J0Q0REU0JGVHg3dm4zbm",
+      "tags": [
+        "missile"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSmFmd1lyR2I4azYyTllHVnNyUVFOZFEwb2Juclo0UV9fQnZ4NnZRRGQwLXY0TWVQYkJmbGRPYm54NVlQdzg0X2t5NHM1Y0YwLWkwYUxqc0w3LWRGMEN6bmRkN2Nqd0FOUVYwdjJCTUk4RGdZdFZ1Smo2YUpxakN5cHBOOFNZWmN0S01hVHN3ZTBGUy1vTk9fd3RKeDNkLW5zZUFjbUZ5bkk3ejhzTW1DVzYzc9IBuAFBVV95cUxNS01lNDlIV192SVZPUnlJSHpMNnJEMWVhaTdsNlZxdXNudlA1b1l1M21Kbkd2QWYtY0h5MWZfcDNsSVoySzlfRFUyNy1DdDR3LWhMWnM0ekV4bk9nNVVpWU4xbDRxVDN6U055SjRqSy1vbFdweGtsX25nR2ZwWVVWNlFLOU82OW5wX1J0Q0REU0JGVHg3dm4zbm9YRXFjMXItX2hUTDQ4eFZSNklVeHJ1MFh2TTBSdWRk?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-27T05:04:28.267Z"
     },
     {
       "id": "rss_9d9734c9e3f4c5e2",
@@ -10990,30 +11013,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-22T17:57:03.756Z"
-    },
-    {
-      "id": "rss_23d3f535a91d8131",
-      "timestamp": 1795353436000,
-      "source": "Al Jazeera",
-      "actor": "houthi",
-      "action_type": "defensive",
-      "intensity": 3,
-      "text_summary": "Saudi Arabia intercepts drone, missile as Houthis report attack on Sanaa - Al Jazeera",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcndOTTl3bzZwNVZ4ZWstZXBZdnVkbUhPanQ5VlhUVEJaSTRVdnc1YzVUdEhEd2M0QXdFVGxzRFVLeThYd0FfaGEzMnQzbWIzemFuZzRqSGJCQ2M5LVBzV0dadVlwUXpXR1hfMTllR2NsWmNuRnk4RmRSVVlraElfS3NjNFlJa0FWTGNRRS1XQTFxM3JoTVRYZEluNkVJUXZSdk1TSmFfWUfSAa4BQVVfeXFMTmplOTVHYzVsandyeWw3aS1QcWJiLWt5NXNnWHhYazFVV1pMZmdWdFdIdWxYSTRXNDJkWlYxdXJpOW1scUJTVUxJOWlqbDVST3VZcmR4U2RSdXVpc3NZczU2RVlZc0Jrd3BFcVQ3djE0TldnZk9KWi1ybXlwM0Ryb2NvWmJCRFZOX19xd0JDT2xPQy1VSDZBQ283ZUF1Z3JRaTRJd0",
-      "tags": [
-        "missile",
-        "drone"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcndOTTl3bzZwNVZ4ZWstZXBZdnVkbUhPanQ5VlhUVEJaSTRVdnc1YzVUdEhEd2M0QXdFVGxzRFVLeThYd0FfaGEzMnQzbWIzemFuZzRqSGJCQ2M5LVBzV0dadVlwUXpXR1hfMTllR2NsWmNuRnk4RmRSVVlraElfS3NjNFlJa0FWTGNRRS1XQTFxM3JoTVRYZEluNkVJUXZSdk1TSmFfWUfSAa4BQVVfeXFMTmplOTVHYzVsandyeWw3aS1QcWJiLWt5NXNnWHhYazFVV1pMZmdWdFdIdWxYSTRXNDJkWlYxdXJpOW1scUJTVUxJOWlqbDVST3VZcmR4U2RSdXVpc3NZczU2RVlZc0Jrd3BFcVQ3djE0TldnZk9KWi1ybXlwM0Ryb2NvWmJCRFZOX19xd0JDT2xPQy1VSDZBQ283ZUF1Z3JRaTRJd0VoYzF1SXVDdktn?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.48,
-      "source_weight": 0.8,
-      "fetched_at": "2026-11-22T17:57:03.757Z"
     }
   ]
 }
