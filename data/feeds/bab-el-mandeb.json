@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-27T07:04:19.643Z",
+  "last_fetch": "2026-12-27T07:32:51.675Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_594f4000cde1b965",
+      "timestamp": 1798356140000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Türkiye strongly condemns Houthi attack on Saudi Arabia that killed 2, injured 24 - Türkiye Today",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQlRja1pESnZlV1Y4RDR1SmszVENjWTNCX1NBWmJkdGZOM1NsS2hGdWQ1cjVicVl3Y1VBZXY1UUVBbXhqVWdyUmxxeGctMVU3N1NzZlcxbkt1ZlZ1X19zWmhIYldscFpVVGd1RmFsWHJLb2pudDRsRnZjNDhyZDZ6UU9RUTJhUmF4QWYyYkhOVE9SU2llUnNQTlR4bl83YkNjcUg0OTNYMWdOYlVMX1VuVFdYcFZSRUVzYUFNZzF0d0pZdw?oc=5\" target=\"_blank\">Türkiye strongly condemns Houthi attack on Saudi Arabia that killed 2, injured 24</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Türkiye Today</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQlRja1pESnZlV1Y4RDR1SmszVENjWTNCX1NBWmJkdGZOM1NsS2hGdWQ1cjVicVl3Y1VBZXY1UUVBbXhqVWdyUmxxeGctMVU3N1NzZlcxbkt1ZlZ1X19zWmhIYldscFpVVGd1RmFsWHJLb2pudDRsRnZjNDhyZDZ6UU9RUTJhUmF4QWYyYkhOVE9SU2llUnNQTlR4bl83YkNjcUg0OTNYMWdOYlVMX1VuVFdYcFZSRUVzYUFNZzF0d0pZdw?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-27T07:32:50.521Z"
+    },
     {
       "id": "rss_112c378e600587a0",
       "timestamp": 1798352646000,
@@ -10994,29 +11015,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-23T13:57:40.785Z"
-    },
-    {
-      "id": "rss_839a6172d753a883",
-      "timestamp": 1795420800000,
-      "source": "OSINT",
-      "actor": "other",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Cargo ship under attack southwest of Yemen’s Al Hudaydah - Shipping Telegraph",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQTVVBWm85T1BvdUlSSUxUTWc1WGZtYUR6VU1PRkJCZmFOZkRpYnVsVFZzZXVqOF96RE12X01RVTE3Snh5Vlh2bGlTY2lObUo2cnZpYnhqeUlzRGVYRnFRV1hTZnExc21IaXVFR0EyZFBNeGw2dVVvNDlZTUI1aXVfMkNWdk9YbGhEUm5FWGM4eURVRkRzVlI0ODVLMHk4Q2c?oc=5\" target=\"_blank\">Cargo ship under attack southwest of Yemen’s Al Hudaydah</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Shipping Telegraph</font>",
-      "tags": [
-        "shipping"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTVVBWm85T1BvdUlSSUxUTWc1WGZtYUR6VU1PRkJCZmFOZkRpYnVsVFZzZXVqOF96RE12X01RVTE3Snh5Vlh2bGlTY2lObUo2cnZpYnhqeUlzRGVYRnFRV1hTZnExc21IaXVFR0EyZFBNeGw2dVVvNDlZTUI1aXVfMkNWdk9YbGhEUm5FWGM4eURVRkRzVlI0ODVLMHk4Q2c?oc=5",
-      "feed_id": "gn-shipping-redsea",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-25T23:42:44.495Z"
     }
   ]
 }
