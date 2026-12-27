@@ -1,8 +1,31 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-27T00:13:22.942Z",
+  "last_fetch": "2026-12-27T00:45:34.286Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_9d9734c9e3f4c5e2",
+      "timestamp": 1798328271000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Arab Parliament Condemns Houthi Missile Attack on Riyadh as Crime Against Humanity - وكالة خبر للأنباء",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpWHZyNjVtQTJodDNyVVJRXzR1dlZtV2txa0xvdG1LcnM3YkM1eTF1Wm1ZaE02ZFVMNk13Tng4RkhVZjJpUFllczdEQ2tmNWJyMkNkbHZCTQ?oc=5\" target=\"_blank\">Arab Parliament Condemns Houthi Missile Attack on Riyadh as Crime Against Humanity</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">وكالة خبر للأنباء</font>",
+      "tags": [
+        "missile"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpWHZyNjVtQTJodDNyVVJRXzR1dlZtV2txa0xvdG1LcnM3YkM1eTF1Wm1ZaE02ZFVMNk13Tng4RkhVZjJpUFllczdEQ2tmNWJyMkNkbHZCTQ?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-27T00:45:32.979Z"
+    },
     {
       "id": "rss_34f579df09baed03",
       "timestamp": 1798327920000,
@@ -10991,30 +11014,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-21T21:59:27.412Z"
-    },
-    {
-      "id": "rss_18d9c74a26e3097c",
-      "timestamp": 1795271159000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "defensive",
-      "intensity": 2,
-      "text_summary": "Saudi Arabia Announces Interception of 3 Houthi Ballistic Missiles , Drone - Yemen Online",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DaUliZHVIMTlvU21hVmV0OUxMel9uZXVVMElwWElVdV9wRTBsWDU3NVFNbXBhel9vWTlQallLcjZWbjU2VTF4SzBiQnMtY0xGTWc?oc=5\" target=\"_blank\">Saudi Arabia Announces Interception of 3 Houthi Ballistic Missiles , Drone</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yemen Online</font>",
-      "tags": [
-        "missile",
-        "drone"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DaUliZHVIMTlvU21hVmV0OUxMel9uZXVVMElwWElVdV9wRTBsWDU3NVFNbXBhel9vWTlQallLcjZWbjU2VTF4SzBiQnMtY0xGTWc?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-21T16:53:12.716Z"
     }
   ]
 }
