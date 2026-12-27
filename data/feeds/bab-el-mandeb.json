@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-27T02:06:33.602Z",
+  "last_fetch": "2026-12-27T02:33:13.547Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -113,6 +113,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-26T23:03:50.634Z"
+    },
+    {
+      "id": "rss_30022d6a864daadf",
+      "timestamp": 1798320480000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Two killed, 24 injured in Riyadh after Houthi missile attack, says Saudi's DCD - www.indiagazette.com",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNaEVlY0RZaURacFpCMjNfS3RKQlFhTHRsU3Vzc2s3cEtRUkNObHlDRVZDakJuM0tfS1p1cWJ1VENLd1dWTXVBZWNvZmJydDdGSk9VOF8yRjN1OEEzWTB6eU1UOHRNSmY1RE82ODA0TlR3cTJyVUc0LWw1OUUyaFRsb1VpYXFRcnYwZ3pHQmdaSnlZZklVRlFEaDZBNEZfXzd5MHJYSlA5dUliQTVzeXZhYnk4Sk1ITHlBOXc?oc=5\" target=\"_blank\">Two killed, 24 injured in Riyadh after Houthi missile attack, says Saudi's DCD</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.indiagazette.com</font>",
+      "tags": [
+        "missile"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaEVlY0RZaURacFpCMjNfS3RKQlFhTHRsU3Vzc2s3cEtRUkNObHlDRVZDakJuM0tfS1p1cWJ1VENLd1dWTXVBZWNvZmJydDdGSk9VOF8yRjN1OEEzWTB6eU1UOHRNSmY1RE82ODA0TlR3cTJyVUc0LWw1OUUyaFRsb1VpYXFRcnYwZ3pHQmdaSnlZZklVRlFEaDZBNEZfXzd5MHJYSlA5dUliQTVzeXZhYnk4Sk1ITHlBOXc?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-27T02:33:12.422Z"
     },
     {
       "id": "rss_0aacc0056cd1f6a9",
@@ -10989,30 +11012,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-22T10:02:20.178Z"
-    },
-    {
-      "id": "rss_7431dd77b67af799",
-      "timestamp": 1795312436000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "defensive",
-      "intensity": 2,
-      "text_summary": "Saudi Arabia Intercepts Houthi Missile Near Mecca, Bahrain Blames Iran for Fire - https://houseofsaud.com/",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE9QX0RKa1p6MFlyMnNucjgwclpGby1Dam1FRnp6VmxnanE5LTJqUjVLOG9tUDdDRTUwMVUzNmQzckNXYnhoZW5EWHJZVzhjdFY1Tmctcktuak5TejlQZlJQRnZySlJ6M0dISmJNRmU2OFc1d01hWGh0LQ?oc=5\" target=\"_blank\">Saudi Arabia Intercepts Houthi Missile Near Mecca, Bahrain Blames Iran for Fire</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://houseofsaud.com/</font>",
-      "tags": [
-        "iran-proxy",
-        "missile"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QX0RKa1p6MFlyMnNucjgwclpGby1Dam1FRnp6VmxnanE5LTJqUjVLOG9tUDdDRTUwMVUzNmQzckNXYnhoZW5EWHJZVzhjdFY1Tmctcktuak5TejlQZlJQRnZySlJ6M0dISmJNRmU2OFc1d01hWGh0LQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-22T10:02:20.177Z"
     }
   ]
 }
