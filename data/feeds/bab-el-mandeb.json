@@ -1,8 +1,31 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-27T12:06:32.987Z",
+  "last_fetch": "2026-12-27T12:33:57.811Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_3dabc06daf0b55ef",
+      "timestamp": 1798374702000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "defensive",
+      "intensity": 2,
+      "text_summary": "Two women killed by falling debris from intercepted Houthi missile in Riyadh: Civil Defense - アラブニュース",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVWp6eGdmbW5pQzhCdHZiVzctMjFuVmxZa181T29sNUFBNkZJTUp0by1XX0piRUM2MWpFYkltQkpFXzVvMTNZM1JYdjg1dGQzUFVNaXBfdTVpSlNBTWwxeWNEelFlYXlRRzF4dmo1RUhVOWdFeU5OZWxFLWp3eHBUR0N3Ym1sWDkzN2lQOXA5bXZXaEZsMnRxQWx0MUVGUFljZk8zZFFEVldoTVF6bWNtZm0wZnFWbW5TOENreHEwVElkR1Fjb2l0S1F3bldRaTd4YkIw?oc=5\" target=\"_blank\">Two women killed by falling debris from intercepted Houthi missile in Riyadh: Civil Defense</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">アラブニュース</font>",
+      "tags": [
+        "missile"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVWp6eGdmbW5pQzhCdHZiVzctMjFuVmxZa181T29sNUFBNkZJTUp0by1XX0piRUM2MWpFYkltQkpFXzVvMTNZM1JYdjg1dGQzUFVNaXBfdTVpSlNBTWwxeWNEelFlYXlRRzF4dmo1RUhVOWdFeU5OZWxFLWp3eHBUR0N3Ym1sWDkzN2lQOXA5bXZXaEZsMnRxQWx0MUVGUFljZk8zZFFEVldoTVF6bWNtZm0wZnFWbW5TOENreHEwVElkR1Fjb2l0S1F3bldRaTd4YkIw?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-27T12:33:56.352Z"
+    },
     {
       "id": "rss_4cb6a38eabceb617",
       "timestamp": 1798365996000,
@@ -10998,27 +11021,6 @@
       "origin": "rss",
       "confidence": 0.3,
       "source_weight": 0.5,
-      "fetched_at": "2026-11-24T21:55:18.188Z"
-    },
-    {
-      "id": "rss_c5219f7d00ff7fa5",
-      "timestamp": 1795506400000,
-      "source": "Al Jazeera",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Why has Yemen’s offensive against the Houthis in al-Bayda stalled? - Al Jazeera",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeURfcERjUWN0RjRNdkRIQU5QalhKc1ZJMWJWLTZrdTU1aGdDZnJaMURIWWdFTnZXN2VSSnloTmJqYWlUSVMtQUlyc2F2aGxlZE0tVkNtTzJXQTBNYThGZUgxR2xTWFA1d05BemUwTWVtYmgyeE9JYmVFb2JuUVJNRXdKTFpKWTNMQnh6bzBVR1BNRkdENGVxWWpYLU5KMjhXMWsxVmQ3QzRMQdIBrwFBVV95cUxPc2staWRHaFV3ZXNpZzgxQ1hPaURSZFlhaXFoWWpQOWIwdHpCQ2VYMDZNV0JtZF9PN1VpUkZ0QWNzaHQ5NEJ5ekFXQ0NCR0FPUC1HUU1TVHplZ0tMTjFBcmZGUXRrc0c1VlNXSTFNRVFYcnBuNTl3b3VyTnljSEE0MjFtUGZtNVZ4NXA0YWljNlBGTU1SRzVPNEZ5SFd6WElUS2",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeURfcERjUWN0RjRNdkRIQU5QalhKc1ZJMWJWLTZrdTU1aGdDZnJaMURIWWdFTnZXN2VSSnloTmJqYWlUSVMtQUlyc2F2aGxlZE0tVkNtTzJXQTBNYThGZUgxR2xTWFA1d05BemUwTWVtYmgyeE9JYmVFb2JuUVJNRXdKTFpKWTNMQnh6bzBVR1BNRkdENGVxWWpYLU5KMjhXMWsxVmQ3QzRMQdIBrwFBVV95cUxPc2staWRHaFV3ZXNpZzgxQ1hPaURSZFlhaXFoWWpQOWIwdHpCQ2VYMDZNV0JtZF9PN1VpUkZ0QWNzaHQ5NEJ5ekFXQ0NCR0FPUC1HUU1TVHplZ0tMTjFBcmZGUXRrc0c1VlNXSTFNRVFYcnBuNTl3b3VyTnljSEE0MjFtUGZtNVZ4NXA0YWljNlBGTU1SRzVPNEZ5SFd6WElUS2tYSDVjem1jWW1EMUNz?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.48,
-      "source_weight": 0.8,
       "fetched_at": "2026-11-24T21:55:18.188Z"
     }
   ]
