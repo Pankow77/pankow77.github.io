@@ -1,8 +1,31 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-27T06:37:57.962Z",
+  "last_fetch": "2026-12-27T07:04:19.643Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_112c378e600587a0",
+      "timestamp": 1798352646000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 3,
+      "text_summary": "Yemen: Seven Civilians Killed, 60 Injured in Houthi Drone Attack on Displacement Shelter in Taiz - Yemen Online",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4cWNqZEhxdHB1dk9WUUw0TmZ2d0lxSjdEVWJGT3NnRURScWFfV2JxTXVSQ3l4Wm9kcVVyN0ZKLXctLXVEOVk1MGltalE5ZU9hUVRWR242U2pRdw?oc=5\" target=\"_blank\">Yemen: Seven Civilians Killed, 60 Injured in Houthi Drone Attack on Displacement Shelter in Taiz</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yemen Online</font>",
+      "tags": [
+        "drone"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4cWNqZEhxdHB1dk9WUUw0TmZ2d0lxSjdEVWJGT3NnRURScWFfV2JxTXVSQ3l4Wm9kcVVyN0ZKLXctLXVEOVk1MGltalE5ZU9hUVRWR242U2pRdw?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-27T07:04:18.356Z"
+    },
     {
       "id": "rss_2b60aa84a70ffb8e",
       "timestamp": 1798348166000,
@@ -10994,27 +11017,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-25T23:42:44.495Z"
-    },
-    {
-      "id": "rss_fa3344a807d6d6b7",
-      "timestamp": 1795417440000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Aden or Saudi Arabia: Which is the Houthis’ target - Ynetnews",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE5OUHhuTTZBXzBQZm1Ydkc2ejh3UGh0QTNlMVcybi1Yd2hUaFZ6RjJTT0NfMHB6N0RTSTFjZXVzNWc3Y0hOMHhPT1gxVTFFSnloWllRclk1VUI?oc=5\" target=\"_blank\">Aden or Saudi Arabia: Which is the Houthis’ target</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Ynetnews</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5OUHhuTTZBXzBQZm1Ydkc2ejh3UGh0QTNlMVcybi1Yd2hUaFZ6RjJTT0NfMHB6N0RTSTFjZXVzNWc3Y0hOMHhPT1gxVTFFSnloWllRclk1VUI?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-23T13:57:40.785Z"
     }
   ]
 }
