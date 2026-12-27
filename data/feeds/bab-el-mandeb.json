@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-27T01:34:09.919Z",
+  "last_fetch": "2026-12-27T02:06:33.602Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -25,6 +25,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-27T00:45:32.979Z"
+    },
+    {
+      "id": "rss_b2a1d90ec278c369",
+      "timestamp": 1798328041000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Qatar, UAE, Kuwait, Jordan and Bahrain condemn Iran-backed Houthi attack on Saudi Arabia - Iran International",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE04OVl6N3J6MWYyWWg2RFBqcS1wQ0ZTQ1Z0UnVhektFb1p1cmFqeVhRaU9tMUNLUVhWbm56REp1OVByYUhTVTRodGFwbUhldDIzVWc?oc=5\" target=\"_blank\">Qatar, UAE, Kuwait, Jordan and Bahrain condemn Iran-backed Houthi attack on Saudi Arabia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Iran International</font>",
+      "tags": [
+        "iran-proxy"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04OVl6N3J6MWYyWWg2RFBqcS1wQ0ZTQ1Z0UnVhektFb1p1cmFqeVhRaU9tMUNLUVhWbm56REp1OVByYUhTVTRodGFwbUhldDIzVWc?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-27T02:06:32.234Z"
     },
     {
       "id": "rss_34f579df09baed03",
@@ -10990,30 +11013,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-22T10:02:20.177Z"
-    },
-    {
-      "id": "rss_840e7b376a995feb",
-      "timestamp": 1795281641000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Saudi-Led Coalition Destroys Three Houthi Ballistic Missiles Toward Riyadh: how 14 outlets framed it - NewsCord",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbTNSSk1kOHVEOXJ1LTRITUl2WlZoOWdiWGswVjlvNUZHcHpVUkp2THBNcEZnc0J1ZmhEV2lULTNCN2pqR1dSTHNrSDJlcjhfNTRZNHVqWU9kdHlja2x3REJMdnliZ0RQZTVHN2NUNWEtX2k2SGlFaWYweFNpOGdneFJjQ1NrUHBlYjIzOXgyM0ZWYUdjZjZpRHAwMGJCMVRZc2hVZ0tZYzdiZVJ0TnFfaEZwWkd0ZV95dmRLTDdDMWNmU2ZGZnp2NWxXOTl5cGlJNW43aFkyR1hYSzVZemRrdnJB?oc=5\" target=\"_blank\">Saudi-Led Coalition Destroys Three Houthi Ballistic Missiles Toward Riyadh: how 14 outlets framed it</a>&nbsp;&nbsp;<font c",
-      "tags": [
-        "missile",
-        "coalition"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbTNSSk1kOHVEOXJ1LTRITUl2WlZoOWdiWGswVjlvNUZHcHpVUkp2THBNcEZnc0J1ZmhEV2lULTNCN2pqR1dSTHNrSDJlcjhfNTRZNHVqWU9kdHlja2x3REJMdnliZ0RQZTVHN2NUNWEtX2k2SGlFaWYweFNpOGdneFJjQ1NrUHBlYjIzOXgyM0ZWYUdjZjZpRHAwMGJCMVRZc2hVZ0tZYzdiZVJ0TnFfaEZwWkd0ZV95dmRLTDdDMWNmU2ZGZnp2NWxXOTl5cGlJNW43aFkyR1hYSzVZemRrdnJB?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-21T21:59:27.412Z"
     }
   ]
 }
