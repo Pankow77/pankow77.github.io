@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-27T22:32:45.125Z",
+  "last_fetch": "2026-12-27T23:04:06.503Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -23,6 +23,27 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-27T22:04:05.849Z"
+    },
+    {
+      "id": "rss_182b3268c1aed5c4",
+      "timestamp": 1798405920000,
+      "source": "OSINT",
+      "actor": "other",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Israel kills Hezbollah commander as Middle East tensions flare - AFR",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ0M0WHppU2s5TFRWOENIb3J4UFgxUkZlRWJmaGE0d2FFZS1MRGpIV19wTzdRaDhfdGh2Y0dEa3pscDBTeEt0SjJfVHFIZXJpU3BuaXBYOU9Pb2RlREFNeGd0Q25HazNDR05tN3JyVzJXS3NkRV9QOEVrZW14dzJDNkpkZURiQno4VzVvMmVwMGg4MlBWYWZ2a2JWa0NzaVZBRWRXc182X1R3dFpzVW1VVEVHYnNFYk0?oc=5\" target=\"_blank\">Israel kills Hezbollah commander as Middle East tensions flare</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AFR</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ0M0WHppU2s5TFRWOENIb3J4UFgxUkZlRWJmaGE0d2FFZS1MRGpIV19wTzdRaDhfdGh2Y0dEa3pscDBTeEt0SjJfVHFIZXJpU3BuaXBYOU9Pb2RlREFNeGd0Q25HazNDR05tN3JyVzJXS3NkRV9QOEVrZW14dzJDNkpkZURiQno4VzVvMmVwMGg4MlBWYWZ2a2JWa0NzaVZBRWRXc182X1R3dFpzVW1VVEVHYnNFYk0?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-27T23:04:05.349Z"
     },
     {
       "id": "rss_c2c8500998804687",
@@ -11008,29 +11029,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-24T21:55:18.187Z"
-    },
-    {
-      "id": "rss_68f700222eb4bfd2",
-      "timestamp": 1795539910000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Houthi Attack on Riyadh Tower Injures 11 People, Saudis Say - Insurance Journal",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFBzc1hsRkpCU1dxcEpMcHVoaExWT1pMMkcwazFQRUFSTGZCTEF2TkEzSnpDZWM4ckhRN2trRFFXWlJnbjI0VVpjZWFPQnItVnBEV3BZRXlLWlRpZVRZM2ZMNzFseFZLWnVySnRhb3JQMWFibmNUMjluMEFodmlWdw?oc=5\" target=\"_blank\">Houthi Attack on Riyadh Tower Injures 11 People, Saudis Say</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Insurance Journal</font>",
-      "tags": [
-        "insurance"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzc1hsRkpCU1dxcEpMcHVoaExWT1pMMkcwazFQRUFSTGZCTEF2TkEzSnpDZWM4ckhRN2trRFFXWlJnbjI0VVpjZWFPQnItVnBEV3BZRXlLWlRpZVRZM2ZMNzFseFZLWnVySnRhb3JQMWFibmNUMjluMEFodmlWdw?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-24T21:55:18.186Z"
     }
   ]
 }
