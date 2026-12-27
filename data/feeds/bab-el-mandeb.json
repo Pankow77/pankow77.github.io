@@ -1,8 +1,31 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-27T17:03:51.685Z",
+  "last_fetch": "2026-12-27T17:32:33.838Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_c2c8500998804687",
+      "timestamp": 1798391805000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "One of Jeddah’s Power Transformers Came Under Houthi Attack: Coalition - Fana News -",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxON1lTaGJ0Z3JKdTdhQ0Z2OWt6ODJWVlh3MGRnSEZmNlVtQldsRjBQOEp2M1dhc3NpN2VaRUkyZWpDbldtR25nME1zOVljZTh6VGNtanZiMnR6UHFHdEVaZ0R5cmxTNVpIWVRTX3BUeVVBQTRMc05ZN2oxbEMtRGh2Tl9nMXBwRktQUFJQTkdBdkhMdVpxcFg4bl8xOHFRV2NZUzFVc09EVmdJZw?oc=5\" target=\"_blank\">One of Jeddah’s Power Transformers Came Under Houthi Attack: Coalition</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fana News -</font>",
+      "tags": [
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON1lTaGJ0Z3JKdTdhQ0Z2OWt6ODJWVlh3MGRnSEZmNlVtQldsRjBQOEp2M1dhc3NpN2VaRUkyZWpDbldtR25nME1zOVljZTh6VGNtanZiMnR6UHFHdEVaZ0R5cmxTNVpIWVRTX3BUeVVBQTRMc05ZN2oxbEMtRGh2Tl9nMXBwRktQUFJQTkdBdkhMdVpxcFg4bl8xOHFRV2NZUzFVc09EVmdJZw?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-27T17:32:32.394Z"
+    },
     {
       "id": "rss_12e0fe3c14affacc",
       "timestamp": 1798389056000,
@@ -935,6 +958,29 @@
       "fetched_at": "2026-12-26T14:03:55.881Z"
     },
     {
+      "id": "rss_2d7660f8dac3e95a",
+      "timestamp": 1798284891000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "warning",
+      "intensity": 4,
+      "text_summary": "Ship hit at Yemen fuel port as Houthis threaten Saudi ports - Antigua News",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNMG93QnRwRVBKZlJrNDBYV3VTQXpIR2R4SUVrM1JfX3VkMFh2LWI3U3ViSzJwSms1UVpfLVpuMTNEN2VOdmVNTFFBVlFtaTdKaTRndHhJX2dSS1RUZHNZNkRRRGlNX3Zta2JrelNxUm5xOFhjbWFtMUhNR1ZTRDVHUXJtc0NrdEtRRGc?oc=5\" target=\"_blank\">Ship hit at Yemen fuel port as Houthis threaten Saudi ports</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Antigua News</font>",
+      "tags": [
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMG93QnRwRVBKZlJrNDBYV3VTQXpIR2R4SUVrM1JfX3VkMFh2LWI3U3ViSzJwSms1UVpfLVpuMTNEN2VOdmVNTFFBVlFtaTdKaTRndHhJX2dSS1RUZHNZNkRRRGlNX3Zta2JrelNxUm5xOFhjbWFtMUhNR1ZTRDVHUXJtc0NrdEtRRGc?oc=5",
+      "feed_id": "gn-shipping-redsea",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-27T17:32:33.833Z"
+    },
+    {
       "id": "rss_7e195daf9c2513df",
       "timestamp": 1798269960000,
       "source": "OSINT",
@@ -979,6 +1025,30 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-26T03:05:24.123Z"
+    },
+    {
+      "id": "rss_af96bd866849533b",
+      "timestamp": 1798240348000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Air strike on fuel vessel at Yemen's Ras Isa port kills two, says Houthi TV; Saudi-led coalition denies targeting civilians - Goa Chronicle",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxQT2hUM193Z183LXNodmpvUWxpVlp6VzNrZmx6YkppWm1lTTk3Z3Ixb0doVk9DX0ZHMjdCbEt4ZVF3eHRJLXFPOHlhU1dSZWdIOU9pZDNDUzBfbU9hdjVLeVQtVFlVWDY3aE9Hd2M2RkNraW1mc05XbkdHZmdhcTU1UU4yXzdKR3VGb2lKaHZxTlh1a29BLU9yTE5zWmNDUlVmcEdHcWt4dmFVQ2cxa3Q3eHM4NHdDQUdlTk45akpKdW9GOFM3c3djVFR1cDRLdHVCWUo1NjhpeE1HMnNvWUJF?oc=5\" target=\"_blank\">Air strike on fuel vessel at Yemen's Ras Isa port kills two, says Houthi TV; Saudi-led coalition denies targeting civilians</a>",
+      "tags": [
+        "shipping",
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQT2hUM193Z183LXNodmpvUWxpVlp6VzNrZmx6YkppWm1lTTk3Z3Ixb0doVk9DX0ZHMjdCbEt4ZVF3eHRJLXFPOHlhU1dSZWdIOU9pZDNDUzBfbU9hdjVLeVQtVFlVWDY3aE9Hd2M2RkNraW1mc05XbkdHZmdhcTU1UU4yXzdKR3VGb2lKaHZxTlh1a29BLU9yTE5zWmNDUlVmcEdHcWt4dmFVQ2cxa3Q3eHM4NHdDQUdlTk45akpKdW9GOFM3c3djVFR1cDRLdHVCWUo1NjhpeE1HMnNvWUJF?oc=5",
+      "feed_id": "gn-shipping-redsea",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-27T17:32:33.833Z"
     },
     {
       "id": "rss_0dfa72c1ddeb7b2d",
@@ -10959,69 +11029,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-24T21:55:18.188Z"
-    },
-    {
-      "id": "rss_2929fb13ce0f451e",
-      "timestamp": 1795535696000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "warning",
-      "intensity": 3,
-      "text_summary": "The Treacherous Houthi Attack on the Financial Centre in Riyadh Is a Terrorist Act and a Heinous Crime Threatening the Security of the Entire Region - الأمانة العامة لمجلس التعاون لدول الخليج العربية",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE53NGpWM3NfNV94TVZ2NjNObTBSU3NuUWd4RURpZmdVanhhREJCNkRYS3IyZTd0Qjd5S0ZxYnE5ZTVpWXVDRWpabTlHbjZQcl80S3ZTS0owX2FxX1BqdzFGXzhTY1RBRmZZTWVIV1h3Mi1EaUE5TE9CdQ?oc=5\" target=\"_blank\">The Treacherous Houthi Attack on the Financial Centre in Riyadh Is a Terrorist Act and a Heinous Crime Threatening the Security of the Entire Region</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">الأمانة العامة لمجلس التعاون لدول الخليج العربية</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE53NGpWM3NfNV94TVZ2NjNObTBSU3NuUWd4RURpZmdVanhhREJCNkRYS3IyZTd0Qjd5S0ZxYnE5ZTVpWXVDRWpabTlHbjZQcl80S3ZTS0owX2FxX1BqdzFGXzhTY1RBRmZZTWVIV1h3Mi1EaUE5TE9CdQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-24T21:55:18.187Z"
-    },
-    {
-      "id": "rss_c286ea247945908c",
-      "timestamp": 1795534963000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Shafaq News..Houthi attack at Riyadh tower injures11 - شفق نيوز",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFBDdERYVzhXdi1tYVJ3cUNOQy10NzFSVG5udkJXd3lvUnNzTzVLVVBjeEM2VVBDaGdHV1dCVUtPdDhIQy1iR2tBLW5fVkpVLU5wNkZ2a3I0RThoNGR6MkNjeTd1Qmg4Q2dSQkpMTk0wcG1nZE1GVVF0ekpEdWNhZw?oc=5\" target=\"_blank\">Shafaq News..Houthi attack at Riyadh tower injures11</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">شفق نيوز</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBDdERYVzhXdi1tYVJ3cUNOQy10NzFSVG5udkJXd3lvUnNzTzVLVVBjeEM2VVBDaGdHV1dCVUtPdDhIQy1iR2tBLW5fVkpVLU5wNkZ2a3I0RThoNGR6MkNjeTd1Qmg4Q2dSQkpMTk0wcG1nZE1GVVF0ekpEdWNhZw?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-24T21:55:18.187Z"
-    },
-    {
-      "id": "rss_f5780830cc6ac9a0",
-      "timestamp": 1795534560000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Yemen’s Houthis Take Second Swipe at Tallest Tower in Saudi Capital - WSJ",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQdjZVLVU3RnVMWXdvYUpUUkdTcVVCTjVvdkR1NG12eUNYalM5bTJVbVFndmFEZ2d1UGhUeEROM2lMcTRuMHBQQmh6amtpaWJIc0k1aHdBMEZvRUNEUndCYWJZZnIxS0x0OFNuRmgxMl90VEZKVVVwZVB2d0swTmpyQjdaejluSXRVeGNrVEMzU21zMkhIT21uSWNvM0cza1RYdkFDeW9OdVNIdGhtcW1PRTJmUQ?oc=5\" target=\"_blank\">Yemen’s Houthis Take Second Swipe at Tallest Tower in Saudi Capital</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdjZVLVU3RnVMWXdvYUpUUkdTcVVCTjVvdkR1NG12eUNYalM5bTJVbVFndmFEZ2d1UGhUeEROM2lMcTRuMHBQQmh6amtpaWJIc0k1aHdBMEZvRUNEUndCYWJZZnIxS0x0OFNuRmgxMl90VEZKVVVwZVB2d0swTmpyQjdaejluSXRVeGNrVEMzU21zMkhIT21uSWNvM0cza1RYdkFDeW9OdVNIdGhtcW1PRTJmUQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-24T21:55:18.187Z"
     }
   ]
 }
