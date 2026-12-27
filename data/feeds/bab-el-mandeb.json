@@ -1,8 +1,31 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-27T04:05:39.457Z",
+  "last_fetch": "2026-12-27T04:32:56.748Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_8092262a29d96823",
+      "timestamp": 1798344886000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "defensive",
+      "intensity": 2,
+      "text_summary": "Two women killed by falling debris from intercepted Houthi missile in Riyadh: Civil Defense - Howl.link",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTFA5RF9YRUdVdGpJajRSZl9NOXg4VVprR20tVXl3bTR0UVJJYXVXS253TmVtYzVTRUV2MmE0?oc=5\" target=\"_blank\">Two women killed by falling debris from intercepted Houthi missile in Riyadh: Civil Defense</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Howl.link</font>",
+      "tags": [
+        "missile"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA5RF9YRUdVdGpJajRSZl9NOXg4VVprR20tVXl3bTR0UVJJYXVXS253TmVtYzVTRUV2MmE0?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-27T04:32:55.621Z"
+    },
     {
       "id": "rss_9d9734c9e3f4c5e2",
       "timestamp": 1798328271000,
@@ -10991,27 +11014,6 @@
       "confidence": 0.48,
       "source_weight": 0.8,
       "fetched_at": "2026-11-22T17:57:03.757Z"
-    },
-    {
-      "id": "rss_6cb38978b28a4ed5",
-      "timestamp": 1795327108000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "pakistan-strongly-condemns-houthi-attack-on-king-abdullah-financial-district-in-riyadh-saudi-foreign-ministry-vows-response Archives - TV ONE USA",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWERPVFBmekRuWVJJcU9vY1huUDNCNVB1b1pyMGpRU3Q4c3ZsNmJ6b3FfbTZucjBOSXBPdDJwTHlMZEJYVENINUdHU2tYV3hvOGVTV1lkV2l6bVF4Tmlia2QxVGNjX2VyOTkwN0EzRkU4c0FWYi1ld1pzOE1KTzBNdE5OV0tZWWNKdVlIVk1uY1FuaWZzNDEtWHU0cDRCLXYxNjF3dHVPQmlzRG1NOXhiUlNGbnAxVm0yNll6eHlDUFlMV1FMMzcwRFNCaElseEJRcEFkVmM4R3ZGUjAwMFlHa2l6NA?oc=5\" target=\"_blank\">pakistan-strongly-condemns-houthi-attack-on-king-abdullah-financial-district-in-riyadh-saudi-foreign-ministry-vows-respon",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWERPVFBmekRuWVJJcU9vY1huUDNCNVB1b1pyMGpRU3Q4c3ZsNmJ6b3FfbTZucjBOSXBPdDJwTHlMZEJYVENINUdHU2tYV3hvOGVTV1lkV2l6bVF4Tmlia2QxVGNjX2VyOTkwN0EzRkU4c0FWYi1ld1pzOE1KTzBNdE5OV0tZWWNKdVlIVk1uY1FuaWZzNDEtWHU0cDRCLXYxNjF3dHVPQmlzRG1NOXhiUlNGbnAxVm0yNll6eHlDUFlMV1FMMzcwRFNCaElseEJRcEFkVmM4R3ZGUjAwMFlHa2l6NA?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-22T10:02:20.178Z"
     }
   ]
 }
