@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-27T08:05:47.355Z",
+  "last_fetch": "2026-12-27T08:32:26.886Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_7e885a564bef1172",
+      "timestamp": 1798360088000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Arab League Condemns Houthi Attack on Riyadh - Sada Elbalad English",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE5Xbzc1dkNHYzU2Vk5CYlVndXFYYnJxdlZMM3ZIZmdMenpQR2d5eHpKTm5iVlFka0ZSd1dGcF9YUWd6SWFacHp6VWJSZS1vYTh6MHlCbzVOelB0eDVYWndrU25saGxMTEh4NnZzVk5B?oc=5\" target=\"_blank\">Arab League Condemns Houthi Attack on Riyadh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sada Elbalad English</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Xbzc1dkNHYzU2Vk5CYlVndXFYYnJxdlZMM3ZIZmdMenpQR2d5eHpKTm5iVlFka0ZSd1dGcF9YUWd6SWFacHp6VWJSZS1vYTh6MHlCbzVOelB0eDVYWndrU25saGxMTEh4NnZzVk5B?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-27T08:32:25.663Z"
+    },
     {
       "id": "rss_594f4000cde1b965",
       "timestamp": 1798356140000,
@@ -10994,29 +11015,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-24T01:30:13.047Z"
-    },
-    {
-      "id": "rss_a183c0665d0e60ec",
-      "timestamp": 1795438651000,
-      "source": "OSINT",
-      "actor": "iran",
-      "action_type": "claim",
-      "intensity": 2,
-      "text_summary": "Middle East latest: New attacks have failed, claims Trump, as Iran imposes power cuts - The National",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQZDlXbXpiU2cwRGZTckR6TUc1RXMyUlBoS1hGd0NBdmEzYTZOQ3hLdElPbkVlU1lfX2g3RGJ4UnZVOFRCY3drMURtdGRBU1FCcDdRVm1RVkNZRS1GRlVUOHhqYmxPRXlvM1FIUzk2ejU4N0xrRW5VOWVZVUVmVFUwTEp3?oc=5\" target=\"_blank\">Middle East latest: New attacks have failed, claims Trump, as Iran imposes power cuts</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The National</font>",
-      "tags": [
-        "iran-proxy"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZDlXbXpiU2cwRGZTckR6TUc1RXMyUlBoS1hGd0NBdmEzYTZOQ3hLdElPbkVlU1lfX2g3RGJ4UnZVOFRCY3drMURtdGRBU1FCcDdRVm1RVkNZRS1GRlVUOHhqYmxPRXlvM1FIUzk2ejU4N0xrRW5VOWVZVUVmVFUwTEp3?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-23T13:57:40.785Z"
     }
   ]
 }
