@@ -1,8 +1,31 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-28T11:04:27.707Z",
+  "last_fetch": "2026-12-28T11:32:40.913Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_d32dde80ff9810f1",
+      "timestamp": 1798455960000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Saudi-led coalition rejects Houthi claims of Sanaa palace strike - Al Arabiya English",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOODNoRnBMR01wQzQ2NktzVGpsajMzazQ2cXdsMzBteXdCbW81VHZ0eHN4V085dTFOZmRyTjMxeWRUNkxNN1EySHpQNmxRaDBKYWhpREZXU3dzN2gwNlc1MTdMSUtXN2tvLWMwMU01RWphVk1BcWZCY1daX0FLRFRBRDM1MktYSjF2c3Z3UWt6d0tTcUp5RlVVeU5GYmE1TEREU1RCN3ZFVU1qOTVYNVVzbU14WlI4ZGFhb2ROSDBR?oc=5\" target=\"_blank\">Saudi-led coalition rejects Houthi claims of Sanaa palace strike</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Al Arabiya English</font>",
+      "tags": [
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOODNoRnBMR01wQzQ2NktzVGpsajMzazQ2cXdsMzBteXdCbW81VHZ0eHN4V085dTFOZmRyTjMxeWRUNkxNN1EySHpQNmxRaDBKYWhpREZXU3dzN2gwNlc1MTdMSUtXN2tvLWMwMU01RWphVk1BcWZCY1daX0FLRFRBRDM1MktYSjF2c3Z3UWt6d0tTcUp5RlVVeU5GYmE1TEREU1RCN3ZFVU1qOTVYNVVzbU14WlI4ZGFhb2ROSDBR?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-28T11:32:39.770Z"
+    },
     {
       "id": "rss_2e6e7406013b81ef",
       "timestamp": 1798432863000,
@@ -11016,27 +11039,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-24T21:55:18.186Z"
-    },
-    {
-      "id": "rss_ea1279658323f458",
-      "timestamp": 1795552680000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Lebanese prime minister condemns Houthi attack on Riyadh - Middle East Eye",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWt1S0laLWtDQV81SXRRb1hsVFM1d0xDV3lwalZIbHRpZmFvcmtNQW10R0t5UjVkcURDRkNXQ2pXeEw2ZTNsLTFKcEVnZUE1SzVVQlluUC1tY0ZhazF3clFDQ0xmWTdfaU1kbmsxQ2pZNnZqLXA5ZnpZNUs0azJCX0tLX19ManNnVVVtbmNyOGVRWUYzUFpBNHNhbEl3R2VGQ3ZKTXBmZ3ZMcm84NXV3?oc=5\" target=\"_blank\">Lebanese prime minister condemns Houthi attack on Riyadh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Middle East Eye</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWt1S0laLWtDQV81SXRRb1hsVFM1d0xDV3lwalZIbHRpZmFvcmtNQW10R0t5UjVkcURDRkNXQ2pXeEw2ZTNsLTFKcEVnZUE1SzVVQlluUC1tY0ZhazF3clFDQ0xmWTdfaU1kbmsxQ2pZNnZqLXA5ZnpZNUs0azJCX0tLX19ManNnVVVtbmNyOGVRWUYzUFpBNHNhbEl3R2VGQ3ZKTXBmZ3ZMcm84NXV3?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-25T04:44:55.740Z"
     }
   ]
 }
