@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-27T23:32:20.966Z",
+  "last_fetch": "2026-12-28T00:13:38.661Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -1397,6 +1397,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-24T12:06:35.345Z"
+    },
+    {
+      "id": "rss_2d79be681278f043",
+      "timestamp": 1798037142000,
+      "source": "OSINT",
+      "actor": "other",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Liberia reiterates Red Sea security measures following fatal tanker attack - safety4sea",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOazRCNGF3MkdmTmthYTZydzktNDBnejhMMnlDRVo5c0V2dXh0TTFrTUlyaS1VQl8tUVRaLV9TaFV0WXEwNTE4WG1Fc1Y0bXE4YWlVVkhMcldRU3FjX1BGRzc0S0hwSm9VcUI3bGFXQVd5emtLU1RnZUxGOGZST3dXdXlEWllvOTZId09YU251OVV0dllEVVdwakl1dWhlS0U?oc=5\" target=\"_blank\">Liberia reiterates Red Sea security measures following fatal tanker attack</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">safety4sea</font>",
+      "tags": [
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOazRCNGF3MkdmTmthYTZydzktNDBnejhMMnlDRVo5c0V2dXh0TTFrTUlyaS1VQl8tUVRaLV9TaFV0WXEwNTE4WG1Fc1Y0bXE4YWlVVkhMcldRU3FjX1BGRzc0S0hwSm9VcUI3bGFXQVd5emtLU1RnZUxGOGZST3dXdXlEWllvOTZId09YU251OVV0dllEVVdwakl1dWhlS0U?oc=5",
+      "feed_id": "gn-shipping-redsea",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-28T00:13:38.654Z"
     },
     {
       "id": "rss_d250158901830c82",
@@ -11003,27 +11026,6 @@
         "geo"
       ],
       "article_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN3oyZHBHMGR5S1lfbUNwWWk0S1hmTU1DYmx1NzhLOFl0VXRDRXNsY2FacV84TlliSGtMT0ZLdzc5c3gzVEdHdElkVlV6WHM4SGU1RTlXZ3AxR1ZITm1aVlBXNTJ1LWFieXpDVEZXbGZNX2ZibThRQmZyQXFIYWdtbERvY3gyOE9yVVJISTFOQUdwcUcxZGkydUpfRWN0Y241Q3Q5QTEyVWJJbG15U3c5Wg?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-24T21:55:18.187Z"
-    },
-    {
-      "id": "rss_1fdbf0e87fa9d78b",
-      "timestamp": 1795540500000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "At least 11 injured in Houthi attack on Riyadh's tallest skyscraper | Daily Sabah - Daily Sabah",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPUklmaUVEQVZtZFZWd3NZcDg1eFhkVzNBR0JtcUV1Q2NkdVc0VGUxSXptektCR0Q2eDQtVzB5aC1jalBMR0hFWWxtbzlKVGd1di1raHlTSTJvTTJwbzdNQ3dReVRyWkFGck5aZUlYTGFjVWh1LS1mN1FlaDdDb3pMM2x6dm1vRm9wQ2lKcU92UkRfajZMVXB6X0RHcy0tV0Q0b0Z0YUFvampBVDRk0gGyAUFVX3lxTE02b01USDJFcnZVYjdsaDE2a1VMYjlUaU9WdG14SzZrOW9yVjVyc0Nucm5qMTgzNDJxM1RnanV3dHVQOHVWejc0VjFhcW1KZWhSTzFiQl9rVU5DX2o4MWs3clIyWkI5ZFZoUko1SDNhZ19oNE5WS0hRNElveW1SZWpVY3BvcDRvNm5UU2hhQXl0RlZDbFhBTk10ZmNMRkZyV0",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUklmaUVEQVZtZFZWd3NZcDg1eFhkVzNBR0JtcUV1Q2NkdVc0VGUxSXptektCR0Q2eDQtVzB5aC1jalBMR0hFWWxtbzlKVGd1di1raHlTSTJvTTJwbzdNQ3dReVRyWkFGck5aZUlYTGFjVWh1LS1mN1FlaDdDb3pMM2x6dm1vRm9wQ2lKcU92UkRfajZMVXB6X0RHcy0tV0Q0b0Z0YUFvampBVDRk0gGyAUFVX3lxTE02b01USDJFcnZVYjdsaDE2a1VMYjlUaU9WdG14SzZrOW9yVjVyc0Nucm5qMTgzNDJxM1RnanV3dHVQOHVWejc0VjFhcW1KZWhSTzFiQl9rVU5DX2o4MWs3clIyWkI5ZFZoUko1SDNhZ19oNE5WS0hRNElveW1SZWpVY3BvcDRvNm5UU2hhQXl0RlZDbFhBTk10ZmNMRkZyV0d0U1J2dWY3MEt4RGxGQkZoZUE?oc=5",
       "feed_id": "gn-redsea-houthi",
       "origin": "rss",
       "confidence": 0.3,
