@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-28T14:32:32.127Z",
+  "last_fetch": "2026-12-28T15:04:33.632Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -25,6 +25,27 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-28T14:32:30.425Z"
+    },
+    {
+      "id": "rss_8d6e6c962d6e85dd",
+      "timestamp": 1798467960000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Family mourns Syrian woman killed in a Houthi attack in Saudi Arabia - Naharnet",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQSVMxUWVVZDJPTFVWanhHQWhXSm9NWW1rQ0NpRHllaTRPTEN5WnJOZlNpWnZROWtJbDBiTnhJTDlCM1o1QjZOanlyZklxazE3cFNod1BJdkc5cFdUQUx1aFBOM2VGbzV4T1gxWnh4NXJRTmZVWjVSNXJJY29INjBEN05ia0gxeDh6ZS1jMlpzWlJFWGlvVmF0azJQeHdiRFR2UzZkQVdGTlIxQzBKOVFNaw?oc=5\" target=\"_blank\">Family mourns Syrian woman killed in a Houthi attack in Saudi Arabia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Naharnet</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSVMxUWVVZDJPTFVWanhHQWhXSm9NWW1rQ0NpRHllaTRPTEN5WnJOZlNpWnZROWtJbDBiTnhJTDlCM1o1QjZOanlyZklxazE3cFNod1BJdkc5cFdUQUx1aFBOM2VGbzV4T1gxWnh4NXJRTmZVWjVSNXJJY29INjBEN05ia0gxeDh6ZS1jMlpzWlJFWGlvVmF0azJQeHdiRFR2UzZkQVdGTlIxQzBKOVFNaw?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-28T15:04:32.060Z"
     },
     {
       "id": "rss_d32dde80ff9810f1",
@@ -11018,27 +11039,6 @@
       "confidence": 0.48,
       "source_weight": 0.8,
       "fetched_at": "2026-11-24T21:55:18.186Z"
-    },
-    {
-      "id": "rss_44c151b04db3a23b",
-      "timestamp": 1795555632000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 2,
-      "text_summary": "Eleven hurt in second Houthi strike within days on Riyadh's tallest tower - The Jerusalem Post",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YdkoyQjZ4aWpaSHlvaGh2eEFNdjdLTUcxUU5HRkM3RkpQcF9QVTVuZ0xnY2tqbGtfVERELTBlZ3N4MjlKZ1pPMnVJOGpDeGE0N0lVVG1nQV9DRXdI?oc=5\" target=\"_blank\">Eleven hurt in second Houthi strike within days on Riyadh's tallest tower</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Jerusalem Post</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YdkoyQjZ4aWpaSHlvaGh2eEFNdjdLTUcxUU5HRkM3RkpQcF9QVTVuZ0xnY2tqbGtfVERELTBlZ3N4MjlKZ1pPMnVJOGpDeGE0N0lVVG1nQV9DRXdI?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-24T21:55:18.187Z"
     }
   ]
 }
