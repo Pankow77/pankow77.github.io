@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-28T23:04:07.232Z",
+  "last_fetch": "2026-12-28T23:32:31.717Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_32180617d4b3b98d",
+      "timestamp": 1798498788000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Houthi-run Saba says at least 10 killed in reported Saudi attack on Yemen's Mocha - The Jerusalem Post",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBWnpmYm83NXBKTEp0NFZkWENUbTJZNDVYRHZHT3hkbDFOaldtZjFsZzZpSFctQmJUTHJfN0lUX0pBNmRnTVVhX3hjZzUxcXdyUENHdXBRNlQ5amRn?oc=5\" target=\"_blank\">Houthi-run Saba says at least 10 killed in reported Saudi attack on Yemen's Mocha</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Jerusalem Post</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBWnpmYm83NXBKTEp0NFZkWENUbTJZNDVYRHZHT3hkbDFOaldtZjFsZzZpSFctQmJUTHJfN0lUX0pBNmRnTVVhX3hjZzUxcXdyUENHdXBRNlQ5amRn?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-28T23:32:30.417Z"
+    },
     {
       "id": "rss_e2b62b9381d75097",
       "timestamp": 1798484592000,
@@ -11016,27 +11037,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-25T15:15:03.856Z"
-    },
-    {
-      "id": "rss_8ae2d1f7462be872",
-      "timestamp": 1795580311000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Statement on the Houthi attack on Riyadh Financial District Tower - Ministry of External Affairs",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPOS1URmlNUHVDUkFDZkVzQVdGTDUxd1hJWllMTEhVRjM0aWo4WnV2bUdsNXJjNXBSMW02SnNBU3pXTUNTYUFJZFRibFZkSGZIS2FWaXZsazVWUHF6M1h6d0FvWkEzemc1azJqY1lFcUZUcnNHeXRqRjRYYW1LMFVkaTgteEExQUtIeUY3MXNkTThEN1hkWl92OW5CY0NxRnNfM2NYNjdEN2dvWjNHSGhuYzJkdGVZY0FCU0E?oc=5\" target=\"_blank\">Statement on the Houthi attack on Riyadh Financial District Tower</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Ministry of External Affairs</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOS1URmlNUHVDUkFDZkVzQVdGTDUxd1hJWllMTEhVRjM0aWo4WnV2bUdsNXJjNXBSMW02SnNBU3pXTUNTYUFJZFRibFZkSGZIS2FWaXZsazVWUHF6M1h6d0FvWkEzemc1azJqY1lFcUZUcnNHeXRqRjRYYW1LMFVkaTgteEExQUtIeUY3MXNkTThEN1hkWl92OW5CY0NxRnNfM2NYNjdEN2dvWjNHSGhuYzJkdGVZY0FCU0E?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-29T14:32:38.459Z"
     }
   ]
 }
