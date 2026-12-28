@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-28T15:32:36.865Z",
+  "last_fetch": "2026-12-28T16:05:22.684Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -46,6 +46,27 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-28T15:04:32.060Z"
+    },
+    {
+      "id": "rss_89554ef1327c9b65",
+      "timestamp": 1798466997000,
+      "source": "OSINT",
+      "actor": "other",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "12 killed in airstrike at Yemeni market, and other Mideast news - New York Daily News",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNLW5Ja0JOaE4wYU5sNkhIT2tYU0dBWWVXbVpYZ1hOVGU3XzZPTk40anRPOGc5S2Q3S003ZF9VblQwbkVuZHFhLVlwWHBtRFZVM0xRNWJqWGlqTHlzdk9OSnFqNWprSUQ0M2k0REJPaG5IWHNjWkpLUy0wWWZrS3lsalNZN2prVTBwUEw0dTZxYmJra1g1bGY0NzN5V3lLdUhLRnVENw?oc=5\" target=\"_blank\">12 killed in airstrike at Yemeni market, and other Mideast news</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">New York Daily News</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLW5Ja0JOaE4wYU5sNkhIT2tYU0dBWWVXbVpYZ1hOVGU3XzZPTk40anRPOGc5S2Q3S003ZF9VblQwbkVuZHFhLVlwWHBtRFZVM0xRNWJqWGlqTHlzdk9OSnFqNWprSUQ0M2k0REJPaG5IWHNjWkpLUy0wWWZrS3lsalNZN2prVTBwUEw0dTZxYmJra1g1bGY0NzN5V3lLdUhLRnVENw?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-28T16:05:21.032Z"
     },
     {
       "id": "rss_d32dde80ff9810f1",
@@ -11016,29 +11037,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-25T04:44:55.740Z"
-    },
-    {
-      "id": "rss_15b2edb42a30b12e",
-      "timestamp": 1795555995000,
-      "source": "Al Jazeera",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 3,
-      "text_summary": "11 injured in Houthi drone attack on Riyadh tower, Saudi civil defence says - Al Jazeera",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT3JsaU96a05ySk9rVHZIazNjQmt6Z2ZCZF9nRWFSVHVqa0s1LVhhRXhVc1VSMjNfWHhQTVZyZU9GZEtsZHRRVU5yVGVUYmVwZkRDNC1iSmYyWDc0UTdhV2pOenhuWDFkQ0ZWWkhwcTFoN2tsU3JjcllUWWJkcDBvUHU4MTAzSi0zX05oM0NLQVpua1VFNmJfcWE3cmh1al82V29SdDhCSkc4d9IBrwFBVV95cUxPQ1M5eHo1Rk9NaE5DM2hNbGF1akUxczVaekNKRWRUN3JxZ0ZJd05TYno2b2o2bVU0ZWJxWE5GWE5kT19lRHR6Z3k0TVpkaXFuY2dBMXNmaFE2YWpubno0VGZFUFlEbEJqY2NKODVWX09BVUpEUGZTXzRrY3RZWi1YUFdtaUN2amFOSm1sNXJRRzA3TW84Sk0wcUJYN1NCSEpKbV",
-      "tags": [
-        "drone"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT3JsaU96a05ySk9rVHZIazNjQmt6Z2ZCZF9nRWFSVHVqa0s1LVhhRXhVc1VSMjNfWHhQTVZyZU9GZEtsZHRRVU5yVGVUYmVwZkRDNC1iSmYyWDc0UTdhV2pOenhuWDFkQ0ZWWkhwcTFoN2tsU3JjcllUWWJkcDBvUHU4MTAzSi0zX05oM0NLQVpua1VFNmJfcWE3cmh1al82V29SdDhCSkc4d9IBrwFBVV95cUxPQ1M5eHo1Rk9NaE5DM2hNbGF1akUxczVaekNKRWRUN3JxZ0ZJd05TYno2b2o2bVU0ZWJxWE5GWE5kT19lRHR6Z3k0TVpkaXFuY2dBMXNmaFE2YWpubno0VGZFUFlEbEJqY2NKODVWX09BVUpEUGZTXzRrY3RZWi1YUFdtaUN2amFOSm1sNXJRRzA3TW84Sk0wcUJYN1NCSEpKbV9ZZk8zNUtZSzJVdjFV?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.48,
-      "source_weight": 0.8,
-      "fetched_at": "2026-11-24T21:55:18.186Z"
     }
   ]
 }
