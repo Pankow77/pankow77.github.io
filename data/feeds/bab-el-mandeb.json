@@ -1,8 +1,31 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-28T14:05:48.909Z",
+  "last_fetch": "2026-12-28T14:32:32.127Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_55e567ed40338593",
+      "timestamp": 1798468201000,
+      "source": "OSINT",
+      "actor": "iran",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Iran war latest: US 'sought direct talks in letter ignored by Tehran' - thenationalnews.com",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOYXZoUkJ0OG9MWFB5U2lGSkoyaU9ha090R3dLOEwybThvM285dXVoZHo1T0VhUlpXTFU1X2RUc2k2VXNHTGt6UXl5U1BSaXd3Q09VcjZVSW96WTFhcnh2LTBfNFRJODFpMWxRTy1PWGt4YnhmQ0x2TEs0aHV6dzVDNFRvMWtiU1VQYWVJcERKZmhvZTlJVjVqRg?oc=5\" target=\"_blank\">Iran war latest: US 'sought direct talks in letter ignored by Tehran'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">thenationalnews.com</font>",
+      "tags": [
+        "iran-proxy"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYXZoUkJ0OG9MWFB5U2lGSkoyaU9ha090R3dLOEwybThvM285dXVoZHo1T0VhUlpXTFU1X2RUc2k2VXNHTGt6UXl5U1BSaXd3Q09VcjZVSW96WTFhcnh2LTBfNFRJODFpMWxRTy1PWGt4YnhmQ0x2TEs0aHV6dzVDNFRvMWtiU1VQYWVJcERKZmhvZTlJVjVqRg?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-28T14:32:30.425Z"
+    },
     {
       "id": "rss_d32dde80ff9810f1",
       "timestamp": 1798455960000,
@@ -11016,29 +11039,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-24T21:55:18.187Z"
-    },
-    {
-      "id": "rss_71019e5b782c5d6c",
-      "timestamp": 1795555153000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Riyadh’s Finance Hub Attacked, Saudi Anti-Houthi Coalition Says - Bloomberg.com",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNbVQyeHA3X3oxb0RfVjNDZlY3cWJRZHZ3TzQ3bm5oTGZhQXluaS1VaklVVEhOekZFeXc0RkVRbzhQSmM3MTBIUThDR2d1X2hnYUthS1NkbGNxQVJTel96aFozN1hiMjB3ckM1NjRiek5ERnJINzhTSFlIaGZfSmN2Rm16NnhKRnNvRldSaWpwREp4RmVYU0hPS09vU214clllOVNfVVpsejhpR19pV1dDLXFTaw?oc=5\" target=\"_blank\">Riyadh’s Finance Hub Attacked, Saudi Anti-Houthi Coalition Says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
-      "tags": [
-        "coalition"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbVQyeHA3X3oxb0RfVjNDZlY3cWJRZHZ3TzQ3bm5oTGZhQXluaS1VaklVVEhOekZFeXc0RkVRbzhQSmM3MTBIUThDR2d1X2hnYUthS1NkbGNxQVJTel96aFozN1hiMjB3ckM1NjRiek5ERnJINzhTSFlIaGZfSmN2Rm16NnhKRnNvRldSaWpwREp4RmVYU0hPS09vU214clllOVNfVVpsejhpR19pV1dDLXFTaw?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-24T21:55:18.186Z"
     }
   ]
 }
