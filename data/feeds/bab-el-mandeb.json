@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-28T07:06:36.161Z",
+  "last_fetch": "2026-12-28T07:32:45.906Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -25,6 +25,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-28T05:05:49.813Z"
+    },
+    {
+      "id": "rss_7b988291e139eb59",
+      "timestamp": 1798423197000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "defensive",
+      "intensity": 2,
+      "text_summary": "Saudi Arabia intercepts Houthi drones after Jeddah power station attack - Gulf News",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPLVEzOV9UcW1JWkJYLUZ2dVo1WG5YOGhmYUhRdVF4VWM2N1lpRmR6UEpRNXplcXh0b0d2Sm9CaDhVajkta1Z6WUxFU0gzQjN6Zm1IY0hxR2JsLW1SQkRWd3kwQjN0bHhUUXJzM0NEUFNLRlhjc0k5V2p5WUdsY1JFNW5VSndqMUQxa1piSTRZS2RsT2VBNGQ3aHlFYmxQdXpMUVFKT1lPT29zaHduTFROVnlGRHZGYkhxS0NxWDFB0gHTAUFVX3lxTE1jeGVNZGRLZUJ2UGRUMnAtdmxGSXVQRnVUUXB2V09hb3JDejVKOXR5bXNVc2hPU1BWVXFfdVJzb0Rlb2VpN1NfaHFtWFBXQmhhelJLVElUWkQ4MFFQNXc0UWxRd1dPNGdfaV90dFl3MlBPNFRGRnFmbXpXTXJBQ3RXWmVYWV9UTHd2WU9FRk",
+      "tags": [
+        "drone"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPLVEzOV9UcW1JWkJYLUZ2dVo1WG5YOGhmYUhRdVF4VWM2N1lpRmR6UEpRNXplcXh0b0d2Sm9CaDhVajkta1Z6WUxFU0gzQjN6Zm1IY0hxR2JsLW1SQkRWd3kwQjN0bHhUUXJzM0NEUFNLRlhjc0k5V2p5WUdsY1JFNW5VSndqMUQxa1piSTRZS2RsT2VBNGQ3aHlFYmxQdXpMUVFKT1lPT29zaHduTFROVnlGRHZGYkhxS0NxWDFB0gHTAUFVX3lxTE1jeGVNZGRLZUJ2UGRUMnAtdmxGSXVQRnVUUXB2V09hb3JDejVKOXR5bXNVc2hPU1BWVXFfdVJzb0Rlb2VpN1NfaHFtWFBXQmhhelJLVElUWkQ4MFFQNXc0UWxRd1dPNGdfaV90dFl3MlBPNFRGRnFmbXpXTXJBQ3RXWmVYWV9UTHd2WU9FRkp1TmFEQ19fWnNSYVNyOUF0OHFPZGMxUkVKdnpjRzBSSVJPTVhraFptQ1c3XzlubEY4c2t6aXdkNGc3SlZPUGREaHRQbG8?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-28T07:32:44.652Z"
     },
     {
       "id": "rss_483694c1ac7c8c84",
@@ -11014,27 +11037,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-25T04:44:55.740Z"
-    },
-    {
-      "id": "rss_fc50b4e4fa925f95",
-      "timestamp": 1795552618000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Arab states, MWL condemn Houthi attack on Riyadh tower - Arab News",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOU1ZxOW8tQWhCT2l5UWxSZFRVcWVCS0NFbGp4TEVDZEtxdTkyRW1vOXpyaXRDS2pMaHplUzNHMkhfWkVtbTdVUEh4aU9meTdwQ0JhekNPTGI0WW4zUzliNFZjdlU4aWdsUVVpLVNuNkdnT2YzVDhlNGRrX3lMUGo2OUtCSkdsaFBJWlpVTUdlMVMyZ3JsNmhuUW5xN2tBcVU?oc=5\" target=\"_blank\">Arab states, MWL condemn Houthi attack on Riyadh tower</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Arab News</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU1ZxOW8tQWhCT2l5UWxSZFRVcWVCS0NFbGp4TEVDZEtxdTkyRW1vOXpyaXRDS2pMaHplUzNHMkhfWkVtbTdVUEh4aU9meTdwQ0JhekNPTGI0WW4zUzliNFZjdlU4aWdsUVVpLVNuNkdnT2YzVDhlNGRrX3lMUGo2OUtCSkdsaFBJWlpVTUdlMVMyZ3JsNmhuUW5xN2tBcVU?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-24T21:55:18.188Z"
     }
   ]
 }
