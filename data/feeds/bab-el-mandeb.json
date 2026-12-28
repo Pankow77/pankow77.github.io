@@ -1,8 +1,31 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-28T04:35:54.548Z",
+  "last_fetch": "2026-12-28T05:05:50.972Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_2e6e7406013b81ef",
+      "timestamp": 1798432863000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Houthis target power facility in Jeddah, coalition says - アラブニュース",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNQWdwYURnY3JTN3BweEtURHVGaVVQYTFqbWxzS1V6MV8xU3BZUWp1Rklpc2VrUDVVM05fQVJuYlRJRHJwMm4yTkZfdTRxcU1wNUZ0YW5jUUtxZGpFa2pnQndYaTJQRXFuOVE4T0pfMDZUbTBTRkVRTTBzeEEtcHY0Z0YxUlh1bU5VaGFuUG5laElVYjktcVNWLW5ScXVneDRfZm9NLQ?oc=5\" target=\"_blank\">Houthis target power facility in Jeddah, coalition says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">アラブニュース</font>",
+      "tags": [
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQWdwYURnY3JTN3BweEtURHVGaVVQYTFqbWxzS1V6MV8xU3BZUWp1Rklpc2VrUDVVM05fQVJuYlRJRHJwMm4yTkZfdTRxcU1wNUZ0YW5jUUtxZGpFa2pnQndYaTJQRXFuOVE4T0pfMDZUbTBTRkVRTTBzeEEtcHY0Z0YxUlh1bU5VaGFuUG5laElVYjktcVNWLW5ScXVneDRfZm9NLQ?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-28T05:05:49.813Z"
+    },
     {
       "id": "rss_483694c1ac7c8c84",
       "timestamp": 1798420320000,
@@ -11012,27 +11035,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-24T21:55:18.188Z"
-    },
-    {
-      "id": "rss_e9f5e06e394671ab",
-      "timestamp": 1795547895000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Houthi Attack on Skyscraper in Saudi Capital Wounds 11, Officials Say - The New York Times",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxOOHZXOTJOeUpseXdGQ1NsTkYzWmc2YVo1M1NaQlphaVdnc2NNd1ZuNV9WSFpUYWl1UHJybkh1ZTZCMFVZbjVxMzRFM0xURE80aHJ3MDVCaC1mYnlGZVBHazhIYkRtTy15MFNsRDdZV21SMElzX295ZXRib2RxbU5maEpoa2N4RERQeC1fRm85M1Y?oc=5\" target=\"_blank\">Houthi Attack on Skyscraper in Saudi Capital Wounds 11, Officials Say</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOHZXOTJOeUpseXdGQ1NsTkYzWmc2YVo1M1NaQlphaVdnc2NNd1ZuNV9WSFpUYWl1UHJybkh1ZTZCMFVZbjVxMzRFM0xURE80aHJ3MDVCaC1mYnlGZVBHazhIYkRtTy15MFNsRDdZV21SMElzX295ZXRib2RxbU5maEpoa2N4RERQeC1fRm85M1Y?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-24T21:55:18.186Z"
     }
   ]
 }
