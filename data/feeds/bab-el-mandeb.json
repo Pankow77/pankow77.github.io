@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-28T16:05:22.684Z",
+  "last_fetch": "2026-12-28T16:32:33.121Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_b3ce0322c7d051b5",
+      "timestamp": 1798472453000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Houthi strikes lead to the death of a Yemeni general - TodayPress.tv",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMk1ONEpXNWUybGE0ZWZCRGJMYnpsbldRRGxtNUp2TWVDc3B4TG9BeXVLVXFFeUxNcG53MHJ6TWZBck54LTVSeWgwSWpfV25fQ21JRE51SGEtcnNpMFU3a1hsTklacm1JM1pfdXJndUpSUGJzZTg0UmIzUl9ZZTNveDJEeGg3YWVpZDhB?oc=5\" target=\"_blank\">Houthi strikes lead to the death of a Yemeni general</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TodayPress.tv</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMk1ONEpXNWUybGE0ZWZCRGJMYnpsbldRRGxtNUp2TWVDc3B4TG9BeXVLVXFFeUxNcG53MHJ6TWZBck54LTVSeWgwSWpfV25fQ21JRE51SGEtcnNpMFU3a1hsTklacm1JM1pfdXJndUpSUGJzZTg0UmIzUl9ZZTNveDJEeGg3YWVpZDhB?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-28T16:32:31.695Z"
+    },
     {
       "id": "rss_55e567ed40338593",
       "timestamp": 1798468201000,
@@ -11011,27 +11032,6 @@
         "geo"
       ],
       "article_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYmlfczBDdEdZdnE2S0E2ejBKXzRsYm1FRG12bEVhdnBubXJaOHBnLXBUOUpnVHVUVFA4VUl4endUZXdFYVYyT0o3Qks4eUtPZGx0SDdqSFBBR2cwdHFOanBsNXVuS1o0UzRPMl9iOUxxOU5uVWVoZU9IYXZIQWJKWUtQX2VWNUt1UzFjMUFsZmVpUzFZX1FEXzdJb0lTUXdrb0lubTdFMW96NjZROE5KOGplOU5PN3BoZGVYUQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-25T04:44:55.740Z"
-    },
-    {
-      "id": "rss_9cd0f72be521068b",
-      "timestamp": 1795560816000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "warning",
-      "intensity": 2,
-      "text_summary": "Houthis threaten to attack Red Sea ports, Saudis issue warning - The Jerusalem Post",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nRXZjbTNfeVEzNE5Wa3BMcmZIZGRocUhjSm85V211c3NIcG1ySjFKRkZVT0twRVVTbjFfT1hUZk5wNlItOWNuWllFNkRlc1NnVWxQMHFoN01ibm82?oc=5\" target=\"_blank\">Houthis threaten to attack Red Sea ports, Saudis issue warning</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Jerusalem Post</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nRXZjbTNfeVEzNE5Wa3BMcmZIZGRocUhjSm85V211c3NIcG1ySjFKRkZVT0twRVVTbjFfT1hUZk5wNlItOWNuWllFNkRlc1NnVWxQMHFoN01ibm82?oc=5",
       "feed_id": "gn-redsea-houthi",
       "origin": "rss",
       "confidence": 0.3,
