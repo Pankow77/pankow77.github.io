@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-28T03:36:09.049Z",
+  "last_fetch": "2026-12-28T04:06:36.557Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -109,6 +109,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-27T16:32:25.580Z"
+    },
+    {
+      "id": "rss_d1f3fd6fc415c021",
+      "timestamp": 1798387200000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Houthi missile debris kills 2 in Riyadh - Taipei Times",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE9GRVFaWjdJNk13YWNycDZiVlBnTHhkcW4xUzI0UVNJN3ZWYkgySEVIUjQ0NFlmVTJLV1NqMVNoWXpkSmxnOVAzQzk3V3k1VnhOV1hvMDNWcWlBVy1NeGhsT25CbzRMSEZYRDk4RzhfclpuVE9GbXd3eQ?oc=5\" target=\"_blank\">Houthi missile debris kills 2 in Riyadh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Taipei Times</font>",
+      "tags": [
+        "missile"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9GRVFaWjdJNk13YWNycDZiVlBnTHhkcW4xUzI0UVNJN3ZWYkgySEVIUjQ0NFlmVTJLV1NqMVNoWXpkSmxnOVAzQzk3V3k1VnhOV1hvMDNWcWlBVy1NeGhsT25CbzRMSEZYRDk4RzhfclpuVE9GbXd3eQ?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-28T04:06:35.093Z"
     },
     {
       "id": "rss_d17d86e28bdfef58",
@@ -11010,27 +11033,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-24T21:55:18.186Z"
-    },
-    {
-      "id": "rss_867c9950208531fb",
-      "timestamp": 1795545675000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Saudi civil defense says 11 people injured in Houthi attack on Riyadh's financial district - Xinhua",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTFBsWldHZm5pQ2hpNHlRVXNUT05pQ1ZDMTZuaFN4N2NBM1FEOVpLRmZ3cS15VEhyd3NGNWdvMFUyN2hra2VBejR2VGpmUHBYM3pMbUhVN2h4Um0zbllIbGQ3djMxdEtCNGlIM2tlWWxDMlZNNHZIZzh2dGFTMjM?oc=5\" target=\"_blank\">Saudi civil defense says 11 people injured in Houthi attack on Riyadh's financial district</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Xinhua</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBsWldHZm5pQ2hpNHlRVXNUT05pQ1ZDMTZuaFN4N2NBM1FEOVpLRmZ3cS15VEhyd3NGNWdvMFUyN2hra2VBejR2VGpmUHBYM3pMbUhVN2h4Um0zbllIbGQ3djMxdEtCNGlIM2tlWWxDMlZNNHZIZzh2dGFTMjM?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-25T04:44:55.740Z"
     }
   ]
 }
