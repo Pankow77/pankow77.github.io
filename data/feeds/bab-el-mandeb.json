@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-28T20:32:45.736Z",
+  "last_fetch": "2026-12-28T21:32:35.872Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -176,6 +176,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-28T11:32:39.770Z"
+    },
+    {
+      "id": "rss_1072ca6e9d8ff712",
+      "timestamp": 1798437416000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Houthis hit 'sensitive target' in Riyadh, Saudi coalition denies Sanaa palace strike - Türkiye Today",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQThvR0ZRZUczOUdJVWpNYXBlbkVlX0tCbzZXLWpDZnFNcDM1WWFaV2lNdmxoRDVON0MtS0pLajhlWUFINmx0WUV6bTNHazJGMHdhNWpFOGJkRUVBVjd1YnR3VWluUFlCV0ZCRVBjLUVVRURTYWVoQmNDd3RhMGFnOHhzeWhUem5PYXRWQU5xeDFvUFNhSzdyMEowVnhNem9Hb2tEcDNwak9vcGM2YmR0cVRydE9WdzNpNXVYTy12SkpwTEk?oc=5\" target=\"_blank\">Houthis hit 'sensitive target' in Riyadh, Saudi coalition denies Sanaa palace strike</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Türkiye Today</font>",
+      "tags": [
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQThvR0ZRZUczOUdJVWpNYXBlbkVlX0tCbzZXLWpDZnFNcDM1WWFaV2lNdmxoRDVON0MtS0pLajhlWUFINmx0WUV6bTNHazJGMHdhNWpFOGJkRUVBVjd1YnR3VWluUFlCV0ZCRVBjLUVVRURTYWVoQmNDd3RhMGFnOHhzeWhUem5PYXRWQU5xeDFvUFNhSzdyMEowVnhNem9Hb2tEcDNwak9vcGM2YmR0cVRydE9WdzNpNXVYTy12SkpwTEk?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-28T21:32:34.456Z"
     },
     {
       "id": "rss_2e6e7406013b81ef",
@@ -11014,29 +11037,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-29T14:32:38.459Z"
-    },
-    {
-      "id": "rss_cbd979fb1af8d322",
-      "timestamp": 1795575456000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 3,
-      "text_summary": "Airstrikes rock Sanaa after Houthi drone attack on Riyadh financial district - chinadailyhk",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DLTdSTVFhQ2xqNmN5QlBoUkpBS21WaDdIN0I1aXBPbnptV0ZUckU1RnJIUDMwbV9XTkpOVGFVTlpmTDIxU1ZPNzMtaFpMTmV0NERLYXdRZW4?oc=5\" target=\"_blank\">Airstrikes rock Sanaa after Houthi drone attack on Riyadh financial district</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">chinadailyhk</font>",
-      "tags": [
-        "drone"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DLTdSTVFhQ2xqNmN5QlBoUkpBS21WaDdIN0I1aXBPbnptV0ZUckU1RnJIUDMwbV9XTkpOVGFVTlpmTDIxU1ZPNzMtaFpMTmV0NERLYXdRZW4?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-25T15:15:03.857Z"
     }
   ]
 }
