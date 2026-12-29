@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-29T08:32:59.761Z",
+  "last_fetch": "2026-12-29T09:05:32.128Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_e5e1b5a1147b0a11",
+      "timestamp": 1798533441000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Yemeni army says at least 260 Houthi fighters killed in Taiz - Anadolu Ajansı",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPdFdyeVVNcnJKUlZJMURmUFhWakxJXy1zOUdmWlBha1NkeTNrVXh2Rl8waWRUYmdMVUpXV2pLeVRNY2JHQjlVc3N1SllvalZ1QnJfZ0V4eHVrbEVhVGlwc1VyWDFPZ09DeHpYSmFqSkp0MXZRamlpMHN1YmtieHBTT3VGVklZSTg2dEI4cHgwdmRSVWdqWWpzR05HbHEyWmpRb2FZ?oc=5\" target=\"_blank\">Yemeni army says at least 260 Houthi fighters killed in Taiz</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anadolu Ajansı</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdFdyeVVNcnJKUlZJMURmUFhWakxJXy1zOUdmWlBha1NkeTNrVXh2Rl8waWRUYmdMVUpXV2pLeVRNY2JHQjlVc3N1SllvalZ1QnJfZ0V4eHVrbEVhVGlwc1VyWDFPZ09DeHpYSmFqSkp0MXZRamlpMHN1YmtieHBTT3VGVklZSTg2dEI4cHgwdmRSVWdqWWpzR05HbHEyWmpRb2FZ?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-29T09:05:30.813Z"
+    },
     {
       "id": "rss_70f279f6f3f02a7b",
       "timestamp": 1798533077000,
@@ -11018,27 +11039,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-25T15:15:05.175Z"
-    },
-    {
-      "id": "rss_dbeae69a5364d239",
-      "timestamp": 1795598471000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "warning",
-      "intensity": 2,
-      "text_summary": "Houthi rebels advance toward Aden, threaten Saudi Red Sea ports | Daily Sabah - Daily Sabah",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNZkRsNUJBekc4V19KUndBNjlKakVlUHdzWVlhX1E2MTBOMzJUM0hjUlZsNFpsLVBYc1dmVFdCNHU3X0tMbmE0U0M5VjFCUE5hamI0NWJhejBQZTF4SUhIUTl6SWMxUFg2bjh1Z2QwTWFPVmk4M3U1N3VMaGVhcHdvcW56ejdoZmtHRTVYOGRzeVRXM2E5VzgzSDFfRlMzWlg2eWh5T3ZKQdIBrAFBVV95cUxNOG5Hdll6NGdaODRDOGk3c3JNS3hYUkFra2FMcGZMR2w3ZFVzUEljMFdGRGRZdmR4dFpqaVNSQzJta0FMZGF6TU5XcnpkQVpQVFlTX0tGaEg4NHhyUlBYNHU0MXpxaF9RT0w0R1ByRmItWFlJUFRMSnRJUUw3cDdxT2FLbkJVcWxZZXBIN3VqSmwyOGQzZEpVT0xUb1QwQjFuMkF2ej",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZkRsNUJBekc4V19KUndBNjlKakVlUHdzWVlhX1E2MTBOMzJUM0hjUlZsNFpsLVBYc1dmVFdCNHU3X0tMbmE0U0M5VjFCUE5hamI0NWJhejBQZTF4SUhIUTl6SWMxUFg2bjh1Z2QwTWFPVmk4M3U1N3VMaGVhcHdvcW56ejdoZmtHRTVYOGRzeVRXM2E5VzgzSDFfRlMzWlg2eWh5T3ZKQdIBrAFBVV95cUxNOG5Hdll6NGdaODRDOGk3c3JNS3hYUkFra2FMcGZMR2w3ZFVzUEljMFdGRGRZdmR4dFpqaVNSQzJta0FMZGF6TU5XcnpkQVpQVFlTX0tGaEg4NHhyUlBYNHU0MXpxaF9RT0w0R1ByRmItWFlJUFRMSnRJUUw3cDdxT2FLbkJVcWxZZXBIN3VqSmwyOGQzZEpVT0xUb1QwQjFuMkF2ejF2QnBwemhQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-25T15:15:03.857Z"
     }
   ]
 }
