@@ -1,8 +1,56 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-29T08:06:35.810Z",
+  "last_fetch": "2026-12-29T08:32:59.761Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_70f279f6f3f02a7b",
+      "timestamp": 1798533077000,
+      "source": "OSINT",
+      "actor": "iran",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Iran war latest: Drone attack kills Indian sailor on Antigua and Barbuda-flagged ship - The National",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOc1J5ajBWZUZ1U3hEaU56c1l0TjhjSFVEd3Vha1NZWkFYeHRGUWZfNkhLSVAwMGVBMWNjMzNqVDd2d1Npem1nMkFNc01NZzl6aTlQOHBFT3FIZ1pRNHBvUnZoRFY3eXdtcXNQemhSd1NjaUtzU2Y3XzRRaDRGZDhkd2c1bXRoT3kyU2FfTjh4YUtVSEE0RmE2Rw?oc=5\" target=\"_blank\">Iran war latest: Drone attack kills Indian sailor on Antigua and Barbuda-flagged ship</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The National</font>",
+      "tags": [
+        "iran-proxy",
+        "drone",
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc1J5ajBWZUZ1U3hEaU56c1l0TjhjSFVEd3Vha1NZWkFYeHRGUWZfNkhLSVAwMGVBMWNjMzNqVDd2d1Npem1nMkFNc01NZzl6aTlQOHBFT3FIZ1pRNHBvUnZoRFY3eXdtcXNQemhSd1NjaUtzU2Y3XzRRaDRGZDhkd2c1bXRoT3kyU2FfTjh4YUtVSEE0RmE2Rw?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-29T08:32:58.415Z"
+    },
+    {
+      "id": "rss_db47f69ba42ece69",
+      "timestamp": 1798531645000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "FAKE: This video doesn’t show Houthi missile strikes on Saudi Arabia’s tallest building - PesaCheck",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNVFSN25qTVpDSk1Kck9sYUdJbWN3OE1pTEtLdkZXemdoQ0dsbFdUT2JyemVFc2RTOTM1RkpvMGRESXJURFJjbEN4eUVqOXRHamtqcExoWlhwOFN0cGlpUUxxX3BaWkwzakxsYUljZ3ZmUWdFRDYzcHlvRnFYZ0trZC1tN0xhb25TZ2YtYV9hLWFWRTZqcGhjTnZCVnA2cnVWRVcxYU5fd3ExRzQ?oc=5\" target=\"_blank\">FAKE: This video doesn’t show Houthi missile strikes on Saudi Arabia’s tallest building</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PesaCheck</font>",
+      "tags": [
+        "missile"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNVFSN25qTVpDSk1Kck9sYUdJbWN3OE1pTEtLdkZXemdoQ0dsbFdUT2JyemVFc2RTOTM1RkpvMGRESXJURFJjbEN4eUVqOXRHamtqcExoWlhwOFN0cGlpUUxxX3BaWkwzakxsYUljZ3ZmUWdFRDYzcHlvRnFYZ0trZC1tN0xhb25TZ2YtYV9hLWFWRTZqcGhjTnZCVnA2cnVWRVcxYU5fd3ExRzQ?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-29T08:32:58.415Z"
+    },
     {
       "id": "rss_becbc382b77f8ddb",
       "timestamp": 1798510717000,
@@ -10991,50 +11039,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-25T15:15:03.857Z"
-    },
-    {
-      "id": "rss_c200b78b81496833",
-      "timestamp": 1795597740000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 2,
-      "text_summary": "At Least 11 Wounded in Second Houthi Strike on Saudi Capital in a Week - Haaretz",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi_wFBVV95cUxPaGJOa1oyYnB4aDBpREJDNXZoVm1zTlplbXRDZF93XzdBS2YtUER0cWxCQURJbVBFUGhSVlR2V29iSFVMTzhYZ00wcjQzc25kUmlqdXVoR19INEJuNTliWFBnTlNQYVZxaEtmV2FHWHlpbi05ZENqNmgybGRTMExBVVlnRmVac0dvcnAtNWc1WWk0RGp6Yi1VaFAtTWFsd0xqMXV5Y1g2UHZ6cGtnempST2txS2tPSHVlb0NTckFGM1dHS0U1akZXQWhLUTNUWElMdGMzTWdMemFadXRnRzUwdG80V1JlZ3h5YUZiM2ZacnpMQmhqMnI4SHFlbGxWcEE?oc=5\" target=\"_blank\">At Least 11 Wounded in Second Houthi Strike on Saudi Capital in a Week</a>&nbsp;&nbs",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPaGJOa1oyYnB4aDBpREJDNXZoVm1zTlplbXRDZF93XzdBS2YtUER0cWxCQURJbVBFUGhSVlR2V29iSFVMTzhYZ00wcjQzc25kUmlqdXVoR19INEJuNTliWFBnTlNQYVZxaEtmV2FHWHlpbi05ZENqNmgybGRTMExBVVlnRmVac0dvcnAtNWc1WWk0RGp6Yi1VaFAtTWFsd0xqMXV5Y1g2UHZ6cGtnempST2txS2tPSHVlb0NTckFGM1dHS0U1akZXQWhLUTNUWElMdGMzTWdMemFadXRnRzUwdG80V1JlZ3h5YUZiM2ZacnpMQmhqMnI4SHFlbGxWcEE?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-25T15:15:03.857Z"
-    },
-    {
-      "id": "rss_e1c4e60f37fb17c6",
-      "timestamp": 1795595684000,
-      "source": "Al Jazeera",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 2,
-      "text_summary": "Saudi-led coalition intercepts Houthi attacks after Hodeidah strike - Al Jazeera",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNTEVITC1LZkREZDRPbDhBOFk4TFN0eFZWSEk0RnJwUnR4aDFpb042SEwwcTRYXzNGSGhjcXg5S0lYMUQwcHRZSW1IU2gzYVRtY3pTenRONUl6bW9UNFItSk5YTXZwLWo4MkJTckxPdUQxUTJ4Mzl2Y1VTam84dllIU3hXOGdUOGhFRGpyUzRrQUU3RTI0blpwX05jSGI2bnRrRk9EMXAtTDVRTlpTRnfSAbMBQVVfeXFMTnBiR1EteFNjS2JTSjVyaF90TThMS2xpT2Nvd2wxbGtQLXE0aE9uNWkwNzExNjM2RHVxOEJEOTdFYnUwb2xLaElxdDZnZDVrc00zTGpfUGRZWWdGdFlOMUNsLXVKMmtoOUc1UVdtYi1CUEFqZUFsMGtvOEdJZjFXbEVhLTVPS0ZnUWdNb3BOV2ZHR2hOZjZQY2drZ3Y0Qm",
-      "tags": [
-        "coalition"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTEVITC1LZkREZDRPbDhBOFk4TFN0eFZWSEk0RnJwUnR4aDFpb042SEwwcTRYXzNGSGhjcXg5S0lYMUQwcHRZSW1IU2gzYVRtY3pTenRONUl6bW9UNFItSk5YTXZwLWo4MkJTckxPdUQxUTJ4Mzl2Y1VTam84dllIU3hXOGdUOGhFRGpyUzRrQUU3RTI0blpwX05jSGI2bnRrRk9EMXAtTDVRTlpTRnfSAbMBQVVfeXFMTnBiR1EteFNjS2JTSjVyaF90TThMS2xpT2Nvd2wxbGtQLXE0aE9uNWkwNzExNjM2RHVxOEJEOTdFYnUwb2xLaElxdDZnZDVrc00zTGpfUGRZWWdGdFlOMUNsLXVKMmtoOUc1UVdtYi1CUEFqZUFsMGtvOEdJZjFXbEVhLTVPS0ZnUWdNb3BOV2ZHR2hOZjZQY2drZ3Y0QmFidUNLLWxCYTI3bU1GM3hVN0NqeVU?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.48,
-      "source_weight": 0.8,
-      "fetched_at": "2026-11-25T15:15:03.855Z"
     }
   ]
 }
