@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-29T22:03:57.167Z",
+  "last_fetch": "2026-12-29T22:32:32.718Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_dd5e709d9e4e607d",
+      "timestamp": 1798579257000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Houthi Official, Resistance Axis Media Condemn U.S. Attack On Cuba - MEMRI | Middle East Media Research Institute",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOUzlpdG5ZYlFQRWJQTnNyTkl2YmtSaHpPRlNGdUVQdFI0SnlGSzh5TGpTQ2VRSDlBanFrNm9kZm5mcGF6bU9LR3RFQmQ1N2ZhVW9lRElLZzlGbUh3RVNnXzBXZ2ZjTHVaQmY0MWFZeS14b1ZpTVdQM3F4d3d2VEE3U3hrLVg5WU9MUW9NWkZfSlJJcGtmUW9pbUxSWkdPenJPanRaVkd2OWxWQnhxYnhyRjFRZWRjMXhOYm9Cag?oc=5\" target=\"_blank\">Houthi Official, Resistance Axis Media Condemn U.S. Attack On Cuba</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MEMRI | Middle East Media Research Institute</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUzlpdG5ZYlFQRWJQTnNyTkl2YmtSaHpPRlNGdUVQdFI0SnlGSzh5TGpTQ2VRSDlBanFrNm9kZm5mcGF6bU9LR3RFQmQ1N2ZhVW9lRElLZzlGbUh3RVNnXzBXZ2ZjTHVaQmY0MWFZeS14b1ZpTVdQM3F4d3d2VEE3U3hrLVg5WU9MUW9NWkZfSlJJcGtmUW9pbUxSWkdPenJPanRaVkd2OWxWQnhxYnhyRjFRZWRjMXhOYm9Cag?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-29T22:32:31.371Z"
+    },
     {
       "id": "rss_be9e38f1a2c21927",
       "timestamp": 1798546664000,
@@ -11016,27 +11037,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-25T15:15:03.856Z"
-    },
-    {
-      "id": "rss_c90747275f39f092",
-      "timestamp": 1795611240000,
-      "source": "OSINT",
-      "actor": "other",
-      "action_type": "warning",
-      "intensity": 2,
-      "text_summary": "Saudi and Yemeni Red Sea ports face evacuation and attack warnings - Kuehne+Nagel",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNUjUyUmM2R1FSa05VOU9YWE85ODM5WEhCVGhrMzFQSmxHTTUyTEduTXItZjNjWnVQdnVHZnBEdVV0QW1OdUpfN3dPanU0Y1pfeFhFYTlaMUQ3aEVNWkhkS1AxVm55R1BzT0E5QWFzYTlKdExFanFIZF9HVWR5TTl3TDBJR2U?oc=5\" target=\"_blank\">Saudi and Yemeni Red Sea ports face evacuation and attack warnings</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kuehne+Nagel</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUjUyUmM2R1FSa05VOU9YWE85ODM5WEhCVGhrMzFQSmxHTTUyTEduTXItZjNjWnVQdnVHZnBEdVV0QW1OdUpfN3dPanU0Y1pfeFhFYTlaMUQ3aEVNWkhkS1AxVm55R1BzT0E5QWFzYTlKdExFanFIZF9HVWR5TTl3TDBJR2U?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-25T15:15:03.857Z"
     }
   ]
 }
