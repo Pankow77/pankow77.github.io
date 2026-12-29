@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-29T02:45:54.461Z",
+  "last_fetch": "2026-12-29T03:08:20.475Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -438,6 +438,27 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-28T04:06:35.093Z"
+    },
+    {
+      "id": "rss_3eaf9d3c80645182",
+      "timestamp": 1798380850000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Türkiye 'strongly condemns' Houthi militia attack targeting Saudi capital - TRT Afrika",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CUTBzTHFCckpyTzRrYjZQSXVHbHNRbm9QSDZlR0p3dEk4aWg1bHAwdE82Yk9qNnEzLTZqb0tqVWtUandZSEZXV1ZqQkFMd1djNXB2MlBLWWpIaDNnMDdBaXZqaGw?oc=5\" target=\"_blank\">Türkiye 'strongly condemns' Houthi militia attack targeting Saudi capital</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TRT Afrika</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CUTBzTHFCckpyTzRrYjZQSXVHbHNRbm9QSDZlR0p3dEk4aWg1bHAwdE82Yk9qNnEzLTZqb0tqVWtUandZSEZXV1ZqQkFMd1djNXB2MlBLWWpIaDNnMDdBaXZqaGw?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-29T03:08:19.346Z"
     },
     {
       "id": "rss_d17d86e28bdfef58",
@@ -11014,29 +11035,6 @@
       "confidence": 0.48,
       "source_weight": 0.8,
       "fetched_at": "2026-11-25T15:15:03.855Z"
-    },
-    {
-      "id": "rss_618b35ba5d2424fa",
-      "timestamp": 1795594830000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "warning",
-      "intensity": 2,
-      "text_summary": "Red Sea shipping risks rise as Houthis threaten to attack Saudi ports - Traders Union",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ05kRnJMNk5fRVRmYU45V3paWmhHZzNvOUtpTTk5cjRTMElzYVdOZ29wMGg3eUptVXZfdmsybjZoc2dhaG0tSHEyOEhjVTlKN2VUWE1KMEhmMnlnT0lNcl9uNHZaeTlZYnFQYS1vZ2JhdGtZN0EyM2lHX1FrODB5SkZNNEhvbkFlTkZsLUVXdlhSdzQ?oc=5\" target=\"_blank\">Red Sea shipping risks rise as Houthis threaten to attack Saudi ports</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Traders Union</font>",
-      "tags": [
-        "shipping"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ05kRnJMNk5fRVRmYU45V3paWmhHZzNvOUtpTTk5cjRTMElzYVdOZ29wMGg3eUptVXZfdmsybjZoc2dhaG0tSHEyOEhjVTlKN2VUWE1KMEhmMnlnT0lNcl9uNHZaeTlZYnFQYS1vZ2JhdGtZN0EyM2lHX1FrODB5SkZNNEhvbkFlTkZsLUVXdlhSdzQ?oc=5",
-      "feed_id": "gn-shipping-redsea",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-25T15:15:05.175Z"
     }
   ]
 }
