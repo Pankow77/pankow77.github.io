@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-30T23:04:25.156Z",
+  "last_fetch": "2026-12-30T23:32:35.005Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_5606f5d19fe4a54a",
+      "timestamp": 1798670460000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Yemen’s Houthis attack Saudi ports, airport and power station - The Guardian",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVkxUOW9SamNvSzB2X1dGX0RCLVJUN0RpWS1jZGl3dmRiVl9uU0tZTGVJd0czR2Qtc3FXYzEyRVo4ZWlmbVBfRTFjZ1NrNXFSVzVWcC1maGN2ZFZyczRTUWs3OW9ydEhBLWFVVW1ia21qcTN4Z3dmNkNLX094Sm9pTS03dXRYYTJaSUNHZktnR012OGw2U2gtMThuLUJwekxtNnY1WndNUWE?oc=5\" target=\"_blank\">Yemen’s Houthis attack Saudi ports, airport and power station</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Guardian</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVkxUOW9SamNvSzB2X1dGX0RCLVJUN0RpWS1jZGl3dmRiVl9uU0tZTGVJd0czR2Qtc3FXYzEyRVo4ZWlmbVBfRTFjZ1NrNXFSVzVWcC1maGN2ZFZyczRTUWs3OW9ydEhBLWFVVW1ia21qcTN4Z3dmNkNLX094Sm9pTS03dXRYYTJaSUNHZktnR012OGw2U2gtMThuLUJwekxtNnY1WndNUWE?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-30T23:32:33.598Z"
+    },
     {
       "id": "rss_080f1928e4e15566",
       "timestamp": 1798667700000,
@@ -11021,27 +11042,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-26T17:29:11.456Z"
-    },
-    {
-      "id": "rss_fb52881d1659ca05",
-      "timestamp": 1795706341000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Houthi attack on Saudi Arabia’s Jazan refinery kills Nepali worker - Arab News",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPZHNlaGdWa2Q5Y3JRbDhZV2RGRWdrVjZua21YYlJpQm0wRDF2V3ZEUXE4VXg4T2h3Tzl6bnZtUWNpenhENnp6TFVGVUVBNnV0UjJKTEx0LTJKR2JUS1BuNmdfQ0FJTlZrS203VmdHRlBkRWE3UHhYaE03T3QzUjg3LVRSSm5VTnR6NXNia2tVRVFWNkZCQnRKeVZOY1FpNnFlQ1FLaEo0cndYRnkxQm9oZQ?oc=5\" target=\"_blank\">Houthi attack on Saudi Arabia’s Jazan refinery kills Nepali worker</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Arab News</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZHNlaGdWa2Q5Y3JRbDhZV2RGRWdrVjZua21YYlJpQm0wRDF2V3ZEUXE4VXg4T2h3Tzl6bnZtUWNpenhENnp6TFVGVUVBNnV0UjJKTEx0LTJKR2JUS1BuNmdfQ0FJTlZrS203VmdHRlBkRWE3UHhYaE03T3QzUjg3LVRSSm5VTnR6NXNia2tVRVFWNkZCQnRKeVZOY1FpNnFlQ1FLaEo0cndYRnkxQm9oZQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-29T16:05:18.677Z"
     }
   ]
 }
