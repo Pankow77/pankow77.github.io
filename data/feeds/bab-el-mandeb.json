@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-30T01:05:28.525Z",
+  "last_fetch": "2026-12-30T01:34:10.555Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_c35b7e40414a10f6",
+      "timestamp": 1798585160000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Yemen's Houthis say Saudi airstrike killed 37 in Mocha - Nacionale",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNZURUZnp3N1VwaG0xZFdFOU5PVlRtTU4zdmpLdVRrRl83dnRoY0k5ZTRDOFUwV09WaTV3emlrTllmNDJ3endLUnJvY1NWWjVxN0tJZ1BtYjRZY0M0SVd3MXBrU0JCLUllWS01SmszMm5TaHdBTGU3bzNkVHRnWEpldW1CNkwwODY4VG9URkZtOHNGNElr?oc=5\" target=\"_blank\">Yemen's Houthis say Saudi airstrike killed 37 in Mocha</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nacionale</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZURUZnp3N1VwaG0xZFdFOU5PVlRtTU4zdmpLdVRrRl83dnRoY0k5ZTRDOFUwV09WaTV3emlrTllmNDJ3endLUnJvY1NWWjVxN0tJZ1BtYjRZY0M0SVd3MXBrU0JCLUllWS01SmszMm5TaHdBTGU3bzNkVHRnWEpldW1CNkwwODY4VG9URkZtOHNGNElr?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-30T01:34:09.234Z"
+    },
     {
       "id": "rss_dd5e709d9e4e607d",
       "timestamp": 1798579257000,
@@ -23,6 +44,27 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-29T22:32:31.371Z"
+    },
+    {
+      "id": "rss_f9920a877bc0b746",
+      "timestamp": 1798578411000,
+      "source": "OSINT",
+      "actor": "centcom",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Waltz: US strikes stopped Cuba from becoming 'Houthis of the Caribbean' - WSYX",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMinwNBVV95cUxOeEZ6Rzd1UE02MkxvSmQySm1XdHk3cGlYR0F5VENZdnd1RDhjTnExdExsTVJWam01YlhMdUp0dGdiUnBnQmMyRHBEMVI5V295b3B4X3FoendJbmVxUGFPUnNYQ1pPVkt0MHVjT1Q0ajA3OWlrbnRydmxPWVpSS1AtUjl0S2g0cmNBWlNuSDhqZ0N2NkswZXVOR0ROUUJGTHFCYU5yem5jUEFjRW04OGdxb29hUkx5T3pBMjZlWUV0b1ZfZTJOUjJqNk1qMHdreldkOWo0RjV5aV9VbkdqTkZLS24yZjhFV1NJajM5ZEJxSXhRZ3Jjd1c4cGdBQUxXaGpKdXVHbFAxSWJZVTlQdlNETkxDdXFZaG5YVHhaMTdXODg0dDZRTHZEaG1sWGtvdVpVbEZuZl9HUFpyQzUteDdhWDRkMXdNNW5CU29SV1JpTW",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxOeEZ6Rzd1UE02MkxvSmQySm1XdHk3cGlYR0F5VENZdnd1RDhjTnExdExsTVJWam01YlhMdUp0dGdiUnBnQmMyRHBEMVI5V295b3B4X3FoendJbmVxUGFPUnNYQ1pPVkt0MHVjT1Q0ajA3OWlrbnRydmxPWVpSS1AtUjl0S2g0cmNBWlNuSDhqZ0N2NkswZXVOR0ROUUJGTHFCYU5yem5jUEFjRW04OGdxb29hUkx5T3pBMjZlWUV0b1ZfZTJOUjJqNk1qMHdreldkOWo0RjV5aV9VbkdqTkZLS24yZjhFV1NJajM5ZEJxSXhRZ3Jjd1c4cGdBQUxXaGpKdXVHbFAxSWJZVTlQdlNETkxDdXFZaG5YVHhaMTdXODg0dDZRTHZEaG1sWGtvdVpVbEZuZl9HUFpyQzUteDdhWDRkMXdNNW5CU29SV1JpTWtObUNPZjNIZFF0U2pOQzVEeWFvMVJDYVJTd2V1TmcwcG16LVQ3TGhnMm4tN1BMemZIVE52bU9taDNJN2dzLTE1azJZcUNBS0l3SDk3QXNr?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-30T01:34:09.234Z"
     },
     {
       "id": "rss_be9e38f1a2c21927",
@@ -10995,48 +11037,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-25T23:42:44.021Z"
-    },
-    {
-      "id": "rss_c67913a7f6f702c4",
-      "timestamp": 1795627040000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Yemen’s Houthi rebels attack Saudi Arabia’s largest oil refinery - NBC News",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOYmM3d1JkLW9CSkVNX0s4T2Y5Uy1NN0RaVnJNQXBWZHhUQW5zTUZsRFB5ZDJycWdxb3poUVFaeHFlZ3FKWnpyUXJwMDczdGpPSGUyS0hhMTk2b0JuSFRxZHl2OE52aUtCaXB2UFZJYWZQaVROQnUwcXdza01wbWNWNnlpRHRMU2t6eGo4QzZBblJiTk5ycU90bTUtUFotWlV4R1JmSjl3X2Z5UUdHdERaYlNDWUs?oc=5\" target=\"_blank\">Yemen’s Houthi rebels attack Saudi Arabia’s largest oil refinery</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NBC News</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYmM3d1JkLW9CSkVNX0s4T2Y5Uy1NN0RaVnJNQXBWZHhUQW5zTUZsRFB5ZDJycWdxb3poUVFaeHFlZ3FKWnpyUXJwMDczdGpPSGUyS0hhMTk2b0JuSFRxZHl2OE52aUtCaXB2UFZJYWZQaVROQnUwcXdza01wbWNWNnlpRHRMU2t6eGo4QzZBblJiTk5ycU90bTUtUFotWlV4R1JmSjl3X2Z5UUdHdERaYlNDWUs?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-26T17:29:11.456Z"
-    },
-    {
-      "id": "rss_3675a30b4b764353",
-      "timestamp": 1795611777000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Oil rises after alleged Houthi attack on Saudi refinery - Yahoo Finance",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQUDVWb29kX0t0eEprd3VCQWtJTVU4ZmRDWmZ4bW84dGgwbnlLNzFlanZqdW40NVl6ajhFZjQ4VHJIZzlXVWtFSTZqRUxVX0J4bkdjUGppSDhpVjRYQ0ZEQ2ZSd2hnUnZZOXN5ejdVWmZKWTNYZHZHRjE2T2NJeHNwTWdvQ0tKNUlEeU1IYQ?oc=5\" target=\"_blank\">Oil rises after alleged Houthi attack on Saudi refinery</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUDVWb29kX0t0eEprd3VCQWtJTVU4ZmRDWmZ4bW84dGgwbnlLNzFlanZqdW40NVl6ajhFZjQ4VHJIZzlXVWtFSTZqRUxVX0J4bkdjUGppSDhpVjRYQ0ZEQ2ZSd2hnUnZZOXN5ejdVWmZKWTNYZHZHRjE2T2NJeHNwTWdvQ0tKNUlEeU1IYQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-25T15:15:03.856Z"
     }
   ]
 }
