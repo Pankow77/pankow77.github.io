@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-30T09:05:28.707Z",
+  "last_fetch": "2026-12-30T09:32:44.231Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -44,6 +44,27 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-30T06:40:24.263Z"
+    },
+    {
+      "id": "rss_4b4139dbfa99067a",
+      "timestamp": 1798600649000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Houthis demand evacuation of Saudi Arabia's Red Sea ports - Israel National News",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PVkI5Z3NIR3BvdUNrZXR2ZWVkUGtUSDZqaHVSX3FHRVpJcFZDSkZ1VWpMSWNuWWRBZ0d4SU9vUy1Zam81SnF4WUNjOXJpbmtMcXpYd3B2ek9hdw?oc=5\" target=\"_blank\">Houthis demand evacuation of Saudi Arabia's Red Sea ports</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Israel National News</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PVkI5Z3NIR3BvdUNrZXR2ZWVkUGtUSDZqaHVSX3FHRVpJcFZDSkZ1VWpMSWNuWWRBZ0d4SU9vUy1Zam81SnF4WUNjOXJpbmtMcXpYd3B2ek9hdw?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-30T09:32:43.035Z"
     },
     {
       "id": "rss_c5b12055d8cfd118",
@@ -11016,27 +11037,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-25T23:42:43.085Z"
-    },
-    {
-      "id": "rss_bd6c49d8c1d22237",
-      "timestamp": 1795642920000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Loud explosions rock Riyadh as Houthis attack Saudi ports - Middle East Eye",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOQjByX1BDT2k0SkpyMlo2X3FPbEFnR0sxM2lmMUZOZk5tc1FzR3djTmNDLVRZS25wZVBwcld6dkZQdHZHOE9CcHBfYVR2RXZYY1QwWDdtTDdYQzlSM2dGcVd0U2V2dFAxVmJLc0Q2Xy1GamdldzZOaWZwOWtKSjJNbDNJR1E2enI1SU10cA?oc=5\" target=\"_blank\">Loud explosions rock Riyadh as Houthis attack Saudi ports</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Middle East Eye</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQjByX1BDT2k0SkpyMlo2X3FPbEFnR0sxM2lmMUZOZk5tc1FzR3djTmNDLVRZS25wZVBwcld6dkZQdHZHOE9CcHBfYVR2RXZYY1QwWDdtTDdYQzlSM2dGcVd0U2V2dFAxVmJLc0Q2Xy1GamdldzZOaWZwOWtKSjJNbDNJR1E2enI1SU10cA?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-26T06:34:39.491Z"
     }
   ]
 }
