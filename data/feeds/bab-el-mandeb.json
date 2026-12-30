@@ -1,8 +1,31 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-30T11:32:44.545Z",
+  "last_fetch": "2026-12-30T12:06:51.792Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_c79f929b29ec0572",
+      "timestamp": 1798617862000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "warning",
+      "intensity": 2,
+      "text_summary": "Tanker hit at Jizan as Houthis renew threat to Saudi Red Sea ports - Lloyd's List",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxORllpY2t6YTBGeklkYk01cTlqcWNudk9BY01jUVZTNS1sSkVZb211UlFQQW94N2dLZWEwV1A1QklCbF9SaS1UR1RUUHpzZWFneHh0eWt6MGdCbGJ0X282S1F2N0tNVlhBYWN5NlBaTFFrYW5pcXhWZWI5ZWJCVDk3dUJmMGlUY0I4S3BHM2ZoWTZzZnp4bkUwa0RLRVJJQWRoeTVTTmJB?oc=5\" target=\"_blank\">Tanker hit at Jizan as Houthis renew threat to Saudi Red Sea ports</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Lloyd's List</font>",
+      "tags": [
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORllpY2t6YTBGeklkYk01cTlqcWNudk9BY01jUVZTNS1sSkVZb211UlFQQW94N2dLZWEwV1A1QklCbF9SaS1UR1RUUHpzZWFneHh0eWt6MGdCbGJ0X282S1F2N0tNVlhBYWN5NlBaTFFrYW5pcXhWZWI5ZWJCVDk3dUJmMGlUY0I4S3BHM2ZoWTZzZnp4bkUwa0RLRVJJQWRoeTVTTmJB?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-30T12:06:50.476Z"
+    },
     {
       "id": "rss_1191df1acfd7144a",
       "timestamp": 1798614375000,
@@ -11013,30 +11036,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-26T06:34:40.667Z"
-    },
-    {
-      "id": "rss_3dd40594b50326bb",
-      "timestamp": 1795644253000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "defensive",
-      "intensity": 2,
-      "text_summary": "Saudi-led coalition intercepts 2 Houthi ballistic missiles launched toward Riyadh - Anadolu Ajansı",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxOX3U4ZTVSSG5aVzZIZ3N1T2JLcmlCU0R2WFRXWm83cDlxd1VENkJEREtNUFNMYS1lQ09vQ1FHeGx1YXF2eDROYVhEUEd2eXh0WkJtZW4xNzd4ZEN6c0lNOGZTdGFGWUdZSEtua0Uxb3dNc051bHc0UkFZQ1NpcnVMUTJfM3ItZm1ZY1k1ek1fM0lmbXRENnNkMDNkZTBnRVVyMU1LWkJMWElQdFlxZlFMRWlWenZJRGozYjdvQUlKckZTekxp?oc=5\" target=\"_blank\">Saudi-led coalition intercepts 2 Houthi ballistic missiles launched toward Riyadh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anadolu Ajansı</font>",
-      "tags": [
-        "missile",
-        "coalition"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX3U4ZTVSSG5aVzZIZ3N1T2JLcmlCU0R2WFRXWm83cDlxd1VENkJEREtNUFNMYS1lQ09vQ1FHeGx1YXF2eDROYVhEUEd2eXh0WkJtZW4xNzd4ZEN6c0lNOGZTdGFGWUdZSEtua0Uxb3dNc051bHc0UkFZQ1NpcnVMUTJfM3ItZm1ZY1k1ek1fM0lmbXRENnNkMDNkZTBnRVVyMU1LWkJMWElQdFlxZlFMRWlWenZJRGozYjdvQUlKckZTekxp?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-25T23:42:43.085Z"
     }
   ]
 }
