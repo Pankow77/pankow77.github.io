@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-30T15:04:27.963Z",
+  "last_fetch": "2026-12-30T15:32:29.039Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -132,6 +132,27 @@
       "confidence": 0.48,
       "source_weight": 0.8,
       "fetched_at": "2026-12-30T05:05:20.211Z"
+    },
+    {
+      "id": "rss_75343e6acfef6662",
+      "timestamp": 1798585834000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Houthis call for evacuation of all Saudi Red Sea ports after strike said to kill 37 - The Times of Israel",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxOS25raE5BemlJcTY3RkllZU9JX1p2OVpUUnJnM1ZON1ZWa2dxdC0yZ2xWNXhSaTZaWHIxcTBwdm5XS2lld3ZWWmtqczhvRW1fYTVETkRGa042dUo2ZUdvT0VweVpFOWNPY2RzSWZoZjQ1eFBCdTRLZkRQejVDaWJJSEg2MzBWRENGSDdldlZYaHJ5cUFHYmNFQUkyTUc3UkZtNHVKVmI2c19NZnNueEdPclU4VVI1T09UaGhRY1VpZi1SSEZ1c2hvTg?oc=5\" target=\"_blank\">Houthis call for evacuation of all Saudi Red Sea ports after strike said to kill 37</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Times of Israel</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOS25raE5BemlJcTY3RkllZU9JX1p2OVpUUnJnM1ZON1ZWa2dxdC0yZ2xWNXhSaTZaWHIxcTBwdm5XS2lld3ZWWmtqczhvRW1fYTVETkRGa042dUo2ZUdvT0VweVpFOWNPY2RzSWZoZjQ1eFBCdTRLZkRQejVDaWJJSEg2MzBWRENGSDdldlZYaHJ5cUFHYmNFQUkyTUc3UkZtNHVKVmI2c19NZnNueEdPclU4VVI1T09UaGhRY1VpZi1SSEZ1c2hvTg?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-30T15:32:27.644Z"
     },
     {
       "id": "rss_c35b7e40414a10f6",
@@ -11015,27 +11036,6 @@
       "confidence": 0.48,
       "source_weight": 0.8,
       "fetched_at": "2026-11-25T23:42:43.085Z"
-    },
-    {
-      "id": "rss_69c7beae73b582d0",
-      "timestamp": 1795648371000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 2,
-      "text_summary": "Houthi strike on Riyadh's financial hub wounds 11 in third attack within three weeks - Latin Times",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTkxyUi1mM3Jxa3dfVzZxUktXQzJ2b2xyak81RWh6X0R5TTFqWWQ0LXhOdThCLV9MZm1pNG1xVnNWQ0JETEhzLUF5d0NMRk5wVEJ1elpqOW1uU3RvMENWX3k3RmRnV1QtTkVXLTA5ZjZzMlBEcHdqeTNBdUVJeFpmaGpfNE4xdzVfeTZB?oc=5\" target=\"_blank\">Houthi strike on Riyadh's financial hub wounds 11 in third attack within three weeks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Latin Times</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTkxyUi1mM3Jxa3dfVzZxUktXQzJ2b2xyak81RWh6X0R5TTFqWWQ0LXhOdThCLV9MZm1pNG1xVnNWQ0JETEhzLUF5d0NMRk5wVEJ1elpqOW1uU3RvMENWX3k3RmRnV1QtTkVXLTA5ZjZzMlBEcHdqeTNBdUVJeFpmaGpfNE4xdzVfeTZB?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-25T23:42:43.086Z"
     }
   ]
 }
