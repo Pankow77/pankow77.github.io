@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-30T18:33:37.851Z",
+  "last_fetch": "2026-12-30T19:04:07.477Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_895ba1cff50b6853",
+      "timestamp": 1798657295000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Two killed, dozens injured in Houthi attacks on Taiz - Anadolu Ajansı",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOR0pEV0hsVkhnbXVIUldtN2dQWFlSUk5wMS1RWUtRVldfZ2dRUmw1dU9SSTRqUHlUdDhXcEQ5MllEa01CWl9WbWxubEFPR0gtdk94SVE3clktNjNYOGxYSUFOQy1aQ2RiN2FNTDBBRlZrWDAtaXFVRnpXUFJyM24xQUR2ejc4MVdvVGpPc0FOTUNYM3Z6RG1nclBmcGg?oc=5\" target=\"_blank\">Two killed, dozens injured in Houthi attacks on Taiz</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anadolu Ajansı</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR0pEV0hsVkhnbXVIUldtN2dQWFlSUk5wMS1RWUtRVldfZ2dRUmw1dU9SSTRqUHlUdDhXcEQ5MllEa01CWl9WbWxubEFPR0gtdk94SVE3clktNjNYOGxYSUFOQy1aQ2RiN2FNTDBBRlZrWDAtaXFVRnpXUFJyM24xQUR2ejc4MVdvVGpPc0FOTUNYM3Z6RG1nclBmcGg?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-30T19:04:06.117Z"
+    },
     {
       "id": "rss_5546135113d4d1e9",
       "timestamp": 1798649768000,
@@ -11019,27 +11040,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-26T17:29:11.456Z"
-    },
-    {
-      "id": "rss_8ef3535575b1a430",
-      "timestamp": 1795651292000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 2,
-      "text_summary": "Houthi militia threatens all Saudi ports on the Red Sea as Hodeidah bombed - Riviera Maritime Media",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZVJJdlZiSjhQSmIzZEhubFJXUmxvdFZuUlFGRXkyZVJVajd0MHFZMGh1OUU2cVpsenl6emFNSFFLU3N4T0EwWmFYYVJsbVZ3YlF0TWpGS0VERlFPd3VXLUJ3MlFlM2VnTXMtLUhBOU9vb01sNlIxYlN4NXBxb3d0THY1a0pFaTRNaWxWcUU1WlJScGgxOE5hRXp0UDlqSFhuYkxBWjZPRTB3elNmTlpOTTRhUEQ2TlVOTHg5ZktsYkI?oc=5\" target=\"_blank\">Houthi militia threatens all Saudi ports on the Red Sea as Hodeidah bombed</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Riviera Maritime Media</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZVJJdlZiSjhQSmIzZEhubFJXUmxvdFZuUlFGRXkyZVJVajd0MHFZMGh1OUU2cVpsenl6emFNSFFLU3N4T0EwWmFYYVJsbVZ3YlF0TWpGS0VERlFPd3VXLUJ3MlFlM2VnTXMtLUhBOU9vb01sNlIxYlN4NXBxb3d0THY1a0pFaTRNaWxWcUU1WlJScGgxOE5hRXp0UDlqSFhuYkxBWjZPRTB3elNmTlpOTTRhUEQ2TlVOTHg5ZktsYkI?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-26T06:34:39.492Z"
     }
   ]
 }
