@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-30T12:06:51.792Z",
+  "last_fetch": "2026-12-30T12:35:56.726Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -25,6 +25,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-30T12:06:50.476Z"
+    },
+    {
+      "id": "rss_a25a98a51604dcf3",
+      "timestamp": 1798614532000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Houthis attack tanker after Saudis target shipping in port bombardment - TradeWinds News",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOdlJwNXBxNUk1dGp2NWk1dG11SDJpTVpvUzNjdU9MX2Y0dlh6VHNCc0tLQWhTOUZ5U1otMVdSeU16T08tRGRZWHcxbEExa0NvQ1BBbnJFblZuQzU5bjJPb2t0RThRaU91RUY0OVF5Q1YxUzZnNlljTjZHREo3ZUxVNFZFdmo5QkhUSVZTM2ZhSzlwMkNIVlhjZ2JVWjNWWGhBeEpfZ0xoOEE0QTZWU1FQczJhYWVaYUFuMElPVDVn?oc=5\" target=\"_blank\">Houthis attack tanker after Saudis target shipping in port bombardment</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradeWinds News</font>",
+      "tags": [
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdlJwNXBxNUk1dGp2NWk1dG11SDJpTVpvUzNjdU9MX2Y0dlh6VHNCc0tLQWhTOUZ5U1otMVdSeU16T08tRGRZWHcxbEExa0NvQ1BBbnJFblZuQzU5bjJPb2t0RThRaU91RUY0OVF5Q1YxUzZnNlljTjZHREo3ZUxVNFZFdmo5QkhUSVZTM2ZhSzlwMkNIVlhjZ2JVWjNWWGhBeEpfZ0xoOEE0QTZWU1FQczJhYWVaYUFuMElPVDVn?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-30T12:35:55.376Z"
     },
     {
       "id": "rss_1191df1acfd7144a",
@@ -11013,29 +11036,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-25T23:42:43.086Z"
-    },
-    {
-      "id": "rss_0eda7df5b09e63e0",
-      "timestamp": 1795646258000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Red Sea War Insurance Costs Rise After Houthi Blockade, Sources Say - EnergyNow.com",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxON0NERGpwbGs2bFVWUG04cXBHQkd5NEptTkFmLW5lSnBwdko0UEVNMnpFUkd2UFBVVGJzUmpCX1hmbWtyNnlYWmp4Wm1aVkRGZHhHT082a29fSlduT0VncmQ4RFhRR0kzMU9McmR4NzFfZk5BR3lScEpoTDZ6cko2QlZTeGNackZSeDdPRVd1TDZOQzl5LVFVSzRydWpuQQ?oc=5\" target=\"_blank\">Red Sea War Insurance Costs Rise After Houthi Blockade, Sources Say</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EnergyNow.com</font>",
-      "tags": [
-        "insurance"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxON0NERGpwbGs2bFVWUG04cXBHQkd5NEptTkFmLW5lSnBwdko0UEVNMnpFUkd2UFBVVGJzUmpCX1hmbWtyNnlYWmp4Wm1aVkRGZHhHT082a29fSlduT0VncmQ4RFhRR0kzMU9McmR4NzFfZk5BR3lScEpoTDZ6cko2QlZTeGNackZSeDdPRVd1TDZOQzl5LVFVSzRydWpuQQ?oc=5",
-      "feed_id": "gn-shipping-redsea",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-26T06:34:40.667Z"
     }
   ]
 }
