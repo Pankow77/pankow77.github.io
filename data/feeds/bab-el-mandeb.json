@@ -1,8 +1,31 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-30T16:32:49.074Z",
+  "last_fetch": "2026-12-30T17:04:08.405Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_5546135113d4d1e9",
+      "timestamp": 1798649768000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Civilians killed and injured in Houthi missile attack on Taiz neighbourhood - سانا",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZbVIzZjBpZ0F1VGh1OFdvcDBZYjBOeFBxdURINEV4S3hjUkZIZWhRTF9wb1o4VVg4M1pkNmZTMFlvVndmOWpEcWdIbUQwcE5U?oc=5\" target=\"_blank\">Civilians killed and injured in Houthi missile attack on Taiz neighbourhood</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">سانا</font>",
+      "tags": [
+        "missile"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZbVIzZjBpZ0F1VGh1OFdvcDBZYjBOeFBxdURINEV4S3hjUkZIZWhRTF9wb1o4VVg4M1pkNmZTMFlvVndmOWpEcWdIbUQwcE5U?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-30T17:04:06.936Z"
+    },
     {
       "id": "rss_29e905cfe0045355",
       "timestamp": 1798646160000,
@@ -11017,27 +11040,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-26T06:34:39.492Z"
-    },
-    {
-      "id": "rss_004295fc8ff8f4cd",
-      "timestamp": 1795651200000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Watch Oil Prices Rise as Houthis Attack Two Saudi Ports on Red Sea - Bloomberg.com",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPMGxmNWpoU2REQ2tGWWdWT3BEcUtvMm9PMTl3U0hkSTlKeWhDZkJnUDIwMkFPMEF5ZnNYdzl4OW5idWJaVVpfNUpmYVEzaG1majIzU1FWbWZRME00dnFCMFg1SHd5c3hCRW1CbWs2OU9KSXBDdGFFUEdydUtXS1VldGNzNkJmTlRQbGQ1d2hWR241RW4tcnVtT0ZGcUtMakdDbzRxdmczVFZ6VHNualE?oc=5\" target=\"_blank\">Watch Oil Prices Rise as Houthis Attack Two Saudi Ports on Red Sea</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMGxmNWpoU2REQ2tGWWdWT3BEcUtvMm9PMTl3U0hkSTlKeWhDZkJnUDIwMkFPMEF5ZnNYdzl4OW5idWJaVVpfNUpmYVEzaG1majIzU1FWbWZRME00dnFCMFg1SHd5c3hCRW1CbWs2OU9KSXBDdGFFUEdydUtXS1VldGNzNkJmTlRQbGQ1d2hWR241RW4tcnVtT0ZGcUtMakdDbzRxdmczVFZ6VHNualE?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-27T01:07:00.964Z"
     }
   ]
 }
