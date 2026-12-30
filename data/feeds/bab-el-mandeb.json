@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-30T16:05:20.388Z",
+  "last_fetch": "2026-12-30T16:32:49.074Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -25,6 +25,27 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-30T16:05:19.021Z"
+    },
+    {
+      "id": "rss_74417b5d7040ee0e",
+      "timestamp": 1798642502000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Houthi health ministry says Saudi airstrike kills 12 in southern Yemen - Middle East Online",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNRnV0NndJejM0ZkctZGdwVXNyYXNCaEEtdld4M0kwaWdnSDhwVFAzdjdNd0NqNTVHTVRBdFlqWUZIU013TDBsN3VSNjMzSC1SUENxdElRX2NrWFh3aWdEZWF0VXU4bFB2WEdxZ0gwSUM4QlhLR0hFMHIwOWdOVU5GWVI0aFp3OUZJYXFHcWRFRFJyX1owSllTWE9UT25PeDY2SzhB?oc=5\" target=\"_blank\">Houthi health ministry says Saudi airstrike kills 12 in southern Yemen</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Middle East Online</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRnV0NndJejM0ZkctZGdwVXNyYXNCaEEtdld4M0kwaWdnSDhwVFAzdjdNd0NqNTVHTVRBdFlqWUZIU013TDBsN3VSNjMzSC1SUENxdElRX2NrWFh3aWdEZWF0VXU4bFB2WEdxZ0gwSUM4QlhLR0hFMHIwOWdOVU5GWVI0aFp3OUZJYXFHcWRFRFJyX1owSllTWE9UT25PeDY2SzhB?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-30T16:32:47.720Z"
     },
     {
       "id": "rss_c79f929b29ec0572",
@@ -11017,27 +11038,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-27T01:07:00.964Z"
-    },
-    {
-      "id": "rss_a097588c321a4ce9",
-      "timestamp": 1795650344000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Houthis Launch Retaliatory Attacks on Two Saudi Ports on Red Sea - Bloomberg",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOR1VYSkV6czVycUFWd0t1bDdZMWhuY05hV3RuYjhjVnhrSXZfdXBfd1VDRjZzaFJOYnlGNDhiWDhIeTBIQV9oMGZOaTJQNmlMdll1a285bDkyYmgyVEVvTkVfcG5XNEV2Nzg5d19VbzBlTmxBeE1YeWgzd0ZwWHR3REYwTzBXS1dyc3l6R3FGUVdxU29objAwM1o3Zl9MdjJBRzN5Y3BBMjVrR0o1TkswQXRxMjkydw?oc=5\" target=\"_blank\">Houthis Launch Retaliatory Attacks on Two Saudi Ports on Red Sea</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR1VYSkV6czVycUFWd0t1bDdZMWhuY05hV3RuYjhjVnhrSXZfdXBfd1VDRjZzaFJOYnlGNDhiWDhIeTBIQV9oMGZOaTJQNmlMdll1a285bDkyYmgyVEVvTkVfcG5XNEV2Nzg5d19VbzBlTmxBeE1YeWgzd0ZwWHR3REYwTzBXS1dyc3l6R3FGUVdxU29objAwM1o3Zl9MdjJBRzN5Y3BBMjVrR0o1TkswQXRxMjkydw?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-26T17:29:11.456Z"
     }
   ]
 }
