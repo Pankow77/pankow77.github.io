@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-30T06:08:01.337Z",
+  "last_fetch": "2026-12-30T06:40:25.927Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_d2b97e4adcfb5c0f",
+      "timestamp": 1798611684000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Bangladesh condemns Houthi attack on Riyadh - The Business Standard",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc3oxUUtEaFVBVERlOHVHay1Ua0p2ZzBzVTJyaktyWFlaY1Q3TjEyTERKRkpuTG9RYnlkSzN2U2ZURjZaYTd4MXU3bTJRQkNlVDlubzAyYkdMbjRtM1lfSzZ6YTRib2FDOVNqU09wSk5hT3BrM3oyNUFhRXQ2V05hNUpwakdBY0FwczNF?oc=5\" target=\"_blank\">Bangladesh condemns Houthi attack on Riyadh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Business Standard</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc3oxUUtEaFVBVERlOHVHay1Ua0p2ZzBzVTJyaktyWFlaY1Q3TjEyTERKRkpuTG9RYnlkSzN2U2ZURjZaYTd4MXU3bTJRQkNlVDlubzAyYkdMbjRtM1lfSzZ6YTRib2FDOVNqU09wSk5hT3BrM3oyNUFhRXQ2V05hNUpwakdBY0FwczNF?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-30T06:40:24.263Z"
+    },
     {
       "id": "rss_c5b12055d8cfd118",
       "timestamp": 1798598042000,
@@ -11016,27 +11037,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-25T23:42:43.086Z"
-    },
-    {
-      "id": "rss_05c498dcc7f682ca",
-      "timestamp": 1795627864000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Türkiye 'strongly' condemns Houthi militia attack on Riyadh financial district - TRT World",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5bWVaME1LS2FadDh0OTNJcjJtdUdQOWU0ZVFmUE0tUFdoOWl0ZU4tZkJYeWZQVTJxVnBab2doVms4MFF0ZFp5Y0VtVEdjMC1ON0VadEtCWUE?oc=5\" target=\"_blank\">Türkiye 'strongly' condemns Houthi militia attack on Riyadh financial district</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TRT World</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5bWVaME1LS2FadDh0OTNJcjJtdUdQOWU0ZVFmUE0tUFdoOWl0ZU4tZkJYeWZQVTJxVnBab2doVms4MFF0ZFp5Y0VtVEdjMC1ON0VadEtCWUE?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-25T23:42:43.085Z"
     }
   ]
 }
