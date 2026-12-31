@@ -1,8 +1,31 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-31T08:06:15.778Z",
+  "last_fetch": "2026-12-31T08:32:35.581Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_0bbfc35abf2a1563",
+      "timestamp": 1798700759000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "warning",
+      "intensity": 2,
+      "text_summary": "Yemen's Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile - The Express Tribune",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTFNWemhBMFVWTFJzUzVYN2YxSnN0UkljN3MtVFZTYmdaYlFRZWFDMmF2MTlNRWUySzM3Y0I5dzcxWi1vYng2b0swZ1J3bFc4UVV6Y1M1YTZXU3h0d3JZRTZOb2F6Y3JVVkFiQWhOekxLX00tVG0zWE9fckdiSXpsY2g2VjlxSUdLTURiSWtNQVRDSW9DelhibE9xQWdwQmVNVWdaR01jX1gzSURKQTlmdVVQQmYzZmVFNzhN0gHDAUFVX3lxTE4tUkdJWktubjRXNlFwOVUyWjd1RVNRRTgyVWVGLU9uU0ZDcFBxNGM4bk5sb2NwZm81Q2JrQnVHM29hb2plZms1RFFXaU9xeWhuXzFhTE00YTdXM3BfeVZ3bjE0Skg1TGpTMDg5dWxld1NiNWtMckY0dmFsLTB0QjFidGZCeGhtWGd6TlhmN1VJUF",
+      "tags": [
+        "missile"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTFNWemhBMFVWTFJzUzVYN2YxSnN0UkljN3MtVFZTYmdaYlFRZWFDMmF2MTlNRWUySzM3Y0I5dzcxWi1vYng2b0swZ1J3bFc4UVV6Y1M1YTZXU3h0d3JZRTZOb2F6Y3JVVkFiQWhOekxLX00tVG0zWE9fckdiSXpsY2g2VjlxSUdLTURiSWtNQVRDSW9DelhibE9xQWdwQmVNVWdaR01jX1gzSURKQTlmdVVQQmYzZmVFNzhN0gHDAUFVX3lxTE4tUkdJWktubjRXNlFwOVUyWjd1RVNRRTgyVWVGLU9uU0ZDcFBxNGM4bk5sb2NwZm81Q2JrQnVHM29hb2plZms1RFFXaU9xeWhuXzFhTE00YTdXM3BfeVZ3bjE0Skg1TGpTMDg5dWxld1NiNWtMckY0dmFsLTB0QjFidGZCeGhtWGd6TlhmN1VJUFN6cHJfUVpjWTFHQmJHSGI4eVVVdTJrcXYydEd2SlZwMEdUZy1nRTgzRVVLRUcyd1piQQ?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-31T08:32:34.195Z"
+    },
     {
       "id": "rss_6a4b141c47b89f88",
       "timestamp": 1798690860000,
@@ -11019,27 +11042,6 @@
       "confidence": 0.48,
       "source_weight": 0.8,
       "fetched_at": "2026-11-27T01:07:00.962Z"
-    },
-    {
-      "id": "rss_a170c1db00c279d5",
-      "timestamp": 1795724921000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Two Italians killed in Houthi attack on Kuwait - Middle East Online",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE4wMWdqaVE3SGFJeGl3bmJETWN2cVU2UVE1bTBNR1FjckZnZV9iTlFFVnkxckxvajd0eVRFMFNsUGJzdHlsd280cmZ6Tm4yVENNeUEyNzJGbjNBdHdCRS1VWG9FVTdaeC10Xzd2cWVrWkN2NWtrRkMyV0lpZ0pfc1k?oc=5\" target=\"_blank\">Two Italians killed in Houthi attack on Kuwait</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Middle East Online</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wMWdqaVE3SGFJeGl3bmJETWN2cVU2UVE1bTBNR1FjckZnZV9iTlFFVnkxckxvajd0eVRFMFNsUGJzdHlsd280cmZ6Tm4yVENNeUEyNzJGbjNBdHdCRS1VWG9FVTdaeC10Xzd2cWVrWkN2NWtrRkMyV0lpZ0pfc1k?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-27T01:07:00.964Z"
     }
   ]
 }
