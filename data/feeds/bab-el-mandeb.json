@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-31T08:32:35.581Z",
+  "last_fetch": "2026-12-31T09:05:20.771Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -69,6 +69,27 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-31T02:06:40.539Z"
+    },
+    {
+      "id": "rss_bd84fc3c83a83763",
+      "timestamp": 1798680189000,
+      "source": "OSINT",
+      "actor": "other",
+      "action_type": "warning",
+      "intensity": 2,
+      "text_summary": "Explosion heard in Saudi capital after aerial threat alert - Gulf News",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNcFlUSzBIOHBwUGowUW43VnB3MjNMMEdBQWlja2F2SDJNcVZ5VlJhOElyVUdzMEQtNzlsUml4LTA4YmJWYzFKZzZqYlloQmt5LTM0ZkFSWTl2eF80RGw4YzdOTG1HSU1IbkJncmhUdzJnNm53MENrZ3NiZnljU3FFZGExMzdUVkY3ZVY4WUFiWDBnY1hzb3N3WW1Ca2JIX21vNTJtNXFkZkt3SThP0gHCAUFVX3lxTE9LZ1B6S21DcFZXbi1hOUIxSUM1VnB5a2hVdUItOUd2T2xnTFdKVVZzZ3VjTktOQWRkbGRYeE9Telg5aE9BT3lKUS0tblZlaXRiUExKM1g2ZkpSM21KdW9Zd3dNZGJPQ29mbG1YM3JTWWJpLXhUR203UmdKcWoxUXpQdTFseG1aV1d5a21CQUVjQ1p1OGJXLTlncl9MYzgyMG",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcFlUSzBIOHBwUGowUW43VnB3MjNMMEdBQWlja2F2SDJNcVZ5VlJhOElyVUdzMEQtNzlsUml4LTA4YmJWYzFKZzZqYlloQmt5LTM0ZkFSWTl2eF80RGw4YzdOTG1HSU1IbkJncmhUdzJnNm53MENrZ3NiZnljU3FFZGExMzdUVkY3ZVY4WUFiWDBnY1hzb3N3WW1Ca2JIX21vNTJtNXFkZkt3SThP0gHCAUFVX3lxTE9LZ1B6S21DcFZXbi1hOUIxSUM1VnB5a2hVdUItOUd2T2xnTFdKVVZzZ3VjTktOQWRkbGRYeE9Telg5aE9BT3lKUS0tblZlaXRiUExKM1g2ZkpSM21KdW9Zd3dNZGJPQ29mbG1YM3JTWWJpLXhUR203UmdKcWoxUXpQdTFseG1aV1d5a21CQUVjQ1p1OGJXLTlncl9MYzgyMGRJdHRneGhrVWlVcFJfZFpLcy1XWUI4eEFEb0E2WjZnOGNB?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-31T09:05:19.470Z"
     },
     {
       "id": "rss_488fc8e654f29923",
@@ -11021,27 +11042,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-27T01:07:00.963Z"
-    },
-    {
-      "id": "rss_37555cdb394a6528",
-      "timestamp": 1795725528000,
-      "source": "Al Jazeera",
-      "actor": "other",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Attack on Saudi’s Jazan refinery kills one person, disrupts operations - Al Jazeera",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNUGZnZjhfSVBOMkp2VnNxeTh6ZHVxQmQ4X09jMnFmMFg1VUlhQ3RSTlVUN09RZEZpUlZFeV96MlpENFFwTHhoS0dEWTk5Q0U0Y2F0QS1Zb0Q0amNWMkw3cEs3S0d3Rml4QTV0ZExPXzVBaVRaTkZHVUpmYVVIbVk2SGtkcWtJLXVTUkk4Y2gxelVuUGtnU1BxM0gtN2J6ZF92SnJvczdjaGQxQkZad0RzZF9pb9IBuAFBVV95cUxPbDVuYThMckJDbU1vT3VsN21LaEc5ZVVQZVZKUjZzMWQ3UnlhbmxQZlZkVzdFUWZFbzVEZ1FkZ3hJSFMzY1dHRzdkYUF4MDIxOEpNckdiZHpHTXIxWGxQb3hHbFBGZ3VEZjdPZXBPVWJEejNFaHMzaVpBeER5aEZKYzZlVFVWSEVnLWpsSHA3cTBvY0pqM3YySX",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUGZnZjhfSVBOMkp2VnNxeTh6ZHVxQmQ4X09jMnFmMFg1VUlhQ3RSTlVUN09RZEZpUlZFeV96MlpENFFwTHhoS0dEWTk5Q0U0Y2F0QS1Zb0Q0amNWMkw3cEs3S0d3Rml4QTV0ZExPXzVBaVRaTkZHVUpmYVVIbVk2SGtkcWtJLXVTUkk4Y2gxelVuUGtnU1BxM0gtN2J6ZF92SnJvczdjaGQxQkZad0RzZF9pb9IBuAFBVV95cUxPbDVuYThMckJDbU1vT3VsN21LaEc5ZVVQZVZKUjZzMWQ3UnlhbmxQZlZkVzdFUWZFbzVEZ1FkZ3hJSFMzY1dHRzdkYUF4MDIxOEpNckdiZHpHTXIxWGxQb3hHbFBGZ3VEZjdPZXBPVWJEejNFaHMzaVpBeER5aEZKYzZlVFVWSEVnLWpsSHA3cTBvY0pqM3YySXRNZGxhS1hGN0Z0VEtBb3dPNnFwQ2JXWnA5TFl2dDNX?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.48,
-      "source_weight": 0.8,
-      "fetched_at": "2026-11-27T01:07:00.962Z"
     }
   ]
 }
