@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-31T19:32:43.036Z",
+  "last_fetch": "2026-12-31T20:04:29.427Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_040b3f768677c525",
+      "timestamp": 1798745214000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Yemeni parties demand UN action after Houthi attack kills two in Taiz - WINN FM",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxONnB6eHEwdE15Rmw2Y1gyQ3RaLWhCS0hlZkJiOXpXRkRCd1ZqOWIyeTJuM3lDSjVVU3B5TFRIZVBXQUNBRUNhc1FuaVd0TktZTndNdTdyY2FySE5kd3RwTGM5UmYtX1dWU3hGclpGaEM4SHljTWc4UGtZSmhFOFpMcjRwX0QwSGx5UnN2YktkWE91STBRRXVNTEN4MlRneC1Y?oc=5\" target=\"_blank\">Yemeni parties demand UN action after Houthi attack kills two in Taiz</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WINN FM</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONnB6eHEwdE15Rmw2Y1gyQ3RaLWhCS0hlZkJiOXpXRkRCd1ZqOWIyeTJuM3lDSjVVU3B5TFRIZVBXQUNBRUNhc1FuaVd0TktZTndNdTdyY2FySE5kd3RwTGM5UmYtX1dWU3hGclpGaEM4SHljTWc4UGtZSmhFOFpMcjRwX0QwSGx5UnN2YktkWE91STBRRXVNTEN4MlRneC1Y?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-31T20:04:27.844Z"
+    },
     {
       "id": "rss_2838abd5672106df",
       "timestamp": 1798738083000,
@@ -11022,27 +11043,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-29T20:04:58.552Z"
-    },
-    {
-      "id": "rss_be7a30253d625a3a",
-      "timestamp": 1795784924000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Arab Parliament condemns Houthi attack on Jazan oil refinery - Egyptian Gazette",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPWDZkZkhnVTA4cWVEQWRsZTIxWDdNd212SFJLVTFRa1dGQXhTSEVScHJQdFRfTHQ2RVdQNUhveGZjSFdLeEktVWxzaGV3OGVIQnRLeHVWWGJiRkxaZl9DMDBUVkhmZ1JLdVZjOWZOV2RfRDlPenpRWWgtbEdHaTk2djQxUzRFZGFua1ktaHBJZjBIMm5OUlZBSFBNUEk?oc=5\" target=\"_blank\">Arab Parliament condemns Houthi attack on Jazan oil refinery</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Egyptian Gazette</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWDZkZkhnVTA4cWVEQWRsZTIxWDdNd212SFJLVTFRa1dGQXhTSEVScHJQdFRfTHQ2RVdQNUhveGZjSFdLeEktVWxzaGV3OGVIQnRLeHVWWGJiRkxaZl9DMDBUVkhmZ1JLdVZjOWZOV2RfRDlPenpRWWgtbEdHaTk2djQxUzRFZGFua1ktaHBJZjBIMm5OUlZBSFBNUEk?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-27T19:18:20.808Z"
     }
   ]
 }
