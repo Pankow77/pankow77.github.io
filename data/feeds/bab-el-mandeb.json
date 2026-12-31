@@ -1,8 +1,31 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-31T07:05:17.757Z",
+  "last_fetch": "2026-12-31T07:32:54.052Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_6a4b141c47b89f88",
+      "timestamp": 1798690860000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Bangladesh condemns Houthi missile attack on Riyadh that killed two, including a Bangladeshi national - Times of Oman",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdTQ3aHJYT0ttMGc1dzZRS3FxVWdqd3lEYTEtOHhjSV94Nm91dGJodGxHc1RIOVRJdkJqdXlYeml6b3pfVTNYejlZYlIzQ3FINEk4QjJFS3NZdXV1NFhMV0JpSHl2NFZvT0diRnRqbUhIdjZFWElFMnJsV19FZzNJdTFuU1hlT0EtVS0tM3Y0NkhZNEtPUmZoX2I2dkcxUEtkcWJxU3ZTUVJWQW93c005bFRldDByZ3k5eEVtNjJNdV9WMnE0ZHR0UHQtbUJxTXZUUVd4VkFB?oc=5\" target=\"_blank\">Bangladesh condemns Houthi missile attack on Riyadh that killed two, including a Bangladeshi national</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">",
+      "tags": [
+        "missile"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdTQ3aHJYT0ttMGc1dzZRS3FxVWdqd3lEYTEtOHhjSV94Nm91dGJodGxHc1RIOVRJdkJqdXlYeml6b3pfVTNYejlZYlIzQ3FINEk4QjJFS3NZdXV1NFhMV0JpSHl2NFZvT0diRnRqbUhIdjZFWElFMnJsV19FZzNJdTFuU1hlT0EtVS0tM3Y0NkhZNEtPUmZoX2I2dkcxUEtkcWJxU3ZTUVJWQW93c005bFRldDByZ3k5eEVtNjJNdV9WMnE0ZHR0UHQtbUJxTXZUUVd4VkFB?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-31T07:32:52.939Z"
+    },
     {
       "id": "rss_69b142f381c74baa",
       "timestamp": 1798682706000,
@@ -11012,27 +11035,6 @@
         "geo"
       ],
       "article_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wMWdqaVE3SGFJeGl3bmJETWN2cVU2UVE1bTBNR1FjckZnZV9iTlFFVnkxckxvajd0eVRFMFNsUGJzdHlsd280cmZ6Tm4yVENNeUEyNzJGbjNBdHdCRS1VWG9FVTdaeC10Xzd2cWVrWkN2NWtrRkMyV0lpZ0pfc1k?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-27T01:07:00.964Z"
-    },
-    {
-      "id": "rss_35181781e5916c7f",
-      "timestamp": 1795720740000,
-      "source": "OSINT",
-      "actor": "other",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Worker killed, several others injured in attack on Saudi Arabia’s Jazan oil refinery - Middle East Monitor",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNcUVYcjB6QmVjbU5MT0NOQThiYWVXNkNFN05fNTdKVkk3clNFMEIweTZrbkdjOHZ0dHRFUGlOY0hXNkFlVTMzNmctcEhIQzVVRE80dEhwR2RYaVdGbU9KOGQ4ek1GOHdUZHFLVUtwSU15clhJZWV6TjN3YnFtWFFYc1pmWnZybmx4MnpkY3ZKVW8yVnlRaUhFMkc2OE1tTkg3VjlfN0l3ejM3cEhMZno0Qy1aejFKcVN5dDR5TklXQ0NHVVNC0gHKAUFVX3lxTE5WVWRnUWR1eHgyRTNtOEx2NlhKN1ZvN2VBVUJYdnBYajdEaGp6QXpTMjc0amdleHNmYzNGQ1k5YzFlcG1ud2Yzc2ZlcWtZcnhJdFpZRFN2dTNVazd6NkJpTFUzS0dJY3BXd0VRSEdOcHQzNmhudkpYeFVlVm1MLWgwTE9YODNyRE",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcUVYcjB6QmVjbU5MT0NOQThiYWVXNkNFN05fNTdKVkk3clNFMEIweTZrbkdjOHZ0dHRFUGlOY0hXNkFlVTMzNmctcEhIQzVVRE80dEhwR2RYaVdGbU9KOGQ4ek1GOHdUZHFLVUtwSU15clhJZWV6TjN3YnFtWFFYc1pmWnZybmx4MnpkY3ZKVW8yVnlRaUhFMkc2OE1tTkg3VjlfN0l3ejM3cEhMZno0Qy1aejFKcVN5dDR5TklXQ0NHVVNC0gHKAUFVX3lxTE5WVWRnUWR1eHgyRTNtOEx2NlhKN1ZvN2VBVUJYdnBYajdEaGp6QXpTMjc0amdleHNmYzNGQ1k5YzFlcG1ud2Yzc2ZlcWtZcnhJdFpZRFN2dTNVazd6NkJpTFUzS0dJY3BXd0VRSEdOcHQzNmhudkpYeFVlVm1MLWgwTE9YODNyREk0bUVPWS00eTMtbXlSUlAwNFVReVhQQnViUFpqMWphd3RURVVkQUtQcDljXy1MOFZma1ExNGwybXp0Q09jdUFjWWc?oc=5",
       "feed_id": "gn-redsea-houthi",
       "origin": "rss",
       "confidence": 0.3,
