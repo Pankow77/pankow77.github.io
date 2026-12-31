@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-31T14:32:34.186Z",
+  "last_fetch": "2026-12-31T15:04:15.889Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_d0ad2e3950b89743",
+      "timestamp": 1798729035000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Yemeni forces say they repelled Houthi attack in Taiz, report 764 strikes - Arab News",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeWVJenNjY3VRbDlMR1FySEx0ME9PTm9tYzhncDlrY1R3amtacjlFbGVvNHFPc1ExVWFTdGZEQ2pMTHV1dEJJY2hiYlM1RnVPMDZLc1Y5ZXQ1TERqSU43TVZGczlFeDZ3UmtYd1JZYy1sVlBtcjBsZW9uRXhPRFlKRjctVV9sYnlaN1Fvb2JiN1BDZXltbnN6TW9uU0VBNHp5RTh5NFNFNDZIN1NrdERVNmJjeXFtMkxC?oc=5\" target=\"_blank\">Yemeni forces say they repelled Houthi attack in Taiz, report 764 strikes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Arab News</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeWVJenNjY3VRbDlMR1FySEx0ME9PTm9tYzhncDlrY1R3amtacjlFbGVvNHFPc1ExVWFTdGZEQ2pMTHV1dEJJY2hiYlM1RnVPMDZLc1Y5ZXQ1TERqSU43TVZGczlFeDZ3UmtYd1JZYy1sVlBtcjBsZW9uRXhPRFlKRjctVV9sYnlaN1Fvb2JiN1BDZXltbnN6TW9uU0VBNHp5RTh5NFNFNDZIN1NrdERVNmJjeXFtMkxC?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-31T15:04:14.359Z"
+    },
     {
       "id": "rss_7fc8f4f6d3acb953",
       "timestamp": 1798726398000,
@@ -199,6 +220,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-30T22:04:05.974Z"
+    },
+    {
+      "id": "rss_a5efdcb1e33a0c7d",
+      "timestamp": 1798659600000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Dhaka condemns Houthi missile attack in Riyadh - New Age BD",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQX2djXzhiX1htdEJLMkVmOXh4ZVJmMjZZS1Y2QVY3UmU4QjQ2NXFMeGxSX2dBLS1FRmJiRU5PRmVILW9zWTN3UFRoWXNoV3g4QlY4N3YzLVlPeU5wQkF2U1Y4RmpRWkp3aHNnaERkVnZNMmVyVVVxYW4xOXhsYVRYUkNMYnJtR0lROEFwUnBIcVVGcGFYWlFoY3JXWmxONlpu?oc=5\" target=\"_blank\">Dhaka condemns Houthi missile attack in Riyadh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">New Age BD</font>",
+      "tags": [
+        "missile"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX2djXzhiX1htdEJLMkVmOXh4ZVJmMjZZS1Y2QVY3UmU4QjQ2NXFMeGxSX2dBLS1FRmJiRU5PRmVILW9zWTN3UFRoWXNoV3g4QlY4N3YzLVlPeU5wQkF2U1Y4RmpRWkp3aHNnaERkVnZNMmVyVVVxYW4xOXhsYVRYUkNMYnJtR0lROEFwUnBIcVVGcGFYWlFoY3JXWmxONlpu?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-31T15:04:14.360Z"
     },
     {
       "id": "rss_85861420d40c8e33",
@@ -10995,52 +11039,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-27T19:18:20.808Z"
-    },
-    {
-      "id": "rss_2d210533b60bb3c3",
-      "timestamp": 1795766400000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 2,
-      "text_summary": "Houthis threaten to expand Red Sea attacks, and claim strike on Saudi oil tanker - Shipping Telegraph",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPTEptY3B2MHNCbGhpblpmZ2lXd3FXVjAzSTBIMlByTlNxRFU0ZVNkQUp4ekd5cE10bmlzRnc5WTB2cUY2aldIelFxN0xWc0pYR1hCSXJ0RWFocXdCTDFNc0R1ZnJLcURBTUNsRy1fdTg2UTFzOGF1a1dLTmJFTERTckkwS0xsSWRTWW8zN1l4cHFpUXBrOFZBZXZvTUFGYm9uZTBXWDRjRDBwZTd0MUJHclFPbnFHTVFJSjdQZEN0SExjbUVvTFE?oc=5\" target=\"_blank\">Houthis threaten to expand Red Sea attacks, and claim strike on Saudi oil tanker</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Shipping Telegraph</font>",
-      "tags": [
-        "shipping"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTEptY3B2MHNCbGhpblpmZ2lXd3FXVjAzSTBIMlByTlNxRFU0ZVNkQUp4ekd5cE10bmlzRnc5WTB2cUY2aldIelFxN0xWc0pYR1hCSXJ0RWFocXdCTDFNc0R1ZnJLcURBTUNsRy1fdTg2UTFzOGF1a1dLTmJFTERTckkwS0xsSWRTWW8zN1l4cHFpUXBrOFZBZXZvTUFGYm9uZTBXWDRjRDBwZTd0MUJHclFPbnFHTVFJSjdQZEN0SExjbUVvTFE?oc=5",
-      "feed_id": "gn-shipping-redsea",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-29T13:32:39.657Z"
-    },
-    {
-      "id": "rss_b905ca07d9770700",
-      "timestamp": 1795766400000,
-      "source": "OSINT",
-      "actor": "other",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "EU reinforces Red Sea naval mission with strategic Djibouti deal | Hellenic shipping news - Shipping Telegraph",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPMm1oMm9vbkM3cU52cjlwb1BTWktoMS11SW1XWlJaZThLZ0ZKSXVxTnNDRmpoUkVTNjIzX3dyclNJdFJiQ3VzYkNVaWZla203aHN3ZzFuMmVvM2g2Y0RFMkRQR3FteGcxSDNXUmQxWHJIR3FXNEdyMnAzaUthTDZtVHZRV05LRkoxMGlyeUNneWNaV0N0TmlUWW83YjF6Sm1vRUw4bHlhWkh6NXNpeUkySjByVzQ3VV9aSnc?oc=5\" target=\"_blank\">EU reinforces Red Sea naval mission with strategic Djibouti deal | Hellenic shipping news</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Shipping Telegraph</font>",
-      "tags": [
-        "shipping"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMm1oMm9vbkM3cU52cjlwb1BTWktoMS11SW1XWlJaZThLZ0ZKSXVxTnNDRmpoUkVTNjIzX3dyclNJdFJiQ3VzYkNVaWZla203aHN3ZzFuMmVvM2g2Y0RFMkRQR3FteGcxSDNXUmQxWHJIR3FXNEdyMnAzaUthTDZtVHZRV05LRkoxMGlyeUNneWNaV0N0TmlUWW83YjF6Sm1vRUw4bHlhWkh6NXNpeUkySjByVzQ3VV9aSnc?oc=5",
-      "feed_id": "gn-eunavfor-aspides",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-29T16:32:48.557Z"
     }
   ]
 }
