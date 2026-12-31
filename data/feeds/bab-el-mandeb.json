@@ -1,8 +1,31 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-31T14:04:35.435Z",
+  "last_fetch": "2026-12-31T14:32:34.186Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_7fc8f4f6d3acb953",
+      "timestamp": 1798726398000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Saudi-led coalition warns of Houthi naval mines in southern Red Sea - The Jerusalem Post",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxLWp6QnNVOXRlVHBmSGJTLUtxbXRGd3lhdS1ORXYyQUt6Yl9iZHpHTS1HanQwTmM4MktOblExVjNWSEVwbHZCZmt5M1hsZFFrSm9laG1EdTBBZUUx?oc=5\" target=\"_blank\">Saudi-led coalition warns of Houthi naval mines in southern Red Sea</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Jerusalem Post</font>",
+      "tags": [
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxLWp6QnNVOXRlVHBmSGJTLUtxbXRGd3lhdS1ORXYyQUt6Yl9iZHpHTS1HanQwTmM4MktOblExVjNWSEVwbHZCZmt5M1hsZFFrSm9laG1EdTBBZUUx?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-31T14:32:32.903Z"
+    },
     {
       "id": "rss_d761f986ecfe39b4",
       "timestamp": 1798721981000,
@@ -11018,30 +11041,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-29T16:32:48.557Z"
-    },
-    {
-      "id": "rss_ecd6f7f81f985dbd",
-      "timestamp": 1795758850000,
-      "source": "OSINT",
-      "actor": "iran",
-      "action_type": "strike",
-      "intensity": 2,
-      "text_summary": "Iran’s Araghchi assures Kuwait Tehran was not behind drone attack, offers joint probe - Muslim Network TV",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPMXpyRTZhNTl1dTYwaEttWVNEZTRYdjVIbEhTdHJyTEg2XzE4a21ULUtoU3dHd2lmcWtBdGdMWVFnOEVJc1F1RjZuZnZkaHlQVFhHUk55Z1VXMkVhR0JfUE5fOTdUb2E3QXA1bXdNcGdhOEZSMU1zNUY2aDJrWlFTRGVwS2l1Qm9IbHl0cFdiS2hBVlI0QmZXRXlMNDJhRDM3NHZPYm9pclJMQjBxV1BKMzB2WTBsSU1HVHI5R3lGSVJiempC?oc=5\" target=\"_blank\">Iran’s Araghchi assures Kuwait Tehran was not behind drone attack, offers joint probe</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Muslim Network TV</font>",
-      "tags": [
-        "iran-proxy",
-        "drone"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMXpyRTZhNTl1dTYwaEttWVNEZTRYdjVIbEhTdHJyTEg2XzE4a21ULUtoU3dHd2lmcWtBdGdMWVFnOEVJc1F1RjZuZnZkaHlQVFhHUk55Z1VXMkVhR0JfUE5fOTdUb2E3QXA1bXdNcGdhOEZSMU1zNUY2aDJrWlFTRGVwS2l1Qm9IbHl0cFdiS2hBVlI0QmZXRXlMNDJhRDM3NHZPYm9pclJMQjBxV1BKMzB2WTBsSU1HVHI5R3lGSVJiempC?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-27T09:53:58.435Z"
     }
   ]
 }
