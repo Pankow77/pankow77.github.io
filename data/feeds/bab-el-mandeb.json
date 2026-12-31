@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-31T15:04:15.889Z",
+  "last_fetch": "2026-12-31T15:32:30.128Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -394,6 +394,50 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-30T21:04:24.484Z"
+    },
+    {
+      "id": "rss_ac7ae94e513ff4d0",
+      "timestamp": 1798640830000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "warning",
+      "intensity": 2,
+      "text_summary": "Houthi warning to Saudi ports raises Red Sea shipping fears - Gulf News",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPckp3ejUyZ2Q4ZW9IX3FmcmdLV1ljSm9FR1NvU21YRjRGZDZob2hSaDN4TkFtcEVyUXZSOGd5bktZdlVVLW1xb1lkOHN6ZGF0TjBrNmdPQVZwVmJxR0VaUWE2Ty1BRkQxQ2RONk8zcUJGdTdKZElhbWJTWXpTdlppTHdYNVZiRVFEYWU3NnIzN3I3WmtFbk1BdEg2WG11WF9VaWUyZU92dU1GWDlrb1HSAcMBQVVfeXFMTWN4cHF1c1ZnVVhKUkFFWEhpU1dJYkdlYUJKUWg4RHJSTUlId0hteDZxUTFvZkJFb0hHSkJZSk1sT2JKOFpPNzhpM2xhTnYwb0U0T0w5Q1BIU2s2Ti1ZakduT2RHWndaa01FbGpMNTh4UVU3eVdMQTFGajBfSXN2WDNpOFUyYmxRb2NBcEJXbHZPSFlLWXJpQ29YRTJTaV",
+      "tags": [
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPckp3ejUyZ2Q4ZW9IX3FmcmdLV1ljSm9FR1NvU21YRjRGZDZob2hSaDN4TkFtcEVyUXZSOGd5bktZdlVVLW1xb1lkOHN6ZGF0TjBrNmdPQVZwVmJxR0VaUWE2Ty1BRkQxQ2RONk8zcUJGdTdKZElhbWJTWXpTdlppTHdYNVZiRVFEYWU3NnIzN3I3WmtFbk1BdEg2WG11WF9VaWUyZU92dU1GWDlrb1HSAcMBQVVfeXFMTWN4cHF1c1ZnVVhKUkFFWEhpU1dJYkdlYUJKUWg4RHJSTUlId0hteDZxUTFvZkJFb0hHSkJZSk1sT2JKOFpPNzhpM2xhTnYwb0U0T0w5Q1BIU2s2Ti1ZakduT2RHWndaa01FbGpMNTh4UVU3eVdMQTFGajBfSXN2WDNpOFUyYmxRb2NBcEJXbHZPSFlLWXJpQ29YRTJTaVFlNVFqLTg5N2lNUWl5NXhyVjJ2UzZvQlNaNC1rREgwRFF6dFln?oc=5",
+      "feed_id": "gn-shipping-redsea",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-31T15:32:30.122Z"
+    },
+    {
+      "id": "rss_97c4b2ce853ae766",
+      "timestamp": 1798622732000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "claim",
+      "intensity": 2,
+      "text_summary": "Houthis Claim Attacks On Saudi Energy Facilities, Threaten Red Sea Ports - Arise News",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPcEduc0FCa0pDQktrSzgwU291QzBRTk5JMllWbHFfTUdOM1h5UWlyVjBnbDFsZzdmN3RGNEx3Zmtra2d0QndqSmRNZkdBYVJiUTJpbzJSR0FWVk5GeUtyVUNTUHJ3MDZHRk1BdmV5dWt3cldEaWRObVhKOEw0TjNoZkJ1SlNxWWtpWUJ4YTFkVlR6eDlxdWlUYg?oc=5\" target=\"_blank\">Houthis Claim Attacks On Saudi Energy Facilities, Threaten Red Sea Ports</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Arise News</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcEduc0FCa0pDQktrSzgwU291QzBRTk5JMllWbHFfTUdOM1h5UWlyVjBnbDFsZzdmN3RGNEx3Zmtra2d0QndqSmRNZkdBYVJiUTJpbzJSR0FWVk5GeUtyVUNTUHJ3MDZHRk1BdmV5dWt3cldEaWRObVhKOEw0TjNoZkJ1SlNxWWtpWUJ4YTFkVlR6eDlxdWlUYg?oc=5",
+      "feed_id": "gn-shipping-redsea",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-31T15:32:30.122Z"
     },
     {
       "id": "rss_c79f929b29ec0572",
@@ -1044,6 +1088,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-28T05:05:49.813Z"
+    },
+    {
+      "id": "rss_ec62121031fe08a2",
+      "timestamp": 1798432142000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Yemen’s Red Sea Fuel Imports Fell 70 Percent Amid Houthi Shipping War, Study Says - The Defense Post",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPTndjOUVDRXhsYzBPTVNhTmQtWXJEQ3AtUFRhUDkyUXlXUHFFZWpMdVFLTE9BbFlHclhEWXdVbzRDeWZVOTM3Z2pLQlliTl85UzlTU3FjUUstREQ1SlhNYXNVcjBSTzI1Y2EwNjFheF85eVJhY2ZTWDlSeW8tRlRxM1p5T0dGNkJ0Slc0WmNEM3lSMDNnN1BRUG0tbkxxcThhcXh6dldPeHFPaHpEQzZFNnMzTVowbmp6a1E?oc=5\" target=\"_blank\">Yemen’s Red Sea Fuel Imports Fell 70 Percent Amid Houthi Shipping War, Study Says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Defense Post</font>",
+      "tags": [
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTndjOUVDRXhsYzBPTVNhTmQtWXJEQ3AtUFRhUDkyUXlXUHFFZWpMdVFLTE9BbFlHclhEWXdVbzRDeWZVOTM3Z2pLQlliTl85UzlTU3FjUUstREQ1SlhNYXNVcjBSTzI1Y2EwNjFheF85eVJhY2ZTWDlSeW8tRlRxM1p5T0dGNkJ0Slc0WmNEM3lSMDNnN1BRUG0tbkxxcThhcXh6dldPeHFPaHpEQzZFNnMzTVowbmp6a1E?oc=5",
+      "feed_id": "gn-shipping-redsea",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-31T15:32:30.121Z"
     },
     {
       "id": "rss_7b988291e139eb59",
@@ -10973,72 +11040,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-27T19:18:20.807Z"
-    },
-    {
-      "id": "rss_32212f3a40f1c427",
-      "timestamp": 1795769295000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Houthi Attack on Saudi Refinery Sparks Fresh Rally in Global Crude Oil Prices - ChemAnalyst",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPWWVENUxIX1NQQmtZZXRsamtWVTh3UTNPUndKWk5EazJzZTNYbkNvWWJydFRCN3I2YkYwRmZEVzhYYXBKTzRRUk1Ua21IUDgxalR6RmdTTHQ1TVp6dk91QkFaU3J4WnktZ1BLTk9FRXJHRHRWZDBDcGZKazZJNC15QldCTkNPTTJYeG1fVGdqa1Z5OVdrNzZoYm42dEliTXFVbTlPeHNvNXF0cUNremc?oc=5\" target=\"_blank\">Houthi Attack on Saudi Refinery Sparks Fresh Rally in Global Crude Oil Prices</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ChemAnalyst</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWWVENUxIX1NQQmtZZXRsamtWVTh3UTNPUndKWk5EazJzZTNYbkNvWWJydFRCN3I2YkYwRmZEVzhYYXBKTzRRUk1Ua21IUDgxalR6RmdTTHQ1TVp6dk91QkFaU3J4WnktZ1BLTk9FRXJHRHRWZDBDcGZKazZJNC15QldCTkNPTTJYeG1fVGdqa1Z5OVdrNzZoYm42dEliTXFVbTlPeHNvNXF0cUNremc?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-27T09:53:58.435Z"
-    },
-    {
-      "id": "rss_b4c7d08c4955b4a7",
-      "timestamp": 1795768068000,
-      "source": "OSINT",
-      "actor": "iran",
-      "action_type": "strike",
-      "intensity": 2,
-      "text_summary": "Watch Kuwait Says Iranian Drone Strike Kills Two as Houthi Attack Hits Jazan Refinery - Bloomberg.com",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOODcxN1l0OUZvOThDcDhLbFpkQW9lTVBrZVkxLS1NTjkxUXdqZ2U0X0lLRWJsUUFwR0J2UmQxTnZSa201OHFjd1lSdnlLS3p2VkY5VndneHU5WW5qZVV4UWxZUElJTkNQTHgyRUpMYThTNGI5cUcySTJvRThCdnBCVlBsaFdoVWtkaGNsOWFsNTM0ckMxV05SeA?oc=5\" target=\"_blank\">Watch Kuwait Says Iranian Drone Strike Kills Two as Houthi Attack Hits Jazan Refinery</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
-      "tags": [
-        "iran-proxy",
-        "drone"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOODcxN1l0OUZvOThDcDhLbFpkQW9lTVBrZVkxLS1NTjkxUXdqZ2U0X0lLRWJsUUFwR0J2UmQxTnZSa201OHFjd1lSdnlLS3p2VkY5VndneHU5WW5qZVV4UWxZUElJTkNQTHgyRUpMYThTNGI5cUcySTJvRThCdnBCVlBsaFdoVWtkaGNsOWFsNTM0ckMxV05SeA?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-27T09:53:58.434Z"
-    },
-    {
-      "id": "rss_fea78a4f341fe8f3",
-      "timestamp": 1795766580000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 2,
-      "text_summary": "Deadly Houthi Strike at Jazan Refinery Halts Some Operations - Rigzone",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNNlZPcHJ4Si1xRElrcUtzLVVFbnJSYjVOdjR3TWxENDdQSW8wUnpjUXZORHFPR2hzMGYxSUJrd290UzVWbTJkdmhUcTNTbmxBVEc3T2ZxNVQzcy1JeVAtMlpEbXVPOVVZcmFQRldmZXhfTTRmMzFZSzNvZC1ZQ0czaGUyUGIzZzJpem9KbFA5em1va1RfdVFvS2dBZlFZa0NZZDZYcmJSYWFCUHIxVjFuRnRPLXhNc1N6VkQ5OUVWUQ?oc=5\" target=\"_blank\">Deadly Houthi Strike at Jazan Refinery Halts Some Operations</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Rigzone</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNlZPcHJ4Si1xRElrcUtzLVVFbnJSYjVOdjR3TWxENDdQSW8wUnpjUXZORHFPR2hzMGYxSUJrd290UzVWbTJkdmhUcTNTbmxBVEc3T2ZxNVQzcy1JeVAtMlpEbXVPOVVZcmFQRldmZXhfTTRmMzFZSzNvZC1ZQ0czaGUyUGIzZzJpem9KbFA5em1va1RfdVFvS2dBZlFZa0NZZDZYcmJSYWFCUHIxVjFuRnRPLXhNc1N6VkQ5OUVWUQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-27T19:18:20.808Z"
     }
   ]
 }
