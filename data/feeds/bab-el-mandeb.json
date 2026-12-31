@@ -1,8 +1,29 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-31T01:05:19.098Z",
+  "last_fetch": "2026-12-31T02:06:41.905Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_69b142f381c74baa",
+      "timestamp": 1798682706000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Middle East conflict: Houthis continue attacks on Saudi Arabia - thenationalnews.com",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPeThWM1Iwc25LTEdqMHNWYndIUzZFQWtjUTNkaDJfNkY2Z3huaHMwLWVBNWZadUx3T0lYNlR4Zzh3ZGg5cE0zbXZHSHpDc196anRZUjVzV3lwM3VCVG42SVY0U0NLVHp0NUxxdzdKQnZUdGt1ZExGVDlfZzdVZWlIZmFGV0VXMHVQR3lkMEZWY00ydw?oc=5\" target=\"_blank\">Middle East conflict: Houthis continue attacks on Saudi Arabia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">thenationalnews.com</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeThWM1Iwc25LTEdqMHNWYndIUzZFQWtjUTNkaDJfNkY2Z3huaHMwLWVBNWZadUx3T0lYNlR4Zzh3ZGg5cE0zbXZHSHpDc196anRZUjVzV3lwM3VCVG42SVY0U0NLVHp0NUxxdzdKQnZUdGt1ZExGVDlfZzdVZWlIZmFGV0VXMHVQR3lkMEZWY00ydw?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-31T02:06:40.539Z"
+    },
     {
       "id": "rss_5606f5d19fe4a54a",
       "timestamp": 1798670460000,
@@ -11019,29 +11040,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-26T17:29:11.457Z"
-    },
-    {
-      "id": "rss_c97fc36635558d10",
-      "timestamp": 1795706940000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Houthi attack targets oil refinery in southwestern Saudi Arabia: Coalition - Middle East Monitor",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSDRtbmd0dkVXbU5qRjFhRXJfWElrMGZsSHBzTVpJUkhCaUJ5akVjbVZYQkVhbE82X3BzRkpMZWRzNS1Gck9YUF96NjBxTkJjR3pvU1JBQnN4V0pnMERKdGtYaU9PNlJTSFRXNmJDMktvR2h5YlJSS3FMUVR4RWlVYVBvMWJHdF96dUFCUDJFRnpraTRiNkFqaFU1VExVY1cxYk10QkZrQWlvSk9uREdmRExvUVJ5blZv0gG-AUFVX3lxTE9sc25oeUhiSUZhcTFnbWNuU1NXQlZZRmh3MXN3Q2YxLWRoQlpqTXFrZUZ5MzZ5RFlva1oxRUxBSkFiZGM0TmVsdmI3VEZ2aG1TVXNlS1BCZGRGS3VuR042LXN5dVpKczFpVkFXaEN0QWZ0MnFUT2NHMldBWUR2TkN5ZmplOGxjUmNrcTExQlRzLW5GRz",
-      "tags": [
-        "coalition"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSDRtbmd0dkVXbU5qRjFhRXJfWElrMGZsSHBzTVpJUkhCaUJ5akVjbVZYQkVhbE82X3BzRkpMZWRzNS1Gck9YUF96NjBxTkJjR3pvU1JBQnN4V0pnMERKdGtYaU9PNlJTSFRXNmJDMktvR2h5YlJSS3FMUVR4RWlVYVBvMWJHdF96dUFCUDJFRnpraTRiNkFqaFU1VExVY1cxYk10QkZrQWlvSk9uREdmRExvUVJ5blZv0gG-AUFVX3lxTE9sc25oeUhiSUZhcTFnbWNuU1NXQlZZRmh3MXN3Q2YxLWRoQlpqTXFrZUZ5MzZ5RFlva1oxRUxBSkFiZGM0TmVsdmI3VEZ2aG1TVXNlS1BCZGRGS3VuR042LXN5dVpKczFpVkFXaEN0QWZ0MnFUT2NHMldBWUR2TkN5ZmplOGxjUmNrcTExQlRzLW5GRzFoVGVQWWFSU2h6YW9LdzliUVN4LXlRSVY4NTdxVXVTS3hqNjNIR0dkTlE?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-26T17:29:11.456Z"
     }
   ]
 }
