@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-31T20:04:29.427Z",
+  "last_fetch": "2026-12-31T20:32:38.067Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -23,6 +23,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-31T20:04:27.844Z"
+    },
+    {
+      "id": "rss_d0b8eb572042365c",
+      "timestamp": 1798738264000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "deployment",
+      "intensity": 2,
+      "text_summary": "Coalition flags new Red Sea hazard as Houthis deploy drifting naval mines - Baird Maritime",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxOSk53QzZ4ald0a3BHcUZYZFhkYVYwRk9RRVRHdGZsV2FXMEFERUlYczhWajAtejRJa2dqWjFDeVdpOFViQ0E1b0w4R240NGxhQ054RzlORnhkekFBTHpJYzJUN2lmeW9DTDM3UEZBSUszMnp5LVpYOWRjRUFJNnNzQ3R4ZjlEVDQ4T0lhQ2FaWjQ3MTdwMnNEeFpFT3hLNGJNZHJYdTY0a2ZWTkpCU3pfMDNXbjR5SjdVMHVvMW9QVTVEWG4yQzR1SEhscHRPNWM?oc=5\" target=\"_blank\">Coalition flags new Red Sea hazard as Houthis deploy drifting naval mines</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baird Maritime</font>",
+      "tags": [
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSk53QzZ4ald0a3BHcUZYZFhkYVYwRk9RRVRHdGZsV2FXMEFERUlYczhWajAtejRJa2dqWjFDeVdpOFViQ0E1b0w4R240NGxhQ054RzlORnhkekFBTHpJYzJUN2lmeW9DTDM3UEZBSUszMnp5LVpYOWRjRUFJNnNzQ3R4ZjlEVDQ4T0lhQ2FaWjQ3MTdwMnNEeFpFT3hLNGJNZHJYdTY0a2ZWTkpCU3pfMDNXbjR5SjdVMHVvMW9QVTVEWG4yQzR1SEhscHRPNWM?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-31T20:32:36.635Z"
     },
     {
       "id": "rss_2838abd5672106df",
@@ -11022,27 +11045,6 @@
       "confidence": 0.48,
       "source_weight": 0.8,
       "fetched_at": "2026-11-28T02:04:43.672Z"
-    },
-    {
-      "id": "rss_ce9908b36b858c1d",
-      "timestamp": 1795794960000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Signs of strain appear on Saudi economy after Houthi attacks - The Telegraph",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQS0RMMW5wQ1ZmNmlmQXdPN3FOeER4SkptMzF0cE5wODVxa094T2E1UDRTd1dhOXRIVGxKRlNoWlJVQVlDVXZUY2RNNjBXdTRmbV9sazRJeXM3Q2pta1Y0Yi1JMVI0WTVGUllESUFUYjd6YmN4RDBkYnVZMThNcW1reGR4dVFYX1JJazJ0NWZIV0lfbTlWU1pMZXlWNTNhcDlYbEE?oc=5\" target=\"_blank\">Signs of strain appear on Saudi economy after Houthi attacks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Telegraph</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS0RMMW5wQ1ZmNmlmQXdPN3FOeER4SkptMzF0cE5wODVxa094T2E1UDRTd1dhOXRIVGxKRlNoWlJVQVlDVXZUY2RNNjBXdTRmbV9sazRJeXM3Q2pta1Y0Yi1JMVI0WTVGUllESUFUYjd6YmN4RDBkYnVZMThNcW1reGR4dVFYX1JJazJ0NWZIV0lfbTlWU1pMZXlWNTNhcDlYbEE?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-29T20:04:58.552Z"
     }
   ]
 }
