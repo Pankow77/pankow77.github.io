@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-31T03:33:27.886Z",
+  "last_fetch": "2026-12-31T04:05:53.541Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -1128,6 +1128,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-27T17:03:50.554Z"
+    },
+    {
+      "id": "rss_420316e4282022e5",
+      "timestamp": 1798374703000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "defensive",
+      "intensity": 3,
+      "text_summary": "Arab states condemn Houthi missile attack on Riyadh after interception debris kills two women - アラブニュース",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZ000R2VVa2lDQXI0SG03WW9mUkQ0R190NHctaWt4bmU1VVdJdUNPcV9FVUZHempLYUlGblpTVmhYSWhPU0lMa2FKTHhiMEhOR01pcXMzSWhMOFpxTTdrMHFOYm9OVHVfdVBsamN3WDVVT0Z1NTRsMVpPQnkxOE9uUTBiSldoQXkxLTJ6VHA0Z1hqc2NnYW1RWEZReHp1SGt5MXRMMnVEQ0tLd3YtaC1vank1SF82Vi1Cdm9ROUp2TVFTY0xkYlVlWXQwN2VUTkM0WGtYVkFlUDI?oc=5\" target=\"_blank\">Arab states condemn Houthi missile attack on Riyadh after interception debris kills two women</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">アラブニュ",
+      "tags": [
+        "missile"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZ000R2VVa2lDQXI0SG03WW9mUkQ0R190NHctaWt4bmU1VVdJdUNPcV9FVUZHempLYUlGblpTVmhYSWhPU0lMa2FKTHhiMEhOR01pcXMzSWhMOFpxTTdrMHFOYm9OVHVfdVBsamN3WDVVT0Z1NTRsMVpPQnkxOE9uUTBiSldoQXkxLTJ6VHA0Z1hqc2NnYW1RWEZReHp1SGt5MXRMMnVEQ0tLd3YtaC1vank1SF82Vi1Cdm9ROUp2TVFTY0xkYlVlWXQwN2VUTkM0WGtYVkFlUDI?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-31T04:05:52.118Z"
     },
     {
       "id": "rss_3dabc06daf0b55ef",
@@ -11017,29 +11040,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-27T01:07:00.963Z"
-    },
-    {
-      "id": "rss_313a5a9fecbdeee2",
-      "timestamp": 1795710679000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Saudi coalition says Houthis attacked Aramco Jazan refinery - The Jerusalem Post",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EU3FJVnZUTnF1dk1zY295aktkbkprTTJ3cktIU1lfWHRBYWltV3lNeHlDRDI5RDc4bmV2V0J1dWJlZkdfV0ZNc2VoNXFIZ01scGRSWmx0NlEtRmZ4?oc=5\" target=\"_blank\">Saudi coalition says Houthis attacked Aramco Jazan refinery</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Jerusalem Post</font>",
-      "tags": [
-        "coalition"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EU3FJVnZUTnF1dk1zY295aktkbkprTTJ3cktIU1lfWHRBYWltV3lNeHlDRDI5RDc4bmV2V0J1dWJlZkdfV0ZNc2VoNXFIZ01scGRSWmx0NlEtRmZ4?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-26T17:29:11.456Z"
     }
   ]
 }
