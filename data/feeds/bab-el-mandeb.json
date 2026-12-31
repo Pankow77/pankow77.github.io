@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2026-12-31T03:05:53.724Z",
+  "last_fetch": "2026-12-31T03:33:27.886Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -23,6 +23,27 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-31T02:06:40.539Z"
+    },
+    {
+      "id": "rss_488fc8e654f29923",
+      "timestamp": 1798674298000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "warning",
+      "intensity": 2,
+      "text_summary": "Saudi Arabia briefly issues warning for Riyadh amid Houthi threat to strike commercial tower - Anadolu Ajansı",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYUFvd2lMVE5FWW80T0x0eDVzWkJ3OHZYSUxpZ291QV9OMkVYMDg4R1l1Y0tEcnlZbkg2b2pyRzEwb0o2OUpMTnNlSW1HdTczMFBiX2d0VW1lc2dkQkNfaEFLSy1iak93MVN0Yk82T3JLRWozbDUxMGp4dlpNVlFxVjdseTh4NVJaQ0RQZGpXN1JKUHYweVd0X0I4R2paeFUzSnpXMWtOdUZjVkFqeTJfNExiNWlCWXZQREZwOXFJT1dFX1ZHQlNuTzRxT2U0YjdSWXlB?oc=5\" target=\"_blank\">Saudi Arabia briefly issues warning for Riyadh amid Houthi threat to strike commercial tower</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anadolu Ajans",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYUFvd2lMVE5FWW80T0x0eDVzWkJ3OHZYSUxpZ291QV9OMkVYMDg4R1l1Y0tEcnlZbkg2b2pyRzEwb0o2OUpMTnNlSW1HdTczMFBiX2d0VW1lc2dkQkNfaEFLSy1iak93MVN0Yk82T3JLRWozbDUxMGp4dlpNVlFxVjdseTh4NVJaQ0RQZGpXN1JKUHYweVd0X0I4R2paeFUzSnpXMWtOdUZjVkFqeTJfNExiNWlCWXZQREZwOXFJT1dFX1ZHQlNuTzRxT2U0YjdSWXlB?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2026-12-31T03:33:26.616Z"
     },
     {
       "id": "rss_5606f5d19fe4a54a",
@@ -11019,27 +11040,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-26T17:29:11.456Z"
-    },
-    {
-      "id": "rss_f72a8fe379e6e877",
-      "timestamp": 1795707213000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "statement",
-      "intensity": 3,
-      "text_summary": "Houthi Attack on Jazan Refinery; Saudi Arabia Vows Retaliation - Yemen Online",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE11aVlzbFloV0JQVU50cXFGU2RZYjRuMDRLcnVvWEpPNXZCVllmbFBkLW9sd2RpaUJLcGRnTHhLRzRvWXBMZXZZOFJSdDc0d05W?oc=5\" target=\"_blank\">Houthi Attack on Jazan Refinery; Saudi Arabia Vows Retaliation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yemen Online</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE11aVlzbFloV0JQVU50cXFGU2RZYjRuMDRLcnVvWEpPNXZCVllmbFBkLW9sd2RpaUJLcGRnTHhLRzRvWXBMZXZZOFJSdDc0d05W?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-26T17:29:11.457Z"
     }
   ]
 }
