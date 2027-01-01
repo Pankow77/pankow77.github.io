@@ -1,8 +1,50 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2027-01-01T09:59:26.849Z",
+  "last_fetch": "2027-01-01T18:02:20.153Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_d7145770ca910bf0",
+      "timestamp": 1798812465000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 3,
+      "text_summary": "Houthi militia attack on mosque in Yemen's Taiz leaves multiple casualties - TRT World",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE9RNHY4eUJkTDc3Y3NBaEFfS1RCRUlNS1FraFkyV01Pam92YlVUdzlHd2N0YkVkYWpZLXRua1VXWWJXekw3OTJhQ05fRzUyZ0xGekpzZmVvaDU?oc=5\" target=\"_blank\">Houthi militia attack on mosque in Yemen's Taiz leaves multiple casualties</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TRT World</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9RNHY4eUJkTDc3Y3NBaEFfS1RCRUlNS1FraFkyV01Pam92YlVUdzlHd2N0YkVkYWpZLXRua1VXWWJXekw3OTJhQ05fRzUyZ0xGekpzZmVvaDU?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2027-01-01T18:02:18.667Z"
+    },
+    {
+      "id": "rss_bef2d3d3644ab7c8",
+      "timestamp": 1798798126000,
+      "source": "OSINT",
+      "actor": "other",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve - The New York Times",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNNGl3cFhTMlhCZmR3SFdwUzJobjhRYmNKY2EwbzZEUVZfTExSeE00MWp3S3lmMHZhSUpjQTlSN0pLTnNYWF9FOTZzTkp6QzEtTDNuYnZUTV9NTWRkRHJpekkwUmlNSzhlWDE3bEpSSDhwVlhfMmVlV3JabG1SMVp2dElURHBTSTNoMlRYNWkwR3BHNDhkaWc?oc=5\" target=\"_blank\">Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNGl3cFhTMlhCZmR3SFdwUzJobjhRYmNKY2EwbzZEUVZfTExSeE00MWp3S3lmMHZhSUpjQTlSN0pLTnNYWF9FOTZzTkp6QzEtTDNuYnZUTV9NTWRkRHJpekkwUmlNSzhlWDE3bEpSSDhwVlhfMmVlV3JabG1SMVp2dElURHBTSTNoMlRYNWkwR3BHNDhkaWc?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2027-01-01T18:02:18.668Z"
+    },
     {
       "id": "rss_08b1ef91c1dab780",
       "timestamp": 1798795321000,
@@ -986,6 +1028,29 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-29T08:32:58.415Z"
+    },
+    {
+      "id": "rss_42660e7fa1e77a94",
+      "timestamp": 1798517893000,
+      "source": "OSINT",
+      "actor": "iran",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Iran Update, December 28, 2026 - Institute for the Study of War",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxOV3RPV00waTVMY1NtLS1IYzNWWmtrR1BMWExqX2JjUTRRSmhtQWwwSFdibHBTcTdBOU42czA1RG4xaHRSQ3NXQ3ZERDhsdG5ldnZoX25tRzdDS2Q4MTdNSENGVVppMF9sNzNBOTVMNzYyc245NHg3T0NTS0NJMGFhaERsT0xtQQ?oc=5\" target=\"_blank\">Iran Update, December 28, 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Institute for the Study of War</font>",
+      "tags": [
+        "iran-proxy"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV3RPV00waTVMY1NtLS1IYzNWWmtrR1BMWExqX2JjUTRRSmhtQWwwSFdibHBTcTdBOU42czA1RG4xaHRSQ3NXQ3ZERDhsdG5ldnZoX25tRzdDS2Q4MTdNSENGVVppMF9sNzNBOTVMNzYyc245NHg3T0NTS0NJMGFhaERsT0xtQQ?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2027-01-01T18:02:18.669Z"
     },
     {
       "id": "rss_becbc382b77f8ddb",
@@ -10975,75 +11040,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-28T16:32:51.781Z"
-    },
-    {
-      "id": "rss_b57c43ad7644cba0",
-      "timestamp": 1795873495000,
-      "source": "OSINT",
-      "actor": "eunavfor",
-      "action_type": "statement",
-      "intensity": 2,
-      "text_summary": "Six armed pirates board merchant vessel in Gulf of Aden: EUNAVFOR - Roya News English",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQckxlOVBBRWhveFVIQVV4MEJickZ2Nzl2RlFrWVM5bnJxa1VId005bHUwMjN6TEpIWjUzRGtfT1lXZ2JLODVsTF95eDlrai12NjZScGlTRzgwYjAySjhxaERqRlg3cG9kZldNNVp6TGJmWFlZcVpiZjBsUGJnYmFhNU9LbUNNWWh1NHYyRVk1RGFVTV9JUTFjZlRWN0dEZGNnV0k0?oc=5\" target=\"_blank\">Six armed pirates board merchant vessel in Gulf of Aden: EUNAVFOR</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Roya News English</font>",
-      "tags": [
-        "shipping"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQckxlOVBBRWhveFVIQVV4MEJickZ2Nzl2RlFrWVM5bnJxa1VId005bHUwMjN6TEpIWjUzRGtfT1lXZ2JLODVsTF95eDlrai12NjZScGlTRzgwYjAySjhxaERqRlg3cG9kZldNNVp6TGJmWFlZcVpiZjBsUGJnYmFhNU9LbUNNWWh1NHYyRVk1RGFVTV9JUTFjZlRWN0dEZGNnV0k0?oc=5",
-      "feed_id": "gn-eunavfor-aspides",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-28T17:04:07.340Z"
-    },
-    {
-      "id": "rss_4e7222bec96dc270",
-      "timestamp": 1795859010000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "defensive",
-      "intensity": 2,
-      "text_summary": "Air defenses intercept Houthi ballistic missile targeting Saudi Arabia’s southern region - Arab News",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxOUmRDVXQzS2ZBQjM5NUtnVzhxOXFKcVF5ZC1zZ2c4R1dvU2xjaG9vbFNYZm9UanNJUHZJQlhsYW5mUWRmdzE4aE56WXR1ZW4wbnlvaFZvNmdiUUZUdHNXMm5aRkszX3loTlVkZ0daclA5Uk5yVTFWODBHYWgzX2xZaklCTlVENlpkb0g1YWdkcGRCcV9rSDNKb1JtN3hYMFFCcW5FSVE3STRWcW84RTE2WVluQTBldnZOdjJDRnNUMUstWlJmUXAzOWRQQWRwUQ?oc=5\" target=\"_blank\">Air defenses intercept Houthi ballistic missile targeting Saudi Arabia’s southern region</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Arab News</font>",
-      "tags": [
-        "missile"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUmRDVXQzS2ZBQjM5NUtnVzhxOXFKcVF5ZC1zZ2c4R1dvU2xjaG9vbFNYZm9UanNJUHZJQlhsYW5mUWRmdzE4aE56WXR1ZW4wbnlvaFZvNmdiUUZUdHNXMm5aRkszX3loTlVkZ0daclA5Uk5yVTFWODBHYWgzX2xZaklCTlVENlpkb0g1YWdkcGRCcV9rSDNKb1JtN3hYMFFCcW5FSVE3STRWcW84RTE2WVluQTBldnZOdjJDRnNUMUstWlJmUXAzOWRQQWRwUQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-28T11:32:49.398Z"
-    },
-    {
-      "id": "rss_bb8584f78df95e89",
-      "timestamp": 1795843889000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "strike",
-      "intensity": 2,
-      "text_summary": "Middle East latest: Saudi Arabia intercepts Houthi cruise missile launched at Riyadh - The National",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNT3ZyS1JmQzZjVFBiWkpZNnJoTkNBSlFkajR3THFUT0RieVFPTnVaOF9PdEU2aXU4LUFJUkExbks5dnp2WGFFRHFPVFpONEFZejVjWk1GUWdxSjBrZnlxb0JLUWZuR2x4MVdmb1R4TnhSSlpCS1N4c0p3TmZXbTdLU0V3MzFPVFV0cmxuUEtYVkNpQQ?oc=5\" target=\"_blank\">Middle East latest: Saudi Arabia intercepts Houthi cruise missile launched at Riyadh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The National</font>",
-      "tags": [
-        "missile"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT3ZyS1JmQzZjVFBiWkpZNnJoTkNBSlFkajR3THFUT0RieVFPTnVaOF9PdEU2aXU4LUFJUkExbks5dnp2WGFFRHFPVFpONEFZejVjWk1GUWdxSjBrZnlxb0JLUWZuR2x4MVdmb1R4TnhSSlpCS1N4c0p3TmZXbTdLU0V3MzFPVFV0cmxuUEtYVkNpQQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-28T07:32:47.213Z"
     }
   ]
 }
