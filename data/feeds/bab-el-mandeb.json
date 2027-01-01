@@ -1,8 +1,53 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2027-01-01T02:07:07.200Z",
+  "last_fetch": "2027-01-01T09:59:26.849Z",
   "epoch_count": 500,
   "epochs": [
+    {
+      "id": "rss_08b1ef91c1dab780",
+      "timestamp": 1798795321000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "Saudi-Led Coalition Clears 26 Suspected Houthi Naval Mines From Red Sea Shipping Routes - The Media Line",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY2J3NzRuRmdFaUpXUFp1RzJzbmFqcXEtbkNPMy1Jd2tsSXc3UTRGcGlmdDJiMlZ3RkFHX2xrUkdockdLMU5QUmlYZGhuSzI0TWdURk91MFVBMDNzenk1RWpSeUYxdWc0TGtjQmZKQ09adW1PQkpmWElyWks4Q0kxWjFlR21IVnZvOFU1bURjT2ZUT3lGbnhzNHVJMFkwX2E5aGJFbFhHMEFpaUhCd19CaXEtZGpLV2NSRVlRODZwMWc?oc=5\" target=\"_blank\">Saudi-Led Coalition Clears 26 Suspected Houthi Naval Mines From Red Sea Shipping Routes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Media Line</font>",
+      "tags": [
+        "shipping",
+        "coalition"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY2J3NzRuRmdFaUpXUFp1RzJzbmFqcXEtbkNPMy1Jd2tsSXc3UTRGcGlmdDJiMlZ3RkFHX2xrUkdockdLMU5QUmlYZGhuSzI0TWdURk91MFVBMDNzenk1RWpSeUYxdWc0TGtjQmZKQ09adW1PQkpmWElyWks4Q0kxWjFlR21IVnZvOFU1bURjT2ZUT3lGbnhzNHVJMFkwX2E5aGJFbFhHMEFpaUhCd19CaXEtZGpLV2NSRVlRODZwMWc?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2027-01-01T09:59:25.597Z"
+    },
+    {
+      "id": "rss_11e512dbd8af2816",
+      "timestamp": 1798791608000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Yemeni forces say they repelled Houthi attack in Taiz, report 764 strikes - アラブニュース",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeEhZd0pEZG9tSUJJT1RBVXp4NjlUZFpUcmNMWllrRFBQYUJTdEM2Nlc2Sl9LNmVRQUx0bWM1bDlUSWJnWDBjVkctNEVlem01bGV3alVQS2JUZVhGZk9xaDhuVzNUZnpXeER4Nkt0cW1YTkVmMDZRWkRnRDZJenZIbEhMdU1KWDU2S2YyR2xueUZxSnc3bE9NQjNkMnlGdWFzYmxob2RHSk1mUE4zZjY3WndaVzQyZVNmcUxJ?oc=5\" target=\"_blank\">Yemeni forces say they repelled Houthi attack in Taiz, report 764 strikes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">アラブニュース</font>",
+      "tags": [],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeEhZd0pEZG9tSUJJT1RBVXp4NjlUZFpUcmNMWllrRFBQYUJTdEM2Nlc2Sl9LNmVRQUx0bWM1bDlUSWJnWDBjVkctNEVlem01bGV3alVQS2JUZVhGZk9xaDhuVzNUZnpXeER4Nkt0cW1YTkVmMDZRWkRnRDZJenZIbEhMdU1KWDU2S2YyR2xueUZxSnc3bE9NQjNkMnlGdWFzYmxob2RHSk1mUE4zZjY3WndaVzQyZVNmcUxJ?oc=5",
+      "feed_id": "gn-redsea-houthi",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2027-01-01T09:59:25.597Z"
+    },
     {
       "id": "rss_838002fe1d64db74",
       "timestamp": 1798752698000,
@@ -10999,54 +11044,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-28T07:32:47.213Z"
-    },
-    {
-      "id": "rss_e937fe5f6c01729d",
-      "timestamp": 1795840452000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "defensive",
-      "intensity": 2,
-      "text_summary": "Saudis intercept Houthi cruise missile fired from Yemen in latest attack from Iran-backed group - The Jerusalem Post",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hWm5UOUp3blJaY0dNbzFPUEd3ekljYzhUanJQdmNaV29zWTdZY2xib3lUQ0J2eXVZNUxLYUo2cmRROGZib1hYdDhGQ1ZNSS0tX3JtRTRoaVJRbEli?oc=5\" target=\"_blank\">Saudis intercept Houthi cruise missile fired from Yemen in latest attack from Iran-backed group</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Jerusalem Post</font>",
-      "tags": [
-        "iran-proxy",
-        "missile"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hWm5UOUp3blJaY0dNbzFPUEd3ekljYzhUanJQdmNaV29zWTdZY2xib3lUQ0J2eXVZNUxLYUo2cmRROGZib1hYdDhGQ1ZNSS0tX3JtRTRoaVJRbEli?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-28T06:08:29.796Z"
-    },
-    {
-      "id": "rss_ad06e45207a31f2e",
-      "timestamp": 1795838979000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "defensive",
-      "intensity": 2,
-      "text_summary": "Saudi-led coalition intercepts Houthi cruise missile fired toward capital Riyadh - Anadolu Ajansı",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVm13eFdjV0FEcHZWZlJJcjBDN2FSNVlFQzFldFk4NGhzZzFEcHBXWWRlUzlOMndwdnVZOTl3bHZKRWttZVNrNnpKQUVsWDRONFJiS2Y0cjhrclBCRXN2Y3JJd1RGVkpOX1BLNTFicEVuSEpPWm9kbklsN25fYWFQZVdWXzlScTNpRzdXbWQ5M1ZRYlNsRWhSaDlGblN4cWtZcVBCQ2p5WFE4VndEQjRsYlhJWkF2dGpuVFRYRnZnVFVOQk0?oc=5\" target=\"_blank\">Saudi-led coalition intercepts Houthi cruise missile fired toward capital Riyadh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anadolu Ajansı</font>",
-      "tags": [
-        "missile",
-        "coalition"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVm13eFdjV0FEcHZWZlJJcjBDN2FSNVlFQzFldFk4NGhzZzFEcHBXWWRlUzlOMndwdnVZOTl3bHZKRWttZVNrNnpKQUVsWDRONFJiS2Y0cjhrclBCRXN2Y3JJd1RGVkpOX1BLNTFicEVuSEpPWm9kbklsN25fYWFQZVdWXzlScTNpRzdXbWQ5M1ZRYlNsRWhSaDlGblN4cWtZcVBCQ2p5WFE4VndEQjRsYlhJWkF2dGpuVFRYRnZnVFVOQk0?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-28T05:32:53.124Z"
     }
   ]
 }
