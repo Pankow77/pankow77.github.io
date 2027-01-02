@@ -1,6 +1,6 @@
 {
   "theater": "bab-el-mandeb",
-  "last_fetch": "2027-01-02T04:51:17.532Z",
+  "last_fetch": "2027-01-02T11:55:22.982Z",
   "epoch_count": 500,
   "epochs": [
     {
@@ -728,6 +728,52 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-12-30T12:06:50.476Z"
+    },
+    {
+      "id": "rss_b905ca07d9770700",
+      "timestamp": 1798617600000,
+      "source": "OSINT",
+      "actor": "other",
+      "action_type": "statement",
+      "intensity": 2,
+      "text_summary": "EU reinforces Red Sea naval mission with strategic Djibouti deal | Hellenic shipping news - Shipping Telegraph",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPMm1oMm9vbkM3cU52cjlwb1BTWktoMS11SW1XWlJaZThLZ0ZKSXVxTnNDRmpoUkVTNjIzX3dyclNJdFJiQ3VzYkNVaWZla203aHN3ZzFuMmVvM2g2Y0RFMkRQR3FteGcxSDNXUmQxWHJIR3FXNEdyMnAzaUthTDZtVHZRV05LRkoxMGlyeUNneWNaV0N0TmlUWW83YjF6Sm1vRUw4bHlhWkh6NXNpeUkySjByVzQ3VV9aSnc?oc=5\" target=\"_blank\">EU reinforces Red Sea naval mission with strategic Djibouti deal | Hellenic shipping news</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Shipping Telegraph</font>",
+      "tags": [
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMm1oMm9vbkM3cU52cjlwb1BTWktoMS11SW1XWlJaZThLZ0ZKSXVxTnNDRmpoUkVTNjIzX3dyclNJdFJiQ3VzYkNVaWZla203aHN3ZzFuMmVvM2g2Y0RFMkRQR3FteGcxSDNXUmQxWHJIR3FXNEdyMnAzaUthTDZtVHZRV05LRkoxMGlyeUNneWNaV0N0TmlUWW83YjF6Sm1vRUw4bHlhWkh6NXNpeUkySjByVzQ3VV9aSnc?oc=5",
+      "feed_id": "gn-eunavfor-aspides",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2027-01-02T11:55:22.581Z"
+    },
+    {
+      "id": "rss_2d210533b60bb3c3",
+      "timestamp": 1798617600000,
+      "source": "OSINT",
+      "actor": "houthi",
+      "action_type": "strike",
+      "intensity": 2,
+      "text_summary": "Houthis threaten to expand Red Sea attacks, and claim strike on Saudi oil tanker - Shipping Telegraph",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPTEptY3B2MHNCbGhpblpmZ2lXd3FXVjAzSTBIMlByTlNxRFU0ZVNkQUp4ekd5cE10bmlzRnc5WTB2cUY2aldIelFxN0xWc0pYR1hCSXJ0RWFocXdCTDFNc0R1ZnJLcURBTUNsRy1fdTg2UTFzOGF1a1dLTmJFTERTckkwS0xsSWRTWW8zN1l4cHFpUXBrOFZBZXZvTUFGYm9uZTBXWDRjRDBwZTd0MUJHclFPbnFHTVFJSjdQZEN0SExjbUVvTFE?oc=5\" target=\"_blank\">Houthis threaten to expand Red Sea attacks, and claim strike on Saudi oil tanker</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Shipping Telegraph</font>",
+      "tags": [
+        "shipping"
+      ],
+      "domains": [
+        "military",
+        "geo"
+      ],
+      "article_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTEptY3B2MHNCbGhpblpmZ2lXd3FXVjAzSTBIMlByTlNxRFU0ZVNkQUp4ekd5cE10bmlzRnc5WTB2cUY2aldIelFxN0xWc0pYR1hCSXJ0RWFocXdCTDFNc0R1ZnJLcURBTUNsRy1fdTg2UTFzOGF1a1dLTmJFTERTckkwS0xsSWRTWW8zN1l4cHFpUXBrOFZBZXZvTUFGYm9uZTBXWDRjRDBwZTd0MUJHclFPbnFHTVFJSjdQZEN0SExjbUVvTFE?oc=5",
+      "feed_id": "gn-shipping-redsea",
+      "origin": "rss",
+      "confidence": 0.3,
+      "source_weight": 0.5,
+      "fetched_at": "2027-01-02T11:55:22.979Z"
     },
     {
       "id": "rss_a25a98a51604dcf3",
@@ -10993,50 +11039,6 @@
       "confidence": 0.3,
       "source_weight": 0.5,
       "fetched_at": "2026-11-28T22:32:33.591Z"
-    },
-    {
-      "id": "rss_387d8303dd32f4b2",
-      "timestamp": 1795900876000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "claim",
-      "intensity": 2,
-      "text_summary": "World news today, 28 Nov: Houthi attack claim on Riyadh - DNE Africa",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5TekVqMDVLZkdDLWRqc0dUOWMzY0gtcmR2RjFmc2V5V0tqd295NHRpdFZFTzVZc3hTMHdhZmNibG5JTVNMZWVlM2lZbDBqaVlQYTJveGZ5ZWJUT1p2aEFjZkRLTTlUbjlZVlRYcVRDdTIyeWxj?oc=5\" target=\"_blank\">World news today, 28 Nov: Houthi attack claim on Riyadh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DNE Africa</font>",
-      "tags": [],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5TekVqMDVLZkdDLWRqc0dUOWMzY0gtcmR2RjFmc2V5V0tqd295NHRpdFZFTzVZc3hTMHdhZmNibG5JTVNMZWVlM2lZbDBqaVlQYTJveGZ5ZWJUT1p2aEFjZkRLTTlUbjlZVlRYcVRDdTIyeWxj?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-28T21:32:40.065Z"
-    },
-    {
-      "id": "rss_734f82c831183be0",
-      "timestamp": 1795883304000,
-      "source": "OSINT",
-      "actor": "houthi",
-      "action_type": "defensive",
-      "intensity": 2,
-      "text_summary": "Middle East latest: Saudi Arabia intercepts Houthi ballistic missile targeting Al Shuqaiq - The National",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdGw2SlRmUXgwZXlCMUpwSzBQWG82cWNVajhqOFNhSmhHd0VHQkdJTExUR21qWE9yYmNXSS05WGNicXplbVhvX3FzZjdfcVF5RjVuWWZKd0NvemcwY2pEel9fcl9WZzFld1g3RU5GS25VMDdTY2t4MEJfcWVycjF3eVk3OEhvUWhKLTRJa1JNbVo3bTM5SFJic1NjbWdLT3YyaWEtSmRpY3lBQQ?oc=5\" target=\"_blank\">Middle East latest: Saudi Arabia intercepts Houthi ballistic missile targeting Al Shuqaiq</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The National</font>",
-      "tags": [
-        "missile"
-      ],
-      "domains": [
-        "military",
-        "geo"
-      ],
-      "article_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdGw2SlRmUXgwZXlCMUpwSzBQWG82cWNVajhqOFNhSmhHd0VHQkdJTExUR21qWE9yYmNXSS05WGNicXplbVhvX3FzZjdfcVF5RjVuWWZKd0NvemcwY2pEel9fcl9WZzFld1g3RU5GS25VMDdTY2t4MEJfcWVycjF3eVk3OEhvUWhKLTRJa1JNbVo3bTM5SFJic1NjbWdLT3YyaWEtSmRpY3lBQQ?oc=5",
-      "feed_id": "gn-redsea-houthi",
-      "origin": "rss",
-      "confidence": 0.3,
-      "source_weight": 0.5,
-      "fetched_at": "2026-11-28T23:04:43.012Z"
     }
   ]
 }
